@@ -58,7 +58,7 @@ for(const lang of ['ru','kk'])test(`${lang}: all entry pathways, pages, all rout
  change('#lang','en');assert.equal(query('h1').textContent,'Where would you like to study?');assert.equal(query('.skip').textContent,'Skip to content');assert.ok(query('[data-action="save"][data-id="nu-cs-nuet"]'));
 });
 
-for(const legacyGrade of [7,8,9,10,11])test(`shared entry view ignores legacy current grade ${legacyGrade} and exposes both pathways`,async()=>{const app=await mount('ru',legacyGrade);assert.equal(app.query('[data-grade]'),null);assert.equal(app.query('#main').querySelectorAll('.route-card').length,6);assert.equal(app.query('#advanced'),null);assert.equal(app.query('#interests'),null);assert.equal(app.query('header nav').children.length,3);for(const stage of ['9','11']){app.click(`[data-action="entry"][data-stage="${stage}"]`);const cards=[...app.query('#main').querySelectorAll('.route-card')];assert.ok(cards.length);assert.ok(cards.every(card=>card.querySelector('.tag').textContent.includes(stage)));}app.click('[data-action="entry"][data-stage=""]');assert.equal(app.query('#main').querySelectorAll('.route-card').length,6);assert.equal(app.query('#interests'),null);app.change('#subject','engineering');assert.ok(app.query('.route-card'));app.click('[data-action="reset"]');assert.equal(app.query('#main').querySelectorAll('.route-card').length,6);});
+for(const legacyGrade of [7,8,9,10,11])test(`shared entry view ignores legacy current grade ${legacyGrade} and exposes both pathways`,async()=>{const app=await mount('ru',legacyGrade);assert.equal(app.query('[data-grade]'),null);assert.equal(app.query('#main').querySelectorAll('.route-card').length,6);assert.equal(app.query('#advanced'),null);assert.equal(app.query('#interests'),null);assert.equal(app.query('header nav').children.length,4);for(const stage of ['9','11']){app.click(`[data-action="entry"][data-stage="${stage}"]`);const cards=[...app.query('#main').querySelectorAll('.route-card')];assert.ok(cards.length);assert.ok(cards.every(card=>card.querySelector('.tag').textContent.includes(stage)));}app.click('[data-action="entry"][data-stage=""]');assert.equal(app.query('#main').querySelectorAll('.route-card').length,6);assert.equal(app.query('#interests'),null);app.change('#subject','engineering');assert.ok(app.query('.route-card'));app.click('[data-action="reset"]');assert.equal(app.query('#main').querySelectorAll('.route-card').length,6);});
 
 for(const locale of ['en','ru','kk'])test(`${locale}: minimal catalogue exposes only search, country and subject, with short cards and five detail groups`,async()=>{const app=await mount(locale);const controls=[...app.query('#main').querySelectorAll('[data-filter]')];assert.deepEqual(controls.map(x=>x.dataset.filter),['subject']);assert.ok(app.query('#location-picker summary'));assert.equal(app.query('.filters').children.length,3);assert.equal(app.query('#main').querySelectorAll('input').length,1);assert.equal(app.query('#advanced'),null);assert.equal(app.query('#interests'),null);assert.equal(app.query('.route-card .description'),null);assert.equal(app.query('.route-card .cost-scope'),null);assert.equal(app.query('.route-card .card-meta'),null);assert.equal(app.query('.active-filters').textContent,'');app.click('[data-action="detail"][data-id="nu-cs-nuet"]');assert.equal(app.query('#detail').querySelectorAll('.detail-section').length,5);assert.ok(app.query('#detail').textContent.includes('120'));assert.ok(app.query('#detail').querySelector('a[href^="https://nu.edu.kz/"]'));});
 
@@ -79,3 +79,39 @@ for(const lang of ['en','ru','kk'])test(`${lang}: regions reveal only their coun
 for(const lang of ['en','ru','kk'])test(`${lang}: country popup has main regions and narrows countries within the same control`,async()=>{const app=await mount(lang);assert.equal(app.query('#region'),null);assert.equal(app.query('#location-picker').hasAttribute('open'),false);const regionButtons=[...app.query('.region-choices').children];assert.equal(regionButtons.length,8);app.click('[data-action="location-region"][data-region="Europe"]');assert.equal(app.query('#location-picker').hasAttribute('open'),true);assert.ok(app.query('#country option[value="FI"]'));assert.equal(app.query('#country option[value="SG"]'),null);app.change('#country','FI');assert.equal(app.query('#location-picker').hasAttribute('open'),false);assert.equal(app.query('#location-value').textContent,translateText('Finland',lang));app.change('#subject','topic-data');assert.ok(app.query('.route-card'));app.click('[data-action="location-region"][data-region="Asia"]');assert.equal(app.query('#country option[selected]'),null);assert.equal(app.query('#location-value').textContent,translateText('Asia',lang));assert.ok(app.query('.route-card'));app.click('[data-action="location-done"]');assert.equal(app.query('#location-picker').hasAttribute('open'),false);app.click('[data-action="reset"]');assert.equal(app.query('#location-value').textContent,translateText('All regions',lang));assert.equal(app.query('#country'),null);assert.equal(app.query('#subject option[selected]'),null);});
 
 for(const lang of ['en','ru','kk'])test(`${lang}: a subject without Grade 9 entry offers the real Grade 11 path without losing the subject`,async()=>{const app=await mount(lang);app.change('#subject','topic-data');app.click('[data-action="entry"][data-stage="9"]');assert.equal(app.query('.route-card'),null);assert.ok(app.query('[data-action="after11"]'));if(lang!=='en')assertLocalized(app.window.document,`${lang} Grade 9 Data Science empty state`);app.click('[data-action="after11"]');assert.ok(app.query('.route-card'));assert.equal(app.query('#subject option[selected]').value,'topic-data');assert.equal(app.query('[data-action="entry"][data-stage="11"]').getAttribute('aria-pressed'),'true');app.click('[data-action="location-region"][data-region="Europe"]');const event=new app.window.Event('keydown',{bubbles:true});Object.defineProperty(event,'key',{value:'Escape'});app.query('#country').dispatchEvent(event);assert.equal(app.query('#location-picker').hasAttribute('open'),false);});
+
+for(const lang of ['en','ru','kk'])test(`${lang}: Fit Finder completes the questionnaire, gives distinct matches and keeps answers out of storage`,async()=>{
+  const app=await mount(lang);
+  const originalStorage=[...app.stored];
+  const advance=()=>{
+    if(lang!=='en')assertLocalized(app.window.document,`${lang} Fit Finder question`);
+    app.query('#fit-form').dispatchEvent(new app.window.Event('submit',{bubbles:true,cancelable:true}));
+  };
+  app.click('nav [data-page="fit"]');
+  app.click('[data-action="fit-next"]');
+  app.change('select[name="subject"]','topic-data');
+  advance();
+  app.change('select[name="language"]','English');
+  advance();
+  app.change('select[name="funding"]','tuition');
+  advance();
+  app.change('select[name="learning"]','projects');
+  advance();
+  app.change('select[name="stage"]','11');
+  advance();
+  assert.deepEqual([...app.stored],originalStorage);
+  const cards=[...app.query('.fit-results').querySelectorAll('.route-card')];
+  assert.ok(cards.length>=6&&cards.length<=9);
+  assert.equal(new Set(cards.map(card=>card.querySelector('.institution').textContent)).size,cards.length);
+  if(lang!=='en')assertLocalized(app.window.document,`${lang} Fit Finder results`);
+  const id=cards[0].querySelector('[data-action="detail"]').dataset.id;
+  app.click(`[data-action="detail"][data-id="${id}"]`);
+  assert.ok(app.query('#detail a[href^="https://"]'));
+  app.click('[data-action="close"]');
+  app.click(`[data-action="save"][data-id="${id}"]`);
+  assert.equal(JSON.parse(app.stored.get('divergents.shortlist'))[0],id);
+  app.click('[data-action="fit-edit"]');
+  assert.ok(app.query('select[name="subject"] option[value="topic-data"][selected]'));
+  app.click('[data-action="fit-back"]');
+  assert.ok(app.query('[data-action="fit-next"]'));
+});

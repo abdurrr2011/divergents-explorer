@@ -1,3 +1,4 @@
+import {fitPhrases} from './fit-i18n.mjs';
 import {programmeNames,programmeNameAliases} from './programme-names.mjs';
 import {interests,interestTopics,matchesInterest} from './interests.mjs';
 import {countryRecords,countryCode} from './destinations.mjs';
@@ -17,7 +18,7 @@ const escapeRE=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 const maps={ru:new Map(),kk:new Map()};
 const core=Object.entries(translations.en).map(([key,en])=>[en,translations.ru[key],translations.kk[key]]);
 export const allCataloguePhrases=[...cataloguePhrases,...kazakhstanPhrases,...europeAmericasPhrases,...asiaWorldPhrases,...extraPhrases,...worldMorePhrases,...kzMorePhrases,...europeMorePhrases];
-for(const [en,ru,kk]of [...allCataloguePhrases,...core,...uiPhrases]){maps.ru.set(en,ru);maps.kk.set(en,kk);}
+for(const [en,ru,kk]of [...allCataloguePhrases,...core,...uiPhrases,...fitPhrases]){maps.ru.set(en,ru);maps.kk.set(en,kk);}
 const patterns=Object.fromEntries(Object.entries(maps).map(([lang,map])=>[lang,new RegExp(`(?<![\\p{L}\\p{N}_])(?:${[...map.keys()].sort((a,b)=>b.length-a.length).map(escapeRE).join('|')})(?![\\p{L}\\p{N}_])`,'gu')]));
 export function translateText(value,lang='en'){
  const text=String(value??'');if(lang==='en'||!maps[lang])return localizeCurrencies(text,lang);
