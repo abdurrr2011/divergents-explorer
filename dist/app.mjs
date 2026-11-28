@@ -1,3 +1,5 @@
+import {budgetPreset, changeBudgetCurrency} from './fit-budget.mjs';
+import {togglePriority} from './fit-priorities.mjs';
 import {fitPage,newFit} from './fit-view.mjs';
 import {programmeName} from './programme-names.mjs';
 import {campusPhotos,photoRecords} from './campus-photos.mjs';
@@ -95,7 +97,27 @@ document.addEventListener('change',event=>{
     if(input.checked)regions.add(input.value);
     else regions.delete(input.value);
     fit.answers.regions=[...regions];
+  }else if(input.name==='currency'){
+    changeBudgetCurrency(fit.answers,input.value);
+    render();
+    $('select[name="currency"]')?.focus();
   }else if(Object.hasOwn(fit.answers,input.name))fit.answers[input.name]=input.value;
+});
+document.addEventListener('click',event=>{
+  const card=event.target.closest('[data-action]');
+  if(!card || !['fit-budget','fit-priority'].includes(card.dataset.action) ||
+    !card.closest('#fit-form') || card.getAttribute('aria-disabled')==='true')return;
+  const id=card.dataset.id;
+  if(card.dataset.action==='fit-budget'){
+    if(id!==fit.answers.budgetChoice)fit.answers.budget=id && id!=='custom' ? String(budgetPreset(Number(id),fit.answers.currency)) : '';
+    fit.answers.budgetChoice=id;
+  }else {
+    fit.answers.priorities=togglePriority(fit.answers.priorities,id);
+  }
+  render();
+  const target=id==='custom' ? $('input[name="budget"]') :
+    $(`#fit-form [data-action="${card.dataset.action}"][data-id="${id}"]`);
+  target?.focus({preventScroll:true});
 });
 async function copy(text){try{await navigator.clipboard.writeText(text);toast('Copied. Share it with the designated school reviewer.');}catch{const ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');$('#detail').open?$('#detail').append(ta):document.body.append(ta);ta.select();const ok=document.execCommand('copy');ta.remove();toast(ok?'Copied.':'Copy is unavailable in this browser. Select the note from the source details.');}}
 document.addEventListener('click',e=>{const el=e.target.closest('[data-action]');if(!el)return;const action=el.dataset.action,id=el.dataset.id;e.preventDefault();if(action==='page'||action==='home'){go(el.dataset.page||'explore');}else if(action==='fit-next'){showFitStep(0);}else if(action==='fit-back'){showFitStep(fit.step-1);}else if(action==='fit-edit'){showFitStep(0);}else if(action==='fit-reset'){fit=newFit();showFitStep(-1);}else if(action==='entry'){visibleLimit=6;f.stage=el.dataset.stage;render();$('#catalogue').scrollIntoView({block:'start'});}else if(action==='reset'){locationOpen=false;visibleLimit=6;f={fields:[],year,costUnknown:true,testUnknown:false};render();$('#catalogue')?.scrollIntoView({block:'start'});}else if(action==='location-region'){visibleLimit=6;f.region=el.dataset.region;f.country='';locationOpen=true;render();if(f.region)$('#country')?.focus();else $('#location-picker summary')?.focus();}else if(action==='location-done'){locationOpen=false;$('#location-picker').removeAttribute('open');$('#location-picker summary').focus();}else if(action==='unt'){f={fields:[],year,costUnknown:true,testUnknown:false,stage:'11',region:'Kazakhstan',test:'UNT',testRole:'required'};go('explore');$('#catalogue').scrollIntoView();}else if(action==='after11'){f.stage='11';render();$('#catalogue').scrollIntoView();}else if(action==='region'){visibleLimit=6;f={fields:[],year,costUnknown:true,testUnknown:false,region:el.dataset.region};go('explore');$('#catalogue').scrollIntoView();}else if(action==='save'){saved=saved.includes(id)?saved.filter(x=>x!==id):[...saved,id];storeList();const open=$('#detail').open;const y=scrollY;render();window.scrollTo(0,y);if(open)openDetail(id);}else if(action==='compare'){if(!compare.includes(id)&&compare.length===3){toast(t('limit'));return;}compare=addComparison(compare,id);storeList();const open=$('#detail').open;const y=scrollY;render();window.scrollTo(0,y);if(open)openDetail(id);}else if(action==='clearCompare'){compare=[];storeList();render();}else if(action==='more'){const next=filterRoutes(routes,{...f,year})[visibleLimit];visibleLimit+=6;renderResults();if(next)$(`#results [data-action="detail"][data-id="${next.id}"]`)?.focus();}else if(action==='detail'){openDetail(id);}else if(action==='close'){$('#detail').close();selected=null;}else if(action==='correction'){const r=routes.find(r=>r.id===id);copy(`${tr('Divergents source review')}\n${tr('Route:')} ${r.id} · ${tr(r.i.name)} · ${tr(r.p.name)}\n${tr('Route cycle:')} ${tr(r.cycle)}; ${tr('planned entry:')} ${year}\n${tr('Question:')} ${$('#correction').value||tr('[add correction]')}\n${tr('Sources:')}\n${[...new Set([...r.p.sourceIds,...r.sourceIds])].map(id=>d.sources.find(s=>s.id===id)?.url).join('\n')}`);}else if(action==='copyCoverage'){copy(tr(`Divergents catalogue review · ${latestCheck()}\n${routes.length} routes; ${d.programmes.length} programmes.\nPlease review outstanding questions, current cycles and official source links before school rollout.`));}else if(action==='clearStorage'){saved=[];compare=[];year=2027;f={fields:[],year,costUnknown:true};storeList();persist();render();toast('Local choices cleared.');}});

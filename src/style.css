@@ -373,3 +373,14 @@ dialog::backdrop { background: #00000050; backdrop-filter: blur(7px); -webkit-ba
   .header-inner nav { gap: 2px; }
   .header-inner nav button { padding-inline: 7px; font-size: 12px; }
 }
+
+.fit-choice-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin-top: 10px; }
+.fit-choice { background: white; border: 1px solid var(--line); border-radius: 16px; padding: 16px; min-height: 54px; text-align: left; color: var(--ink); overflow-wrap: anywhere; }
+.fit-choice[aria-pressed=true] { background: #eaf3ff; border-color: var(--blue); }
+.fit-choice[aria-disabled=true] { opacity: .58; cursor: default; }
+.fit-budget-extra .fit-choice { font-size: .9rem; }
+.fit-priority { display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: start; gap: 10px; }
+.fit-priority small { display: block; margin-top: 6px; line-height: 1.4; color: var(--muted); }
+.fit-rank { border-radius: 50%; width: 23px; height: 23px; display: grid; place-items: center; color: white; background: var(--blue); font-size: .75rem; }
+.fit-fields fieldset > label { margin-top: 12px; }
+@media(max-width:520px) { .fit-choice-grid { grid-template-columns: 1fr; } }
