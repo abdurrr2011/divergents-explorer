@@ -35,5 +35,21 @@ test('budget comparison keeps currencies and academic periods separate and does 
   assert.equal(match.award.coverage,'partial');
   assert.equal(match.aidFits,false);
   assert.equal(match.group,'explore');
-  assert.equal(findUniversityFits(rs,{...options,currency:'KZT'}).matches[0].cost,'uncompared');
+  assert.equal(findUniversityFits(rs,{...options,currency:'KZT'}).matches[0].cost,'above');
+  assert.equal(findUniversityFits(rs,{...options,currency:'XTS'}).matches[0].cost,'uncompared');
+});
+
+test('ordered priorities stop at five and can be removed and re-added',async()=>{
+  const {togglePriority}=await import('../src/fit-priorities.mjs');
+  const first=['research','projects','placements','campus','cost'];
+  assert.deepEqual(togglePriority(first,'size'),first);
+  assert.deepEqual(togglePriority(togglePriority(first,'projects'),'size'),['research','placements','campus','cost','size']);
+});
+
+test('funding levels distinguish limited living support from a full scholarship',()=>{
+  const base=routes.find(route=>route.i.id==='ex-inst-asu');
+  const route={...base,awards:[{coverage:'tuition_limited_support'}]};
+  const options={...newFit().answers};
+  assert.equal(findUniversityFits([route],{...options,funding:'living'}).matches[0].aidFits,true);
+  assert.equal(findUniversityFits([route],{...options,funding:'full'}).matches[0].aidFits,false);
 });

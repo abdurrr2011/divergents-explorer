@@ -15,7 +15,7 @@ A multilingual college and university explorer for students in Kazakhstan, devel
 
 ## What students can do
 
-- Open [Global University Fit Finder](https://divergents-university-college-explorer.surecarrot2.chatgpt.site/#fit) for a five-step questionnaire. Results group up to nine institutions by the student's answers and use the same admissions routes, sources, shortlist and comparison as Explore. Answers stay in the open tab.
+- Open [Global University Fit Finder](https://divergents-university-college-explorer.surecarrot2.chatgpt.site/#fit) for a five-step questionnaire. Results group up to nine institutions by the student's answers and use the same admissions routes, sources, shortlist and comparison as Explore. Answers stay in the open tab. Budget cards use a dated exchange-rate snapshot and allow a custom amount. Students can rank up to five priorities, and results indicate preferences that still need research.
 
 - Browse college entry after Grade 9 and college or university entry after Grade 11.
 - Use two main filters — Country (region, then country) and Study Subjects — and search by recognisable specialities such as Computer Science, Software Engineering and Data Science in English, Russian and Kazakh.
@@ -82,7 +82,7 @@ See [architecture](docs/ARCHITECTURE.md) and [Git workflow](docs/GIT-WORKFLOW.md
 
 ## Quality and maintenance
 
-`npm run check` validates catalogue and photographs, runs 88 automated checks and builds `dist/`. `npm run links` produces a separate source-link report; `npm run coverage` reports programmes and institutions by subject and region. [GitHub Actions](https://github.com/abdurrr2011/divergents-explorer/actions/workflows/check.yml) repeats these checks for pull requests and pushes to main; its run page records the current result.
+`npm run check` validates catalogue and photographs, runs 90 automated checks and builds `dist/`. `npm run links` produces a separate source-link report; `npm run coverage` reports programmes and institutions by subject and region. [GitHub Actions](https://github.com/abdurrr2011/divergents-explorer/actions/workflows/check.yml) repeats these checks for pull requests and pushes to main; its run page records the current result.
 
 Browser visual QA is still pending because supported browser controls were unavailable during development. Editorial questions remain in the validation reports. New data must identify the official source, applicable intake, applicant category and date checked. Read [CONTRIBUTING.md](CONTRIBUTING.md) before editing.
 

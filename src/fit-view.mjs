@@ -1,24 +1,25 @@
 import {interests, interestTopics} from './interests.mjs';
-import {currencyCodes, currencyName} from './currency.mjs';
+import {budgetLevels, budgetPreset, fitCurrencies, rateDate, exchangeSource} from './fit-budget.mjs';
+import {priorityCards} from './fit-priorities.mjs';
 import {coverageLabels} from './logic.mjs';
 import {findUniversityFits} from './fit-logic.mjs';
 
 export const newFit = () => ({
   step: -1,
   answers: {
-    subject: '', regions: [], language: '', budget: '', currency: 'KZT',
-    funding: '', learning: '', campus: '', stage: '11', pathway: ''
+    subject: '', regions: [], language: '', budget: '', budgetChoice: '', currency: 'KZT',
+    funding: '', priorities: [], campus: '', stage: '11', pathway: ''
   }
 });
 
 const titles = ['What would you like to study?', 'Where would you study?', 'What can you spend?',
-  'How do you like to learn?', 'How would you enter?'];
+  'What matters to you at university?', 'How would you enter?'];
 const regions = ['Kazakhstan', 'Europe', 'UK', 'Asia', 'North America', 'Latin America', 'Africa', 'Oceania'];
 const groupTitles = {core: 'Closest matches', value: 'Cost and funding options', learning: 'Learning opportunities', explore: 'Worth exploring'};
 
-function select(name, label, options, current, escape) {
+function select(name, label, options, current, escape, localized = false) {
   return `<label>${label}<select name="${name}">${options.map(([id, text]) =>
-    `<option value="${escape(id)}" ${id === current ? 'selected' : ''}>${escape(text)}</option>`).join('')}</select></label>`;
+    `<option ${localized ? "data-no-i18n" : ""} value="${escape(id)}" ${id === current ? 'selected' : ''}>${escape(text)}</option>`).join('')}</select></label>`;
 }
 
 function questions(step, options) {
@@ -36,15 +37,35 @@ function questions(step, options) {
       ${field('language', 'Teaching language', [['','Any language'], ...['English','Kazakh','Russian','German','Spanish','Japanese'].map(l => [l,l])])}`;
   }
   if (step === 2) {
-    return `<div class="fit-budget"><label>Annual budget including living costs<input type="number" name="budget" value="${e(a.budget)}" min="0" step="any" inputmode="decimal"></label>
-      ${field('currency', 'Currency', currencyCodes.map(code => [code,currencyName(code,lang)]))}</div>
-      ${field('funding', 'Funding preference', [['','No preference'], ['any','Any scholarship'], ['tuition','Full tuition support'], ['living','Tuition and living support']])}
-      <p>Budget is optional. We compare published annual tuition in your currency and flag living costs separately.</p>`;
+    const display = new Intl.DisplayNames(lang, {type:'currency'});
+    const format = new Intl.NumberFormat(lang, {style:'currency', currency:a.currency, maximumFractionDigits:0});
+    const currencies = ['KZT','USD','EUR', ...fitCurrencies.filter(code => !['KZT','USD','EUR'].includes(code))];
+    const date = rateDate(a.currency);
+    const card = (id, text) => `<button type="button" class="fit-choice" data-action="fit-budget" data-id="${id}" aria-pressed="${a.budgetChoice === id}">${text}</button>`;
+    const presets = budgetLevels.map(level => {
+      const amount = budgetPreset(level, a.currency);
+      return amount === null ? '' : card(String(level), `<strong data-no-i18n>${lang === "kk" ? `${e(format.format(amount))} дейін` : `${lang === "ru" ? "До" : "Up to"} ${e(format.format(amount))}`}</strong>`);
+    }).join('');
+    return `${select('currency', 'Currency', currencies.map(code => [code, display.of(code) === code ? code : `${display.of(code)} (${code})`]), a.currency, e, true)}
+      <fieldset><legend>Annual budget including living costs</legend>
+        <div class="fit-choice-grid">${presets}</div>
+        <div class="fit-choice-grid fit-budget-extra">${card('custom','Enter your own amount')}${card('','Not sure yet')}</div>
+        ${a.budgetChoice === 'custom' ? `<label>Your annual budget<input type="number" name="budget" value="${e(a.budget)}" min="0" step="any" inputmode="decimal"></label>` : ''}
+      </fieldset>
+      ${field('funding', 'Funding preference', [['','No preference'], ['partial','Partial tuition aid is enough'], ['tuition','Need full tuition coverage'], ['living','Need tuition and some living support'], ['full','Need tuition and basic living costs covered']])}
+      <p>${presets ? `Approximate conversions${date ? ` · ${date}` : ''} · <a data-no-i18n href="${exchangeSource}" target="_blank" rel="noopener noreferrer">Frankfurter ↗</a>` : 'Reference rate unavailable. You can enter your own amount.'}</p>
+      <p>We compare annual tuition where exchange rates are available. Check fees and living costs separately.</p>`;
   }
   if (step === 3) {
-    return `${field('learning', 'What matters most?', [['','No preference'], ['projects','Hands-on projects'], ['placements','Internships or practical placements'], ['research','Undergraduate research']])}
-      ${field('campus', 'Campus setting', [['','No preference'], ['city','Close to a city centre'], ['campus','Campus with its own grounds']])}
-      <p>We use documented programme opportunities. Check access and conditions in Details.</p>`;
+    return `<p>Choose up to five priorities in order of importance. Select a card again to remove it.</p>
+      <p aria-live="polite"><strong>${a.priorities.length} / 5</strong></p>
+      <div class="fit-choice-grid">${priorityCards.map(([id, icon, title, description]) => {
+        const rank = a.priorities.indexOf(id) + 1;
+        return `<button type="button" class="fit-choice fit-priority" data-action="fit-priority" data-id="${id}" aria-pressed="${!!rank}" aria-disabled="${!rank && a.priorities.length >= 5}">
+          <span aria-hidden="true">${icon}</span><span><strong>${title}</strong><small>${description}</small></span>${rank ? `<b class="fit-rank">${rank}</b>` : ''}</button>`;
+      }).join('')}</div>
+      ${a.priorities.includes('campus') ? field('campus', 'Preferred campus setting', [['','No preference'], ['city','Close to a city centre'], ['campus','Campus with its own grounds']]) : ''}
+      <p>Size, climate and student life are research prompts until the catalogue has comparable information.</p>`;
   }
   return `${field('stage', 'Entry after school', [['11','After Grade 11'],['9','After Grade 9']])}
     ${field('pathway', 'Admission pathway', [['','Any pathway'], ['direct','Direct university entry'], ['foundation','Foundation year'], ['transfer','College transfer pathway'], ['college','College or vocational programme']])}
@@ -53,7 +74,7 @@ function questions(step, options) {
 
 function results(state, {routes, routeCard, btn, escape: e}) {
   const {matches, institutionCount} = findUniversityFits(routes, state.answers);
-  const {subject, regions, language, learning, campus, funding, budget} = state.answers;
+  const {subject, regions, language, priorities, campus, funding, budget} = state.answers;
   const groups = {};
   for (const match of matches) (groups[match.group] ??= []).push(match);
   const note = match => {
@@ -66,25 +87,27 @@ function results(state, {routes, routeCard, btn, escape: e}) {
       regions.length && 'In a region you selected.'
     ].filter(Boolean).slice(0,3);
     const budgetNote = {
-      above: 'Published annual tuition alone exceeds your budget.',
-      tuitionWithin: 'Published annual tuition fits your budget before living costs and fees.',
-      uncompared: 'Comparable annual tuition is unavailable in your selected currency.'
+      above: 'Estimated annual tuition alone exceeds your budget.',
+      tuitionWithin: 'Estimated annual tuition alone fits your budget. Add fees and living costs.',
+      uncompared: 'Comparable annual tuition or an exchange rate is unavailable.'
     };
     const fundingNote = match.award ? coverageLabels[match.award.coverage] : 'Scholarships to confirm';
     return `<div class="fit-notes">
       ${reasons.length ? `<ul>${reasons.map(reason => `<li>${reason}</li>`).join('')}</ul>` : ''}
       <p><strong>Teaching language:</strong> ${e(match.route.p.languages.join(', '))}</p>
       <p><strong>Funding:</strong> ${e(fundingNote)}${match.award ? ' · Check award eligibility.' : ''}</p>
+      ${match.award ? `<p>${e(match.award.benefits)}</p>` : ''}
       ${funding && !match.aidFits ? '<p>Your requested award coverage is unconfirmed.</p>' : ''}
       ${budget !== '' ? `<p>${budgetNote[match.cost]}</p>` : ''}
-      ${learning && match.learningFits ? `<p>${e(match.route.p.practical)}</p>` : ''}
-      ${match.campusFact ? `<p>${e(match.campusFact.note)} <a href="${e(match.campusFact.url)}" target="_blank" rel="noopener noreferrer">Campus source ↗</a></p>` : campus ? '<p>Campus setting to confirm.</p>' : ''}
+      ${match.learningFits ? `<p>${e(match.route.p.practical)}</p>` : ''}
+      ${match.campusFact ? `<p>${e(match.campusFact.note)} <a href="${e(match.campusFact.url)}" target="_blank" rel="noopener noreferrer">Campus source ↗</a></p>` : campus && priorities.includes('campus') ? '<p>Campus setting to confirm.</p>' : ''}
       <p><strong>Check first:</strong> ${e(match.route.nextAction)}</p>
     </div>`;
   };
   return `<div class="page-body fit-results"><div class="fit-result-head"><h1>Your university fits</h1>
     <p>Explore the programme, costs and admission conditions for each option.</p>
     ${matches.length ? `<p><strong>${matches.length} / ${institutionCount}</strong> · Matching institutions</p>` : ''}
+    ${priorities.some(key=>['size','climate','life'].includes(key)) ? `<p>Check separately: ${priorityCards.filter(([id])=>priorities.includes(id)&&['size','climate','life'].includes(id)).map(([, ,title])=>title).join(' · ')}</p>` : ''}
     ${btn('fit-edit','Edit answers','secondary')} ${btn('fit-reset','Start over','text-btn')}
     </div>${matches.length ? Object.keys(groupTitles).filter(key => groups[key]?.length).map(key =>
       `<section class="fit-group"><h2>${groupTitles[key]}</h2><div class="results">${groups[key].map(match => routeCard(match.route, note(match))).join('')}</div></section>`).join('') +

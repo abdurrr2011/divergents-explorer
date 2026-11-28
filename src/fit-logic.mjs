@@ -1,3 +1,4 @@
+import {convertBudget} from './fit-budget.mjs';
 import {fitCampuses} from './fit-campus.mjs';
 import {countryCode, countryInRegion, countryRegions} from './destinations.mjs';
 import {subjectMatches} from './subjects.mjs';
@@ -27,28 +28,33 @@ export const learningOptions = {
 };
 
 const livingAwards = new Set(['full_scholarship', 'tuition_limited_support']);
+const partialAwards = new Set(['partial', 'tuition_only', ...livingAwards]);
 const tuitionAwards = new Set(['tuition_only', ...livingAwards]);
 const awardWeight = {full_scholarship: 5, tuition_limited_support: 4, tuition_only: 3, partial: 2, conditional: 1};
 
 function evaluate(route, preferences) {
-  const {subject, regions, language, budget, currency, funding, learning, campus, stage, pathway} = preferences;
+  const {subject, regions, language, budget, currency, funding, priorities = [], campus, stage, pathway} = preferences;
   if (String(route.entryAfter) !== stage || (pathway && route.pathway !== pathway)) return null;
   if (subject && !subjectMatches(route.p, subject)) return null;
   const code = countryCode(route.i.country);
   if (regions.length && !regions.some(region => region === 'UK' ? code === 'GB' : countryInRegion(code, region))) return null;
   if (language && !route.p.languages.includes(language)) return null;
 
-  const comparable = budget !== '' && route.tuition?.period === 'year' &&
-    route.tuition.currency === currency && Number.isFinite(route.tuition.amount);
-  const cost = !comparable ? 'uncompared' : route.tuition.amount > Number(budget) ? 'above' : 'tuitionWithin';
+  const converted = budget !== '' && route.tuition?.period === 'year' && Number.isFinite(route.tuition.amount)
+    ? convertBudget(route.tuition.amount, route.tuition.currency, currency) : null;
+  const cost = converted === null ? 'uncompared' : converted > Number(budget) ? 'above' : 'tuitionWithin';
   const award = [...route.awards].sort((a,b) => (awardWeight[b.coverage] || 0) - (awardWeight[a.coverage] || 0))[0];
-  const aidFits = award && (funding === 'living' ? livingAwards.has(award.coverage) :
-    funding === 'tuition' ? tuitionAwards.has(award.coverage) : funding === 'any');
-  const learningFits = learningOptions[learning]?.has(route.p.id) || false;
+  const requiredCoverage = {partial: partialAwards, tuition: tuitionAwards, living: livingAwards,
+    full: new Set(['full_scholarship'])};
+  const aidFits = !!award && !!requiredCoverage[funding]?.has(award.coverage);
+  const matchedLearning = priorities.filter(key => learningOptions[key]?.has(route.p.id));
+  const learningFits = matchedLearning.length > 0;
   const campusFact = fitCampuses[route.p.id];
-  const campusFits = !!campus && campusFact?.setting === campus;
-  // Prefer direct entry as a starting point when the student is open to all routes.
-  const score = (route.pathway === 'direct' ? 2 : 0) + (learningFits ? 5 : 0) + (campusFits ? 3 : 0) +
+  const campusFits = priorities.includes('campus') && !!campus && campusFact?.setting === campus;
+  const priorityScore = priorities.reduce((score, key, index) =>
+    score + (matchedLearning.includes(key) || (key === 'campus' && campusFits) ||
+      (key === 'cost' && (aidFits || cost === 'tuitionWithin')) ? 5 - index : 0), 0);
+  const score = (route.pathway === 'direct' ? 2 : 0) + priorityScore +
     (aidFits ? 8 + awardWeight[award.coverage] : 0) + (cost === 'tuitionWithin' ? 4 : cost === 'above' ? -7 : 0);
   return {
     route, code, region: code === 'KZ' ? 'Kazakhstan' : countryRegions[code],
