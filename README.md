@@ -17,7 +17,7 @@ A multilingual college and university explorer for students in Kazakhstan, devel
 
 - Open [Global University Fit Finder](https://divergents-university-college-explorer.surecarrot2.chatgpt.site/#fit) for a five-step questionnaire. Results group up to nine institutions by the student's answers and use the same admissions routes, sources, shortlist and comparison as Explore. Answers stay in the open tab. Budget cards use a dated exchange-rate snapshot and allow a custom amount. Students can rank up to five priorities, and results indicate preferences that still need research.
 
-- Browse college entry after Grade 9 and college or university entry after Grade 11.
+- Choose your current school grade (7–11) for a suggested next step. Browse college entry after Grade 9 and college or university entry after Grade 11 independently.
 - Use two main filters — Country (region, then country) and Study Subjects — and search by recognisable specialities such as Computer Science, Software Engineering and Data Science in English, Russian and Kazakh.
 - Save options locally and compare up to three admissions routes.
 - Check tuition in its native currency, scholarship coverage, exams and sourced deadlines.
@@ -52,7 +52,7 @@ npm run check
 npm start
 ```
 
-Open http://localhost:4173. The application is static; student preferences, bookmarks and comparison choices stay in the current browser. No student account, grades or contact details are collected.
+Open http://localhost:4173. The application is static; student preferences, bookmarks and comparison choices stay in the current browser. No student account, marks or contact details are collected.
 
 ## Project structure
 

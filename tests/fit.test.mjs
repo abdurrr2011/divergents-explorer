@@ -22,6 +22,7 @@ test('subject, region, teaching language, and entry stage stay hard constraints'
   assert.ok(matches.every(({route,region})=>region==='Europe'&&route.entryAfter===11&&
     route.p.languages.includes('English')&&subjectMatches(route.p,'topic-data')));
   assert.equal(fit({subject:'topic-data',stage:'9'}).matches.length,0);
+  assert.ok(fit({stage:'',pathway:'college',regions:['Kazakhstan']}).matches.some(match=>match.route.entryAfter===9));
   assert.ok(fit({regions:['UK'],pathway:'foundation'}).matches.every(match=>match.code==='GB'&&match.route.pathway==='foundation'));
   const college=fit({regions:['Kazakhstan'],stage:'9'}).matches;
   assert.ok(college.length&&college.every(match=>match.route.entryAfter===9));

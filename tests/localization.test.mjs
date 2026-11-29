@@ -58,7 +58,25 @@ for(const lang of ['ru','kk'])test(`${lang}: all entry pathways, pages, all rout
  change('#lang','en');assert.equal(query('h1').textContent,'Where would you like to study?');assert.equal(query('.skip').textContent,'Skip to content');assert.ok(query('[data-action="save"][data-id="nu-cs-nuet"]'));
 });
 
-for(const legacyGrade of [7,8,9,10,11])test(`shared entry view ignores legacy current grade ${legacyGrade} and exposes both pathways`,async()=>{const app=await mount('ru',legacyGrade);assert.equal(app.query('[data-grade]'),null);assert.equal(app.query('#main').querySelectorAll('.route-card').length,6);assert.equal(app.query('#advanced'),null);assert.equal(app.query('#interests'),null);assert.equal(app.query('header nav').children.length,4);for(const stage of ['9','11']){app.click(`[data-action="entry"][data-stage="${stage}"]`);const cards=[...app.query('#main').querySelectorAll('.route-card')];assert.ok(cards.length);assert.ok(cards.every(card=>card.querySelector('.tag').textContent.includes(stage)));}app.click('[data-action="entry"][data-stage=""]');assert.equal(app.query('#main').querySelectorAll('.route-card').length,6);assert.equal(app.query('#interests'),null);app.change('#subject','engineering');assert.ok(app.query('.route-card'));app.click('[data-action="reset"]');assert.equal(app.query('#main').querySelectorAll('.route-card').length,6);});
+for(const grade of ['7','8','9','10','11'])test(`Grade ${grade} guidance never overrides the selected entry pathway`,async()=>{
+  const app=await mount('ru',grade);
+  assert.equal(app.query('#current-grade option[selected]').value,'');
+  const neutral=app.query('#grade-guidance').textContent;
+  app.click('[data-action="entry"][data-stage="11"]');
+  app.change('#current-grade',grade);
+  assert.notEqual(app.query('#grade-guidance').textContent,neutral);
+  assert.equal(JSON.parse(app.stored.get('divergents.preferences')).currentGrade,grade);
+  assert.equal(app.query('[data-action="entry"][data-stage="11"]').getAttribute('aria-pressed'),'true');
+  app.click('[data-action="entry"][data-stage="9"]');
+  assert.equal(app.query('#current-grade option[selected]').value,grade);
+  assert.ok([...app.query('#results').querySelectorAll('.tag')].every(tag=>tag.textContent.includes('9')));
+  app.click('[data-action="reset"]');
+  assert.equal(app.query('#current-grade option[selected]').value,grade);
+  assert.equal(app.query('[data-action="entry"][data-stage=""]').getAttribute('aria-pressed'),'true');
+  const reloaded=await mount('kk',undefined,Object.fromEntries(app.stored));
+  assert.equal(reloaded.query('#current-grade option[selected]').value,grade);
+  assertLocalized(reloaded.window.document,`kk restored Grade ${grade}`);
+});
 
 for(const locale of ['en','ru','kk'])test(`${locale}: minimal catalogue exposes only search, country and subject, with short cards and five detail groups`,async()=>{const app=await mount(locale);const controls=[...app.query('#main').querySelectorAll('[data-filter]')];assert.deepEqual(controls.map(x=>x.dataset.filter),['subject']);assert.ok(app.query('#location-picker summary'));assert.equal(app.query('.filters').children.length,3);assert.equal(app.query('#main').querySelectorAll('input').length,1);assert.equal(app.query('#advanced'),null);assert.equal(app.query('#interests'),null);assert.equal(app.query('.route-card .description'),null);assert.equal(app.query('.route-card .cost-scope'),null);assert.equal(app.query('.route-card .card-meta'),null);assert.equal(app.query('.active-filters').textContent,'');app.click('[data-action="detail"][data-id="nu-cs-nuet"]');assert.equal(app.query('#detail').querySelectorAll('.detail-section').length,5);assert.ok(app.query('#detail').textContent.includes('120'));assert.ok(app.query('#detail').querySelector('a[href^="https://nu.edu.kz/"]'));});
 
@@ -109,9 +127,15 @@ for(const lang of ['en','ru','kk'])test(`${lang}: Fit Finder completes the quest
   app.click('[data-action="fit-priority"][data-id="projects"]');
   assert.equal(app.query('[data-id="research"] .fit-rank').textContent,'1');
   advance();
+  assert.equal(app.query('select[name="stage"] option[selected]').value,'');
+  app.change('#current-grade','7');
+  assert.equal(app.query('select[name="stage"] option[selected]').value,'');
+  const expectedStorage=new Map(originalStorage);
+  const preferences=JSON.parse(expectedStorage.get('divergents.preferences'));
+  expectedStorage.set('divergents.preferences',JSON.stringify({...preferences,currentGrade:'7'}));
   app.change('select[name="stage"]','11');
   advance();
-  assert.deepEqual([...app.stored],originalStorage);
+  assert.deepEqual([...app.stored],[...expectedStorage]);
   const cards=[...app.query('.fit-results').querySelectorAll('.route-card')];
   assert.ok(cards.length>=6&&cards.length<=9);
   assert.equal(new Set(cards.map(card=>card.querySelector('.institution').textContent)).size,cards.length);
