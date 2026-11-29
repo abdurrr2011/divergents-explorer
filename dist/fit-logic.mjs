@@ -34,7 +34,7 @@ const awardWeight = {full_scholarship: 5, tuition_limited_support: 4, tuition_on
 
 function evaluate(route, preferences) {
   const {subject, regions, language, budget, currency, funding, priorities = [], campus, stage, pathway} = preferences;
-  if (String(route.entryAfter) !== stage || (pathway && route.pathway !== pathway)) return null;
+  if ((stage && String(route.entryAfter) !== stage) || (pathway && route.pathway !== pathway)) return null;
   if (subject && !subjectMatches(route.p, subject)) return null;
   const code = countryCode(route.i.country);
   if (regions.length && !regions.some(region => region === 'UK' ? code === 'GB' : countryInRegion(code, region))) return null;

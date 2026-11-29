@@ -1,3 +1,4 @@
+import {schoolGradePicker} from './school-grade.mjs';
 import {interests, interestTopics} from './interests.mjs';
 import {budgetLevels, budgetPreset, fitCurrencies, rateDate, exchangeSource} from './fit-budget.mjs';
 import {priorityCards} from './fit-priorities.mjs';
@@ -8,7 +9,7 @@ export const newFit = () => ({
   step: -1,
   answers: {
     subject: '', regions: [], language: '', budget: '', budgetChoice: '', currency: 'KZT',
-    funding: '', priorities: [], campus: '', stage: '11', pathway: ''
+    funding: '', priorities: [], campus: '', stage: '', pathway: ''
   }
 });
 
@@ -67,7 +68,8 @@ function questions(step, options) {
       ${a.priorities.includes('campus') ? field('campus', 'Preferred campus setting', [['','No preference'], ['city','Close to a city centre'], ['campus','Campus with its own grounds']]) : ''}
       <p>Size, climate and student life are research prompts until the catalogue has comparable information.</p>`;
   }
-  return `${field('stage', 'Entry after school', [['11','After Grade 11'],['9','After Grade 9']])}
+  return `${schoolGradePicker(options.grade)}
+    ${field('stage', 'When would you like to start college or university?', [['','Show both pathways'],['9','After Grade 9'],['11','After Grade 11']])}
     ${field('pathway', 'Admission pathway', [['','Any pathway'], ['direct','Direct university entry'], ['foundation','Foundation year'], ['transfer','College transfer pathway'], ['college','College or vocational programme']])}
     <p>Check your planned intake and diploma requirements before applying.</p>`;
 }
