@@ -101,26 +101,45 @@ for(const lang of ['en','ru','kk'])test(`${lang}: a subject without Grade 9 entr
 for(const lang of ['en','ru','kk'])test(`${lang}: Fit Finder completes the questionnaire, gives distinct matches and keeps answers out of storage`,async()=>{
   const app=await mount(lang);
   const originalStorage=[...app.stored];
+  const submit='#fit-form button[type="submit"]';
+  const blocked=()=>{
+    assert.ok(app.query(submit).disabled || app.query(submit).hasAttribute('disabled'));
+    const step=app.query('.fit-step').textContent;
+    app.query('#fit-form').dispatchEvent(new app.window.Event('submit',{bubbles:true,cancelable:true}));
+    assert.equal(app.query('.fit-step').textContent,step);
+  };
   const advance=()=>{
+    assert.equal(app.query(submit).hasAttribute('disabled'),false);
     if(lang!=='en')assertLocalized(app.window.document,`${lang} Fit Finder question`);
     app.query('#fit-form').dispatchEvent(new app.window.Event('submit',{bubbles:true,cancelable:true}));
   };
   app.click('nav [data-page="fit"]');
   app.click('[data-action="fit-next"]');
+  blocked();
   app.change('select[name="subject"]','topic-data');
   advance();
+  blocked();
   app.change('select[name="language"]','English');
   advance();
-  assert.equal(app.query('select[name="funding"]').options.length,5);
+  blocked();
+  assert.equal(app.query('select[name="funding"]').options.length,6);
   const preset='[data-action="fit-budget"][data-id="15000"]';
   const kzt=app.query(preset).textContent;
   app.click(preset);
   app.change('select[name="currency"]','USD');
   assert.notEqual(app.query(preset).textContent,kzt);
   assert.equal(app.query(preset).getAttribute('aria-pressed'),'true');
+  app.click('[data-action="fit-budget"][data-id="custom"]');
+  blocked();
+  app.input('input[name="budget"]','1000');
+  assert.equal(app.query(submit).hasAttribute('disabled'),false);
+  app.input('input[name="budget"]','');
+  blocked();
   app.click('[data-action="fit-budget"][data-id=""]');
+  assert.equal(app.query(submit).hasAttribute('disabled'),false);
   app.change('select[name="funding"]','tuition');
   advance();
+  blocked();
   app.click('[data-action="fit-priority"][data-id="projects"]');
   app.click('[data-action="fit-priority"][data-id="research"]');
   assert.equal(app.query('[data-id="research"] .fit-rank').textContent,'2');
@@ -133,6 +152,7 @@ for(const lang of ['en','ru','kk'])test(`${lang}: Fit Finder completes the quest
   const expectedStorage=new Map(originalStorage);
   const preferences=JSON.parse(expectedStorage.get('divergents.preferences'));
   expectedStorage.set('divergents.preferences',JSON.stringify({...preferences,currentGrade:'7'}));
+  blocked();
   app.change('select[name="stage"]','11');
   advance();
   assert.deepEqual([...app.stored],[...expectedStorage]);

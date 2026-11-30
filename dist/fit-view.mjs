@@ -8,10 +8,25 @@ import {findUniversityFits} from './fit-logic.mjs';
 export const newFit = () => ({
   step: -1,
   answers: {
-    subject: '', regions: [], language: '', budget: '', budgetChoice: '', currency: 'KZT',
-    funding: '', priorities: [], campus: '', stage: '', pathway: ''
+    subject: null, regions: [], language: null, budget: '', budgetChoice: null, currency: 'KZT',
+    funding: null, priorities: [], skipPriorities: false, campus: '', stage: null, pathway: ''
   }
 });
+
+export function fitStepAnswered({step, answers}) {
+  switch (step) {
+    case 0: return answers.subject !== null;
+    case 1: return answers.regions.length > 0 || answers.language !== null;
+    case 2:
+      if (answers.budgetChoice === 'custom') {
+        return answers.budget.trim() !== '' && Number.isFinite(Number(answers.budget)) && Number(answers.budget) >= 0;
+      }
+      return answers.budgetChoice !== null || answers.funding !== null;
+    case 3: return answers.priorities.length > 0 || answers.skipPriorities;
+    case 4: return answers.stage !== null;
+    default: return false;
+  }
+}
 
 const titles = ['What would you like to study?', 'Where would you study?', 'What can you spend?',
   'What matters to you at university?', 'How would you enter?'];
@@ -19,7 +34,7 @@ const regions = ['Kazakhstan', 'Europe', 'UK', 'Asia', 'North America', 'Latin A
 const groupTitles = {core: 'Closest matches', value: 'Cost and funding options', learning: 'Learning opportunities', explore: 'Worth exploring'};
 
 function select(name, label, options, current, escape, localized = false) {
-  return `<label>${label}<select name="${name}">${options.map(([id, text]) =>
+  return `<label>${label}<select name="${name}">${current === null ? '<option value="" selected disabled>Choose an answer</option>' : ''}${options.map(([id, text]) =>
     `<option ${localized ? "data-no-i18n" : ""} value="${escape(id)}" ${id === current ? 'selected' : ''}>${escape(text)}</option>`).join('')}</select></label>`;
 }
 
@@ -28,11 +43,11 @@ function questions(step, options) {
   const field = (key, label, values) => select(key, label, values, a[key], e);
   if (step === 0) {
     const topicOption = row => `<option data-no-i18n value="${row.id}" ${a.subject === row.id ? 'selected' : ''}>${e(row.labels[lang])}</option>`;
-    return `<label>Study Subjects<select name="subject"><option value="">Still exploring</option>${interests.map(group =>
+    return `<label>Study Subjects<select name="subject">${a.subject === null ? '<option value="" selected disabled>Choose an answer</option>' : ''}<option value="" ${a.subject === '' ? 'selected' : ''}>Still exploring</option>${interests.map(group =>
       `<optgroup label="${e(group.labels[lang])}">${topicOption(group)}${interestTopics.filter(row => row.parentId === group.id).map(topicOption).join('')}</optgroup>`).join('')}</select></label>`;
   }
   if (step === 1) {
-    return `<fieldset><legend>Regions</legend><p>Pick as many as you like, or leave blank for worldwide.</p>
+    return `<fieldset><legend>Regions</legend><p>Choose regions or a teaching language. Leave regions blank to search worldwide.</p>
       <div class="fit-regions">${regions.map(region =>
         `<label><input type="checkbox" name="regions" value="${region}" ${a.regions.includes(region) ? 'checked' : ''}> <span>${region === 'UK' ? 'United Kingdom' : region}</span></label>`).join('')}</div></fieldset>
       ${field('language', 'Teaching language', [['','Any language'], ...['English','Kazakh','Russian','German','Spanish','Japanese'].map(l => [l,l])])}`;
@@ -65,6 +80,7 @@ function questions(step, options) {
         return `<button type="button" class="fit-choice fit-priority" data-action="fit-priority" data-id="${id}" aria-pressed="${!!rank}" aria-disabled="${!rank && a.priorities.length >= 5}">
           <span aria-hidden="true">${icon}</span><span><strong>${title}</strong><small>${description}</small></span>${rank ? `<b class="fit-rank">${rank}</b>` : ''}</button>`;
       }).join('')}</div>
+      <button type="button" class="fit-choice" data-action="fit-priority" data-id="none" aria-pressed="${a.skipPriorities}">No preference</button>
       ${a.priorities.includes('campus') ? field('campus', 'Preferred campus setting', [['','No preference'], ['city','Close to a city centre'], ['campus','Campus with its own grounds']]) : ''}
       <p>Size, climate and student life are research prompts until the catalogue has comparable information.</p>`;
   }
@@ -130,6 +146,6 @@ export function fitPage(state, options) {
     <progress aria-label="Question progress" value="${step + 1}" max="${titles.length}"></progress>
     <h1 id="fit-question" tabindex="-1">${titles[step]}</h1>
     <div class="fit-fields">${questions(step, {...options, answers: state.answers})}</div>
-    <div class="fit-actions">${btn('fit-back','Back','secondary')}<button class="primary" type="submit">${step === titles.length - 1 ? 'See my matches' : 'Continue'}</button></div>
+    <div class="fit-actions">${btn('fit-back','Back','secondary')}<button class="primary" type="submit" ${fitStepAnswered(state) ? '' : 'disabled'}>${step === titles.length - 1 ? 'See my matches' : 'Continue'}</button></div>
   </form></div>`;
 }

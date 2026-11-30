@@ -390,3 +390,5 @@ dialog::backdrop { background: #00000050; backdrop-filter: blur(7px); -webkit-ba
 .school-grade p { color: var(--muted); font-size: .9rem; line-height: 1.5; margin: 10px 0 0; }
 .pathway-caption { font-size: .9rem; margin: 0 0 9px; }
 .fit-fields .school-grade { margin: 0; max-width: none; }
+
+.fit-actions button:disabled { background: #e5e5ea; color: #51515a; cursor: not-allowed; }
