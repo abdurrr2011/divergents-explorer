@@ -125,3 +125,8 @@ fitPhrases.push(
   ['Show both pathways', 'Показать оба пути', 'Екі жолды да көрсету'],
   ['Interface language, current grade, planned entry year, bookmarks and comparison choices stay in this browser.', 'Язык интерфейса, текущий класс, год поступления, избранное и сравнение сохраняются в этом браузере.', 'Интерфейс тілі, қазіргі сынып, түсу жылы, таңдаулылар мен салыстыру осы браузерде сақталады.']
 );
+
+fitPhrases.push(
+  ['Choose an answer','Выбери ответ','Жауапты таңда'],
+  ['Choose regions or a teaching language. Leave regions blank to search worldwide.','Выбери регионы или язык обучения. Если не выбрать регион, поиск пойдёт по всему миру.','Аймақтарды немесе оқу тілін таңда. Аймақ таңдалмаса, іздеу бүкіл әлемді қамтиды.']
+);

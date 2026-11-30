@@ -1,7 +1,7 @@
 import {currentGrade,schoolGradePicker} from './school-grade.mjs';
 import {budgetPreset, changeBudgetCurrency} from './fit-budget.mjs';
 import {togglePriority} from './fit-priorities.mjs';
-import {fitPage,newFit} from './fit-view.mjs';
+import {fitPage,fitStepAnswered,newFit} from './fit-view.mjs';
 import {programmeName} from './programme-names.mjs';
 import {campusPhotos,photoRecords} from './campus-photos.mjs';
 import {comparisonTests,nearestDeadline} from './comparison.mjs';
@@ -81,22 +81,27 @@ function showFitStep(step){
   window.scrollTo({top:0});
   ($('#fit-question') || $('#main')).focus({preventScroll:true});
 }
+function updateFitContinue(){
+  const submit=$('#fit-form button[type="submit"]');
+  if(submit)submit.disabled=!fitStepAnswered(fit);
+}
 document.addEventListener('submit',event=>{
   if(event.target.id!=='fit-form')return;
   event.preventDefault();
-  for(const input of event.target.querySelectorAll('input[name],select[name]')){
-    if(input.name==='regions')continue;
-    fit.answers[input.name]=input.value??'';
-  }
-  if(fit.step===1)fit.answers.regions=[...event.target.querySelectorAll('input[name="regions"]')].filter(input=>input.checked??input.hasAttribute('checked')).map(input=>input.value);
+  if(!fitStepAnswered(fit) || event.target.checkValidity?.()===false)return;
   showFitStep(fit.step+1);
+});
+document.addEventListener('input',event=>{
+  if(event.target.name!=='budget' || !event.target.closest('#fit-form'))return;
+  fit.answers.budget=event.target.value;
+  updateFitContinue();
 });
 document.addEventListener('change',event=>{
   const input=event.target;
   if(!input.closest('#fit-form'))return;
   if(input.name==='regions'){
     const regions=new Set(fit.answers.regions);
-    if(input.checked)regions.add(input.value);
+    if(input.checked ?? input.hasAttribute('checked'))regions.add(input.value);
     else regions.delete(input.value);
     fit.answers.regions=[...regions];
   }else if(input.name==='currency'){
@@ -104,6 +109,7 @@ document.addEventListener('change',event=>{
     render();
     $('select[name="currency"]')?.focus();
   }else if(Object.hasOwn(fit.answers,input.name))fit.answers[input.name]=input.value;
+  updateFitContinue();
 });
 document.addEventListener('click',event=>{
   const card=event.target.closest('[data-action]');
@@ -114,7 +120,13 @@ document.addEventListener('click',event=>{
     if(id!==fit.answers.budgetChoice)fit.answers.budget=id && id!=='custom' ? String(budgetPreset(Number(id),fit.answers.currency)) : '';
     fit.answers.budgetChoice=id;
   }else {
-    fit.answers.priorities=togglePriority(fit.answers.priorities,id);
+    if(id==='none'){
+      fit.answers.skipPriorities=!fit.answers.skipPriorities;
+      fit.answers.priorities=[];
+    }else{
+      fit.answers.priorities=togglePriority(fit.answers.priorities,id);
+      fit.answers.skipPriorities=false;
+    }
   }
   render();
   const target=id==='custom' ? $('input[name="budget"]') :
