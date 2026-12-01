@@ -11,7 +11,7 @@ English · [Русский](docs/README.ru.md) · [Қазақша](docs/README.k
 
 A multilingual college and university explorer for students in Kazakhstan, developed for private review by Divergents Leadership School.
 
-[Private application](https://divergents-university-college-explorer.surecarrot2.chatgpt.site) · [Project handbook](docs/PROJECT-HANDBOOK.md) · [Maintenance guide](docs/MAINTENANCE.md) · [Roadmap](docs/ROADMAP.md) · [Changelog](CHANGELOG.md) · [Project status](PROJECT_STATUS.md) · [Troubleshooting](TROUBLESHOOTING.md)
+[Open explorer](https://divergents-university-college-explorer.surecarrot2.chatgpt.site) · [Project handbook](docs/PROJECT-HANDBOOK.md) · [Maintenance guide](docs/MAINTENANCE.md) · [Roadmap](docs/ROADMAP.md) · [Changelog](CHANGELOG.md) · [Project status](PROJECT_STATUS.md) · [Troubleshooting](TROUBLESHOOTING.md)
 
 ## What students can do
 
@@ -23,18 +23,22 @@ A multilingual college and university explorer for students in Kazakhstan, devel
 - Check tuition in its native currency, scholarship coverage, exams and sourced deadlines.
 - Explore real campus photography with recorded credits and provenance.
 
+## Accounts and admin panel
+
+The code includes optional account sync and an admin panel. Account mode is disabled in the public build. A browser-only demo mode is available for local testing; see [docs/ACCOUNTS.md](docs/ACCOUNTS.md) to connect Supabase.
+
 ## Current coverage
 
 | Catalogue | Records |
 | --- | ---: |
-| Institutions | 33 |
-| Programmes and major options | 78 |
-| Admissions routes | 84 |
-| Official source records | 205 |
-| Campus photo records | 33 |
+| Institutions | 54 |
+| Programmes and major options | 99 |
+| Admissions routes | 105 |
+| Official source records | 254 |
+| Campus photo records | 33 (placeholders for 21 new institutions) |
 | Interface languages | 3 |
 
-The subject menu has 40 specific specialities inside 12 broader groups. Each specific topic links to actual researched programmes. These are browsing choices, not additional degree records. The Country control opens the region menu, then the countries inside the selected region; Kazakhstan also has a shortcut. Internal classification supports 120 subject categories and navigation includes 249 countries and territories. Data Science has 12 degree/major options at 11 institutions. All 12 broad interests have real examples. Coverage is still sparse in transport, teaching, languages, services, Africa and Latin America. See the [latest research notes](docs/EXPANSION-MORE.md) and [expansion priorities](docs/ROADMAP.md).
+The subject menu has 40 specific specialities inside 12 broader groups. Each specific topic links to actual researched programmes. These are browsing choices, not additional degree records. The Country control opens the region menu, then the countries inside the selected region; Kazakhstan also has a shortcut. Internal classification supports 120 subject categories and navigation includes 249 countries and territories. Data Science has 12 degree/major options at 11 institutions. All 12 broad interests have real examples. Batch 2 added transport (pilot), teaching (physics), veterinary, tourism, sport and petroleum routes, plus an “If you are under 18” note on international routes. Coverage is still sparse in languages, services, Africa and Latin America. See the [latest research notes](docs/EXPANSION-MORE.md) and [expansion priorities](docs/ROADMAP.md).
 
 Source cycles stay independent of the student's planned entry year. Unknown eligibility, costs and tests remain explicit. A sourced listing does not guarantee admission, diploma recognition or funding.
 
@@ -63,7 +67,7 @@ public/media/     Local campus photographs
 tests/            Logic and DOM journey checks
 scripts/          Build, catalogue validation and source-link checks
 docs/             Schema, evidence, coverage, handoff and maintenance
-.openai/          Existing private Sites hosting identity
+.openai/          Existing Sites hosting identity
 ```
 
 ## Architecture
@@ -88,7 +92,7 @@ Browser visual QA is still pending because supported browser controls were unava
 
 ## Privacy, access and media
 
-The deployed application remains owner-private. The source repository is public at the owner's explicit request. This does not authorise public or school-wide access to the deployed application. Credentials, student records and local work files must never be committed.
+The catalogue and source repository are public. Account features are disabled for the public release. Credentials, student records and local work files must never be committed.
 
 Photograph and taxonomy licences are recorded separately. Reuse terms for three source photographs covering four institution records need confirmation before wider distribution. See [photo credits](docs/PHOTO-CREDITS.md) and [licensing](LICENSE.md).
 

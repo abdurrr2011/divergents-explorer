@@ -92,7 +92,8 @@ export const interestTopics = [
     "id": "topic-mechanical",
     "parentId": "engineering",
     "programmeIds": [
-      "ex-prog-tum-mechanical"
+      "ex-prog-tum-mechanical",
+      "b2-p-bme-mech"
     ],
     "labels": {
       "en": "Mechanical Engineering",
@@ -232,7 +233,8 @@ export const interestTopics = [
     "parentId": "business",
     "programmeIds": [
       "prog-aalto-economics",
-      "aw-p-hkust-maec"
+      "aw-p-hkust-maec",
+      "b1-p-yon-econ"
     ],
     "labels": {
       "en": "Economics",
@@ -268,7 +270,10 @@ export const interestTopics = [
     "id": "topic-medicine",
     "parentId": "health",
     "programmeIds": [
-      "xk-p-med"
+      "xk-p-med",
+      "b1-p-deb-medicine",
+      "b1-p-zju-mbbs",
+      "b2-p-amu-med"
     ],
     "labels": {
       "en": "Medicine",
@@ -339,7 +344,8 @@ export const interestTopics = [
     "programmeIds": [
       "aw-p-uba-design",
       "ex-prog-asu-graphic",
-      "km-p-sdu-multimedia"
+      "km-p-sdu-multimedia",
+      "b2-p-kaznai-graphic"
     ],
     "labels": {
       "en": "Graphic Design",
@@ -482,7 +488,9 @@ export const interestTopics = [
     "programmeIds": [
       "xk-p-sdu",
       "wm-p-waikato-primary",
-      "km-p-sdu-primary"
+      "km-p-sdu-primary",
+      "b1-p-abai-languages",
+      "b2-p-buk-physics"
     ],
     "labels": {
       "en": "Teacher Education",
@@ -535,7 +543,9 @@ export const interestTopics = [
     "id": "topic-environment",
     "parentId": "nature",
     "programmeIds": [
-      "exp-aw-p-waikato"
+      "exp-aw-p-waikato",
+      "b1-p-kaznaru-ecology",
+      "b1-p-wur-env"
     ],
     "labels": {
       "en": "Environmental Science",
@@ -570,7 +580,10 @@ export const interestTopics = [
     "parentId": "services",
     "programmeIds": [
       "exp-aw-p-apu",
-      "km-p-kaznu-tour"
+      "km-p-kaznu-tour",
+      "b1-p-iuth-tourism",
+      "b1-p-bil-thm",
+      "b2-p-turan-tourism"
     ],
     "labels": {
       "en": "Tourism",
@@ -587,7 +600,9 @@ export const interestTopics = [
     "id": "topic-hospitality",
     "parentId": "services",
     "programmeIds": [
-      "extra-taylor-hospitality"
+      "extra-taylor-hospitality",
+      "b1-p-bil-thm",
+      "b1-p-iuth-tourism"
     ],
     "labels": {
       "en": "Hospitality Management",
@@ -639,7 +654,9 @@ export const interestTopics = [
     "id": "topic-logistics",
     "parentId": "transport",
     "programmeIds": [
-      "km-p-kaznu-logistics"
+      "km-p-kaznu-logistics",
+      "b1-p-alt-logistics",
+      "b1-p-itu-maritime"
     ],
     "labels": {
       "en": "Logistics",

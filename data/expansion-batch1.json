@@ -1,0 +1,1416 @@
+{
+  "institutions": [
+    {
+      "id": "b1-i-alt",
+      "name": "Mukhametzhan Tynyshpayev ALT University",
+      "country": "Kazakhstan",
+      "region": "Kazakhstan",
+      "city": "Almaty",
+      "aliases": [
+        "ALT University",
+        "Academy of Logistics and Transport",
+        "Академия логистики и транспорта",
+        "ALT Университет"
+      ],
+      "sourceIds": [
+        "b1-s-alt-bachelor"
+      ]
+    },
+    {
+      "id": "b1-i-abai",
+      "name": "Abai Kazakh National Pedagogical University",
+      "country": "Kazakhstan",
+      "region": "Kazakhstan",
+      "city": "Almaty",
+      "aliases": [
+        "KazNPU",
+        "Abai University",
+        "КазНПУ им. Абая",
+        "Абай атындағы ҚазҰПУ"
+      ],
+      "sourceIds": [
+        "b1-s-abai-list"
+      ]
+    },
+    {
+      "id": "b1-i-ablai",
+      "name": "Kazakh Ablai Khan University of International Relations and World Languages",
+      "country": "Kazakhstan",
+      "region": "Kazakhstan",
+      "city": "Almaty",
+      "aliases": [
+        "Ablai Khan University",
+        "KazUIRWL",
+        "КазУМОиМЯ",
+        "Абылай хан университеті"
+      ],
+      "sourceIds": [
+        "b1-s-ablai-bachelor"
+      ]
+    },
+    {
+      "id": "b1-i-kaznaru",
+      "name": "Kazakh National Agrarian Research University",
+      "country": "Kazakhstan",
+      "region": "Kazakhstan",
+      "city": "Almaty",
+      "aliases": [
+        "KazNARU",
+        "КазНАИУ",
+        "ҚазҰАЗУ",
+        "Аграрный университет"
+      ],
+      "sourceIds": [
+        "b1-s-kaznaru-eco"
+      ]
+    },
+    {
+      "id": "b1-i-iuth",
+      "name": "International University of Tourism and Hospitality",
+      "country": "Kazakhstan",
+      "region": "Kazakhstan",
+      "city": "Turkestan",
+      "aliases": [
+        "IUTH",
+        "МУТГ",
+        "Международный университет туризма и гостеприимства"
+      ],
+      "sourceIds": [
+        "b1-s-iuth-programmes"
+      ]
+    },
+    {
+      "id": "b1-i-debrecen",
+      "name": "University of Debrecen",
+      "country": "Hungary",
+      "region": "Europe",
+      "city": "Debrecen",
+      "aliases": [
+        "UD",
+        "Дебреценский университет",
+        "Дебрецен университеті"
+      ],
+      "sourceIds": [
+        "b1-s-deb-md"
+      ]
+    },
+    {
+      "id": "b1-i-wur",
+      "name": "Wageningen University & Research",
+      "country": "Netherlands",
+      "region": "Europe",
+      "city": "Wageningen",
+      "aliases": [
+        "WUR",
+        "Wageningen University",
+        "Вагенинген"
+      ],
+      "sourceIds": [
+        "b1-s-wur-bes"
+      ]
+    },
+    {
+      "id": "b1-i-bilkent",
+      "name": "Bilkent University",
+      "country": "Turkey",
+      "region": "Asia",
+      "city": "Ankara",
+      "aliases": [
+        "Bilkent",
+        "Билкент"
+      ],
+      "sourceIds": [
+        "b1-s-bil-thm"
+      ]
+    },
+    {
+      "id": "b1-i-yonsei",
+      "name": "Yonsei University",
+      "country": "South Korea",
+      "region": "Asia",
+      "city": "Seoul",
+      "aliases": [
+        "Yonsei",
+        "UIC",
+        "Underwood International College",
+        "Йонсе"
+      ],
+      "sourceIds": [
+        "b1-s-yon-faq"
+      ]
+    },
+    {
+      "id": "b1-i-itu",
+      "name": "Istanbul Technical University",
+      "country": "Turkey",
+      "region": "Asia",
+      "city": "Istanbul",
+      "aliases": [
+        "ITU",
+        "İTÜ",
+        "Стамбульский технический университет"
+      ],
+      "sourceIds": [
+        "b1-s-itu-prog"
+      ]
+    },
+    {
+      "id": "b1-i-zju",
+      "name": "Zhejiang University",
+      "country": "China",
+      "region": "Asia",
+      "city": "Hangzhou",
+      "aliases": [
+        "ZJU",
+        "Чжэцзянский университет"
+      ],
+      "sourceIds": [
+        "b1-s-zju-guide"
+      ]
+    }
+  ],
+  "programmes": [
+    {
+      "id": "b1-p-alt-logistics",
+      "institutionId": "b1-i-alt",
+      "name": "Logistics (by industry) — 6B11369",
+      "field": "Business & economics",
+      "subjectCodes": [
+        "1041"
+      ],
+      "qualification": "Bachelor’s degree",
+      "duration": "3 years for school leavers (official subject table)",
+      "credits": "Not yet verified",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Plan how goods and passengers move by road, rail, air and sea.",
+      "curriculum": "Transport modes, logistics basics and supply-chain planning; check the current study plan.",
+      "practical": "Programme-specific practice arrangements need verification.",
+      "campus": "Almaty",
+      "sourceIds": [
+        "b1-s-alt-bachelor",
+        "b1-s-alt-b095"
+      ],
+      "descriptionLanguage": "en"
+    },
+    {
+      "id": "b1-p-abai-languages",
+      "institutionId": "b1-i-abai",
+      "name": "Foreign language: two foreign languages — 6B01703",
+      "field": "Social sciences",
+      "subjectCodes": [
+        "0114",
+        "0231"
+      ],
+      "qualification": "Bachelor’s degree",
+      "duration": "To be confirmed",
+      "credits": "Not yet verified",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Train to teach two foreign languages at school.",
+      "curriculum": "Language practice, linguistics and foreign-language teaching methods; confirm the current study plan.",
+      "practical": "School teaching practice needs confirmation for the current study plan.",
+      "campus": "Almaty",
+      "sourceIds": [
+        "b1-s-abai-list",
+        "b1-s-abai-dept"
+      ],
+      "descriptionLanguage": "en"
+    },
+    {
+      "id": "b1-p-ablai-translation",
+      "institutionId": "b1-i-ablai",
+      "name": "Translation Studies (Eastern languages)",
+      "field": "Social sciences",
+      "subjectCodes": [
+        "0231"
+      ],
+      "qualification": "Bachelor of Humanities",
+      "duration": "4 years",
+      "credits": "Not yet verified",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Learn written and spoken translation with Arabic, Chinese or Korean.",
+      "curriculum": "Arabic, Chinese or Korean as the main language, English as the second foreign language, and written and oral translation.",
+      "practical": "Translation practice for different professional fields; confirm placement arrangements.",
+      "campus": "Almaty",
+      "sourceIds": [
+        "b1-s-ablai-transl"
+      ],
+      "descriptionLanguage": "en"
+    },
+    {
+      "id": "b1-p-kaznaru-ecology",
+      "institutionId": "b1-i-kaznaru",
+      "name": "Ecology — 6B05201",
+      "field": "Health & life sciences",
+      "subjectCodes": [
+        "0521"
+      ],
+      "qualification": "Bachelor of Natural Sciences",
+      "duration": "4 years",
+      "credits": "Not yet verified",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Study ecosystems, pollution and how to protect nature.",
+      "curriculum": "Ecology and nature-management trajectory; see the 2025–2029 programme document.",
+      "practical": "Programme-specific practice arrangements need verification.",
+      "campus": "Almaty",
+      "sourceIds": [
+        "b1-s-kaznaru-eco",
+        "b1-s-kaznaru-op"
+      ],
+      "descriptionLanguage": "en"
+    },
+    {
+      "id": "b1-p-iuth-tourism",
+      "institutionId": "b1-i-iuth",
+      "name": "Organization of the Tourism and Hospitality Industry — 6B11101",
+      "field": "Business & economics",
+      "subjectCodes": [
+        "1015",
+        "1013"
+      ],
+      "qualification": "Bachelor’s degree",
+      "duration": "3 years (university applicant page)",
+      "credits": "Not yet verified",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Learn how hotels, travel companies and tourist sites are run.",
+      "curriculum": "Tourism and hospitality management at Kazakhstan’s specialised state tourism university.",
+      "practical": "Programme-specific practice arrangements need verification.",
+      "campus": "Turkestan",
+      "sourceIds": [
+        "b1-s-iuth-programmes",
+        "b1-s-iuth-talapker"
+      ],
+      "descriptionLanguage": "en"
+    },
+    {
+      "id": "b1-p-deb-medicine",
+      "institutionId": "b1-i-debrecen",
+      "name": "Medicine (English-taught, Doctor of Medicine)",
+      "field": "Health & life sciences",
+      "subjectCodes": [
+        "0912"
+      ],
+      "qualification": "Doctor of Medicine",
+      "duration": "6 years",
+      "credits": "Not yet verified",
+      "languages": [
+        "English"
+      ],
+      "description": "Train to become a doctor in an English-taught six-year programme.",
+      "curriculum": "Six-year medical programme; students learn basic Hungarian from year three to talk with patients.",
+      "practical": "Clinical training details need confirmation in the current curriculum.",
+      "campus": "Debrecen",
+      "sourceIds": [
+        "b1-s-deb-md"
+      ],
+      "descriptionLanguage": "en"
+    },
+    {
+      "id": "b1-p-wur-env",
+      "institutionId": "b1-i-wur",
+      "name": "BSc Environmental Sciences",
+      "field": "Health & life sciences",
+      "subjectCodes": [
+        "0521"
+      ],
+      "qualification": "Bachelor of Science",
+      "duration": "3 years",
+      "credits": "Not yet verified",
+      "languages": [
+        "English"
+      ],
+      "description": "Study pollution, climate and resources to design sustainable solutions.",
+      "curriculum": "Natural, social and technological sciences combined to solve environmental problems.",
+      "practical": "Research and design projects; confirm details in the current study handbook.",
+      "campus": "Wageningen",
+      "sourceIds": [
+        "b1-s-wur-bes"
+      ],
+      "descriptionLanguage": "en"
+    },
+    {
+      "id": "b1-p-bil-thm",
+      "institutionId": "b1-i-bilkent",
+      "name": "Tourism and Hotel Management (B.Sc.)",
+      "field": "Business & economics",
+      "subjectCodes": [
+        "1015",
+        "1013"
+      ],
+      "qualification": "Bachelor of Science",
+      "duration": "4 years; an English Preparatory Program may be added",
+      "credits": "Not yet verified",
+      "languages": [
+        "English"
+      ],
+      "description": "Learn to manage hotels, restaurants and tourism businesses.",
+      "curriculum": "Hospitality and tourism management with two internship programmes.",
+      "practical": "Two internships are part of the programme; Erasmus exchange may be possible.",
+      "campus": "Ankara",
+      "sourceIds": [
+        "b1-s-bil-thm"
+      ],
+      "descriptionLanguage": "en"
+    },
+    {
+      "id": "b1-p-yon-econ",
+      "institutionId": "b1-i-yonsei",
+      "name": "Economics (Underwood International College)",
+      "field": "Business & economics",
+      "subjectCodes": [
+        "0311"
+      ],
+      "qualification": "Bachelor’s degree",
+      "duration": "To be confirmed",
+      "credits": "Not yet verified",
+      "languages": [
+        "English"
+      ],
+      "description": "Study how people, firms and governments make economic decisions, taught in English.",
+      "curriculum": "Common liberal-arts curriculum, then the Economics major in the Underwood Division.",
+      "practical": "Programme-specific practice arrangements need verification.",
+      "campus": "Seoul (Sinchon and Songdo campuses)",
+      "sourceIds": [
+        "b1-s-yon-econ",
+        "b1-s-yon-faq"
+      ],
+      "descriptionLanguage": "en"
+    },
+    {
+      "id": "b1-p-itu-maritime",
+      "institutionId": "b1-i-itu",
+      "name": "Maritime Transportation and Management Engineering (B.Sc.)",
+      "field": "Engineering",
+      "subjectCodes": [
+        "1041"
+      ],
+      "qualification": "Bachelor of Science",
+      "duration": "To be confirmed",
+      "credits": "Not yet verified",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Prepare to manage ships and maritime transport operations.",
+      "curriculum": "Ship management and operation, maritime transport and management engineering.",
+      "practical": "Programme-specific practice arrangements need verification.",
+      "campus": "Istanbul (Tuzla, Maritime Faculty)",
+      "sourceIds": [
+        "b1-s-itu-prog"
+      ],
+      "descriptionLanguage": "en"
+    },
+    {
+      "id": "b1-p-zju-mbbs",
+      "institutionId": "b1-i-zju",
+      "name": "Clinical Medicine (MBBS), English-taught",
+      "field": "Health & life sciences",
+      "subjectCodes": [
+        "0912"
+      ],
+      "qualification": "Bachelor of Medicine, Bachelor of Surgery",
+      "duration": "6 years",
+      "credits": "Not yet verified",
+      "languages": [
+        "English"
+      ],
+      "description": "Study medicine in English in a six-year MBBS programme.",
+      "curriculum": "Six-year English-taught MBBS; confirm the clinical training structure with the School of Medicine.",
+      "practical": "Clinical training details need confirmation in the current curriculum.",
+      "campus": "Hangzhou",
+      "sourceIds": [
+        "b1-s-zju-catalog"
+      ],
+      "descriptionLanguage": "en"
+    }
+  ],
+  "routes": [
+    {
+      "id": "b1-r-alt-logistics",
+      "programmeId": "b1-p-alt-logistics",
+      "cycle": "2026 admission calendar",
+      "eligibility": "Secondary-school completion and UNT with Mathematics and Geography as profile subjects; the current minimum score and grant competition need confirmation.",
+      "subjects": "Mathematics + Geography",
+      "tests": {
+        "UNT": {
+          "status": "required",
+          "detail": "UNT with Mathematics and Geography is listed for this programme. Current minimum score not verified."
+        },
+        "SAT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        }
+      },
+      "nextAction": "Compare this programme with the English-taught International Logistics option, then ask admissions about grant places.",
+      "sourceIds": [
+        "b1-s-alt-bachelor",
+        "b1-s-alt-b095"
+      ],
+      "name": "School-leaver UNT route",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "applicant": "Kazakhstan school leavers",
+      "recognition": "Domestic school-leaver route; confirm diploma and original-document requirements.",
+      "tuition": {
+        "amount": null,
+        "currency": "KZT",
+        "period": "unknown",
+        "note": "Current domestic tuition and its billing period need verification."
+      },
+      "mandatoryFees": "Ask for the current mandatory-fee schedule.",
+      "living": "No verified living-cost estimate.",
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ]
+    },
+    {
+      "id": "b1-r-abai-languages",
+      "programmeId": "b1-p-abai-languages",
+      "cycle": "current catalogue",
+      "eligibility": "Secondary-school completion and UNT; profile subjects and the minimum score for teacher-training programmes need confirmation.",
+      "subjects": "To be confirmed with the admissions office.",
+      "tests": {
+        "UNT": {
+          "status": "required",
+          "detail": "UNT is part of domestic bachelor admission. Profile subjects and minimum score need confirmation."
+        },
+        "SAT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        }
+      },
+      "nextAction": "Ask admissions which two languages you can combine and which UNT subjects apply this year.",
+      "sourceIds": [
+        "b1-s-abai-list",
+        "b1-s-abai-dept"
+      ],
+      "name": "School-leaver UNT route",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "applicant": "Kazakhstan school leavers",
+      "recognition": "Domestic school-leaver route; confirm diploma and original-document requirements.",
+      "tuition": {
+        "amount": null,
+        "currency": "KZT",
+        "period": "unknown",
+        "note": "Current domestic tuition and its billing period need verification."
+      },
+      "mandatoryFees": "Ask for the current mandatory-fee schedule.",
+      "living": "No verified living-cost estimate.",
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ]
+    },
+    {
+      "id": "b1-r-ablai-translation",
+      "programmeId": "b1-p-ablai-translation",
+      "cycle": "current catalogue",
+      "eligibility": "Secondary-school completion and UNT; current profile subjects and minimum score need confirmation.",
+      "subjects": "To be confirmed with the admissions office.",
+      "tests": {
+        "UNT": {
+          "status": "required",
+          "detail": "Admission follows UNT results. Profile subjects and minimum score need confirmation."
+        },
+        "SAT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        }
+      },
+      "nextAction": "Choose which eastern language you want to study, then ask admissions about the UNT subjects.",
+      "sourceIds": [
+        "b1-s-ablai-transl",
+        "b1-s-ablai-bachelor"
+      ],
+      "name": "School-leaver UNT route",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "applicant": "Kazakhstan school leavers",
+      "recognition": "Domestic school-leaver route; confirm diploma and original-document requirements.",
+      "tuition": {
+        "amount": null,
+        "currency": "KZT",
+        "period": "unknown",
+        "note": "Current domestic tuition and its billing period need verification."
+      },
+      "mandatoryFees": "Ask for the current mandatory-fee schedule.",
+      "living": "No verified living-cost estimate.",
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ]
+    },
+    {
+      "id": "b1-r-kaznaru-ecology",
+      "programmeId": "b1-p-kaznaru-ecology",
+      "cycle": "current catalogue",
+      "eligibility": "Secondary-school completion and UNT; current profile subjects and minimum score need confirmation.",
+      "subjects": "To be confirmed with the admissions office.",
+      "tests": {
+        "UNT": {
+          "status": "required",
+          "detail": "UNT is part of domestic bachelor admission. Profile subjects and minimum score need confirmation."
+        },
+        "SAT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        }
+      },
+      "nextAction": "Read the Ecology programme document, then ask admissions about UNT subjects and grant places.",
+      "sourceIds": [
+        "b1-s-kaznaru-eco"
+      ],
+      "name": "School-leaver UNT route",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "applicant": "Kazakhstan school leavers",
+      "recognition": "Domestic school-leaver route; confirm diploma and original-document requirements.",
+      "tuition": {
+        "amount": null,
+        "currency": "KZT",
+        "period": "unknown",
+        "note": "Current domestic tuition and its billing period need verification."
+      },
+      "mandatoryFees": "Ask for the current mandatory-fee schedule.",
+      "living": "No verified living-cost estimate.",
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ]
+    },
+    {
+      "id": "b1-r-iuth-tourism",
+      "programmeId": "b1-p-iuth-tourism",
+      "cycle": "2026 admission",
+      "eligibility": "UNT with Geography and a foreign language; for 2026 the university asked for a total above 65 points and at least 5 points in each subject.",
+      "subjects": "Geography + Foreign language",
+      "tests": {
+        "UNT": {
+          "status": "required",
+          "detail": "UNT with Geography and a foreign language; 2026 rule: total above 65 and at least 5 points per subject."
+        },
+        "SAT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        }
+      },
+      "nextAction": "Check the 2027 applicant page for grant numbers and the document window.",
+      "sourceIds": [
+        "b1-s-iuth-talapker",
+        "b1-s-iuth-programmes"
+      ],
+      "name": "School-leaver UNT route",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "applicant": "Kazakhstan school leavers",
+      "recognition": "Domestic school-leaver route; confirm diploma and original-document requirements.",
+      "tuition": {
+        "amount": null,
+        "currency": "KZT",
+        "period": "unknown",
+        "note": "Current domestic tuition and its billing period need verification."
+      },
+      "mandatoryFees": "Ask for the current mandatory-fee schedule.",
+      "living": "No verified living-cost estimate.",
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ]
+    },
+    {
+      "id": "b1-r-deb-medicine",
+      "programmeId": "b1-p-deb-medicine",
+      "name": "International applicant · entrance exam",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "cycle": "September 2027 intake",
+      "applicant": "International applicants with a secondary school-leaving certificate",
+      "eligibility": "Online application with school documents, followed by the university entrance procedure for medical programmes. Check the published exam topics before applying.",
+      "recognition": "Confirm that a Kazakhstan Grade 11 attestat meets the entry level.",
+      "subjects": "Entrance exam topics are published by the university; check them before applying.",
+      "tests": {
+        "UNT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "SAT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "English proficiency is assessed in the admissions procedure; confirm accepted evidence."
+        }
+      },
+      "tuition": {
+        "amount": 16900,
+        "currency": "USD",
+        "period": "year",
+        "note": "2026/27 figure from the university’s regional office; includes health insurance, medical check-up and student card. Confirm the 2027/28 fee."
+      },
+      "mandatoryFees": "Application fee USD 150 and entrance exam fee USD 350 (2026/27).",
+      "living": "No verified living-cost estimate.",
+      "nextAction": "Download the entrance-exam topics and ask about scholarship options for Kazakhstan citizens.",
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ],
+      "sourceIds": [
+        "b1-s-deb-apply",
+        "b1-s-deb-md",
+        "b1-s-deb-fees",
+        "b1-s-deb-cost"
+      ],
+      "under18": "Not verified for this university: ask whether students under 18 need a parent’s written consent or a guardian in the country."
+    },
+    {
+      "id": "b1-r-wur-env",
+      "programmeId": "b1-p-wur-env",
+      "name": "Non-EU bachelor applicant",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "cycle": "2027/28",
+      "applicant": "Non-EU/EFTA applicants with an international secondary diploma",
+      "eligibility": "Secondary diploma at least equal to Dutch VWO level, with mathematics, physics and chemistry. Certified documents are due by 1 July for non-EU applicants.",
+      "recognition": "Whether a Kazakhstan Grade 11 attestat equals VWO level is assessed individually; ask admissions before applying.",
+      "subjects": "Mathematics + Physics + Chemistry",
+      "tests": {
+        "UNT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "SAT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "English-language requirements were not checked for this record."
+        }
+      },
+      "tuition": {
+        "amount": 18800,
+        "currency": "EUR",
+        "period": "year",
+        "note": "Official estimate for non-EU/EFTA students in 2027/28."
+      },
+      "mandatoryFees": "Non-EU students are invoiced for first-year tuition, 12.5 months of living allowance, insurance and the residence permit before enrolment.",
+      "living": "Paid upfront as a 12.5-month living allowance on the first invoice; amount not recorded here.",
+      "nextAction": "Ask admissions whether your attestat and school subjects meet the VWO-level requirement.",
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ],
+      "sourceIds": [
+        "b1-s-wur-intl",
+        "b1-s-wur-cost",
+        "b1-s-wur-apply"
+      ],
+      "under18": "Not verified for this university: ask whether students under 18 need a parent’s written consent or a guardian in the country."
+    },
+    {
+      "id": "b1-r-bil-thm",
+      "programmeId": "b1-p-bil-thm",
+      "name": "International undergraduate applicant",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "cycle": "2026–2027 fees; 2027 intake to confirm",
+      "applicant": "International applicants admitted from abroad",
+      "eligibility": "Admission is based on high-school grades and national or international exam results; confirm the accepted exams and minimum scores for Kazakhstan applicants.",
+      "recognition": "Confirm acceptance of the Kazakhstan attestat and UNT.",
+      "subjects": "To be confirmed with the admissions office.",
+      "tests": {
+        "UNT": {
+          "status": "unknown",
+          "detail": "Whether UNT is accepted was not confirmed."
+        },
+        "SAT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "English proficiency rules and the Preparatory Program placement were not checked."
+        }
+      },
+      "tuition": {
+        "amount": 18400,
+        "currency": "USD",
+        "period": "year",
+        "note": "Fee for students admitted in 2026, academic year 2026–2027, including 10% VAT. Confirm the 2027 entry fee."
+      },
+      "mandatoryFees": "Ask for the current mandatory-fee schedule.",
+      "living": "No verified living-cost estimate.",
+      "nextAction": "Apply for financial assistance in the same application and ask which exam results count for Kazakhstan.",
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ],
+      "sourceIds": [
+        "b1-s-bil-fee",
+        "b1-s-bil-thm"
+      ],
+      "under18": "Not verified for this university: ask whether students under 18 need a parent’s written consent or a guardian in the country."
+    },
+    {
+      "id": "b1-r-yon-econ",
+      "programmeId": "b1-p-yon-econ",
+      "name": "International student track",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "cycle": "Fall 2027",
+      "applicant": "International students: applicant and both parents are non-Korean citizens",
+      "eligibility": "Applicant and both parents must be non-Korean citizens. From the 2027 intake, proof of English proficiency or an equivalent is required.",
+      "recognition": "Confirm acceptance of the Kazakhstan attestat.",
+      "subjects": "To be confirmed with the admissions office.",
+      "tests": {
+        "UNT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "SAT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "required",
+          "detail": "From the 2027 intake UIC requires documents proving English proficiency or an equivalent."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "KRW",
+        "period": "unknown",
+        "note": "Tuition was not checked for this record."
+      },
+      "mandatoryFees": "Ask for the current mandatory-fee schedule.",
+      "living": "No verified living-cost estimate.",
+      "nextAction": "Watch for the Fall 2027 second-round dates in March 2027 and prepare English evidence now.",
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ],
+      "sourceIds": [
+        "b1-s-yon-adm",
+        "b1-s-yon-faq"
+      ],
+      "under18": "Not verified for this university: ask whether students under 18 need a parent’s written consent or a guardian in the country."
+    },
+    {
+      "id": "b1-r-itu-maritime",
+      "programmeId": "b1-p-itu-maritime",
+      "name": "International student quota",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "cycle": "2026–2027 fees",
+      "applicant": "International applicants admitted through the international student quota",
+      "eligibility": "Admission through ITU’s international student quota; accepted exams and minimum scores need confirmation.",
+      "recognition": "Confirm acceptance of the Kazakhstan attestat.",
+      "subjects": "To be confirmed with the admissions office.",
+      "tests": {
+        "UNT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "SAT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        }
+      },
+      "tuition": {
+        "amount": 119000,
+        "currency": "TRY",
+        "period": "year",
+        "note": "Faculty of Maritime fee for international-quota students admitted 2023–2027, academic year 2026–2027; paid in two instalments."
+      },
+      "mandatoryFees": "Ask for the current mandatory-fee schedule.",
+      "living": "No verified living-cost estimate.",
+      "nextAction": "Ask ITU’s international office which exam scores Kazakhstan applicants can submit.",
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ],
+      "sourceIds": [
+        "b1-s-itu-fee",
+        "b1-s-itu-prog"
+      ],
+      "under18": "Not verified for this university: ask whether students under 18 need a parent’s written consent or a guardian in the country."
+    },
+    {
+      "id": "b1-r-zju-mbbs",
+      "programmeId": "b1-p-zju-mbbs",
+      "name": "International undergraduate applicant (English-taught)",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "cycle": "2027",
+      "applicant": "International applicants with foreign citizenship",
+      "eligibility": "Online application; English-taught applicants take the CSCA with English as the exam language. Special citizenship rules apply to former Chinese citizens.",
+      "recognition": "Confirm acceptance of the Kazakhstan attestat.",
+      "subjects": "To be confirmed with the admissions office.",
+      "tests": {
+        "UNT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "SAT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "alternative",
+          "detail": "IELTS Academic 6.0 overall with at least 5.0 in each component."
+        },
+        "TOEFL": {
+          "status": "alternative",
+          "detail": "TOEFL iBT 75 with at least 15 in each section."
+        },
+        "ENGLISH": {
+          "status": "required",
+          "detail": "English proficiency is required; IELTS, TOEFL, Cambridge CAE 170 or Duolingo 100 are listed."
+        }
+      },
+      "tuition": {
+        "amount": 68000,
+        "currency": "CNY",
+        "period": "year",
+        "note": "2027 English-taught programme catalogue."
+      },
+      "mandatoryFees": "Application fee RMB 800 (non-refundable).",
+      "living": "No verified living-cost estimate.",
+      "nextAction": "Register for the CSCA in English and book IELTS or TOEFL early.",
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ],
+      "sourceIds": [
+        "b1-s-zju-guide",
+        "b1-s-zju-catalog"
+      ],
+      "under18": "Not verified for this university: ask whether students under 18 need a parent’s written consent or a guardian in the country."
+    }
+  ],
+  "awards": [
+    {
+      "id": "b1-a-bil-waiver",
+      "routeIds": [
+        "b1-r-bil-thm"
+      ],
+      "name": "Bilkent tuition waiver scholarships for international students",
+      "coverage": "partial",
+      "benefits": "Tuition waivers of 20%, 40%, 60%, 80% or 100%; accommodation scholarships for a limited number of top full-waiver students.",
+      "eligibility": "International applicants who request financial assistance; evaluated on school grades, exam scores and programme choice.",
+      "application": "Request financial assistance in the international application.",
+      "renewal": "Up to 4 semesters of English Preparatory Program and up to 10 semesters of a 4-year programme; academic conditions apply.",
+      "upfront": "Remaining tuition, housing and living costs if the waiver is below 100%.",
+      "cycle": "current catalogue",
+      "sourceIds": [
+        "b1-s-bil-sch"
+      ]
+    }
+  ],
+  "deadlines": [
+    {
+      "id": "b1-d-deb-sep27",
+      "routeIds": [
+        "b1-r-deb-medicine"
+      ],
+      "type": "admission",
+      "label": "Application deadline for the September 2027 intake",
+      "date": "2027-05-15",
+      "time": null,
+      "timezone": null,
+      "cycle": "September 2027 intake",
+      "applicant": "International applicants with a secondary school-leaving certificate",
+      "status": "confirmed",
+      "nextAction": "Apply early: applications are assessed continuously and seats can fill up.",
+      "sourceIds": [
+        "b1-s-deb-apply"
+      ]
+    },
+    {
+      "id": "b1-d-wur-docs",
+      "routeIds": [
+        "b1-r-wur-env"
+      ],
+      "type": "document",
+      "label": "Certified admission documents for non-EU applicants (1 July in the current rules)",
+      "date": null,
+      "time": null,
+      "timezone": null,
+      "cycle": "2027/28",
+      "applicant": "Non-EU/EFTA applicants with an international secondary diploma",
+      "status": "awaiting_publication",
+      "nextAction": "Check the 2027 dates in Studielink and the WUR portal before planning.",
+      "sourceIds": [
+        "b1-s-wur-apply",
+        "b1-s-wur-cost"
+      ]
+    },
+    {
+      "id": "b1-d-yon-fall27",
+      "routeIds": [
+        "b1-r-yon-econ"
+      ],
+      "type": "admission",
+      "label": "Fall 2027 second-round application (dates to be announced in March 2027)",
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "cycle": "Fall 2027",
+      "applicant": "International students: applicant and both parents are non-Korean citizens",
+      "status": "awaiting_publication",
+      "nextAction": "Check the UIC admissions page in March 2027.",
+      "sourceIds": [
+        "b1-s-yon-adm"
+      ]
+    },
+    {
+      "id": "b1-d-zju-mbbs",
+      "routeIds": [
+        "b1-r-zju-mbbs"
+      ],
+      "type": "admission",
+      "label": "Application deadline for English-taught Clinical Medicine (2027)",
+      "date": "2027-05-31",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "cycle": "2027",
+      "applicant": "International applicants with foreign citizenship",
+      "status": "confirmed",
+      "nextAction": "Pay the application fee before the deadline, or the application is invalid.",
+      "sourceIds": [
+        "b1-s-zju-catalog",
+        "b1-s-zju-guide"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "b1-s-alt-bachelor",
+      "url": "https://alt.edu.kz/en/admission/bachelor-degree/",
+      "title": "ALT University: bachelor admission and subject table",
+      "checked": "2026-11-30",
+      "cycle": "2026 admission calendar",
+      "applicant": "Kazakhstan school leavers",
+      "status": "partial",
+      "note": "Official page checked through indexed text: UNT stages, enrolment window and the Mathematics + Geography pairing for 6B11369. Current languages and fees need confirmation."
+    },
+    {
+      "id": "b1-s-alt-b095",
+      "url": "https://alt.edu.kz/ru/postupayushhim/bakalavriat/b095-transportnye-uslugi/",
+      "title": "ALT University: B095 Transport services programmes",
+      "checked": "2026-11-30",
+      "cycle": "current catalogue",
+      "applicant": "Kazakhstan school leavers",
+      "status": "partial",
+      "note": "Lists Logistics (by industry) and International Logistics (in English). Grant and score figures on this page are undated and not used."
+    },
+    {
+      "id": "b1-s-abai-list",
+      "url": "https://abaiuniversity.edu.kz/en/3028/page/",
+      "title": "Abai KazNPU: bachelor programme list",
+      "checked": "2026-11-30",
+      "cycle": "current catalogue",
+      "applicant": "Kazakhstan school leavers",
+      "status": "partial",
+      "note": "Official list includes 6B01703 Foreign language: two foreign languages. Duration, languages and UNT pairing need confirmation."
+    },
+    {
+      "id": "b1-s-abai-dept",
+      "url": "https://abaiuniversity.edu.kz/ru/499/page/",
+      "title": "Abai KazNPU: Department of Foreign Languages",
+      "checked": "2026-11-30",
+      "cycle": "current catalogue",
+      "applicant": "Kazakhstan school leavers",
+      "status": "partial",
+      "note": "Department page names the 6B01703 programme and its teaching focus."
+    },
+    {
+      "id": "b1-s-ablai-transl",
+      "url": "https://www.ablaikhan.kz/ru/for-applicants/for-applicants/our-faculties/%D0%B1%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0%D0%B2%D1%80%D0%B8%D0%B0%D1%82/%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5-%D0%B4%D0%B5%D0%BB%D0%BE.html",
+      "title": "Ablai Khan University: Translation Studies (Eastern languages)",
+      "checked": "2026-11-30",
+      "cycle": "current catalogue",
+      "applicant": "Kazakhstan school leavers",
+      "status": "partial",
+      "note": "Official programme page: 4 years, Arabic, Chinese or Korean with English as the second foreign language."
+    },
+    {
+      "id": "b1-s-ablai-bachelor",
+      "url": "https://www.ablaikhan.kz/en/for-applicants/for-applicants.html",
+      "title": "Ablai Khan University: undergraduate applicants",
+      "checked": "2026-11-30",
+      "cycle": "current catalogue",
+      "applicant": "Kazakhstan school leavers",
+      "status": "partial",
+      "note": "Applicants are invited after UNT results; the page lists a 20 June – 20 August window without a year."
+    },
+    {
+      "id": "b1-s-kaznaru-eco",
+      "url": "https://www.kaznaru.edu.kz/page/specialty/?name=ekologiia&lang=ru",
+      "title": "KazNARU: Ecology specialty page",
+      "checked": "2026-11-30",
+      "cycle": "current catalogue",
+      "applicant": "Kazakhstan school leavers",
+      "status": "partial",
+      "note": "Official page: 6B05201 Ecology, 4 years, Bachelor of Natural Sciences, ecology and nature management trajectory."
+    },
+    {
+      "id": "b1-s-kaznaru-op",
+      "url": "https://www.kaznaru.edu.kz/en/op/71",
+      "title": "KazNARU: 6B05201 Ecology programme documents",
+      "checked": "2026-11-30",
+      "cycle": "2025–2029 programme",
+      "applicant": "Kazakhstan school leavers",
+      "status": "partial",
+      "note": "Programme and development-plan documents listed; full PDF not reviewed."
+    },
+    {
+      "id": "b1-s-iuth-talapker",
+      "url": "https://talapker.iuth.edu.kz/en/",
+      "title": "IUTH: applicant page 2026",
+      "checked": "2026-11-30",
+      "cycle": "2026 admission",
+      "applicant": "Kazakhstan school leavers",
+      "status": "partial",
+      "note": "States 3-year bachelor programmes and UNT Geography + Foreign language for B091 Tourism with a total above 65 points."
+    },
+    {
+      "id": "b1-s-iuth-programmes",
+      "url": "https://iuth.edu.kz/en/educational-programs/",
+      "title": "IUTH: educational programmes",
+      "checked": "2026-11-30",
+      "cycle": "current catalogue",
+      "applicant": "Kazakhstan school leavers",
+      "status": "partial",
+      "note": "Lists 6B11101 Organization of the Tourism and Hospitality Industry among bachelor programmes."
+    },
+    {
+      "id": "b1-s-deb-apply",
+      "url": "https://edu.unideb.hu/p/application-and-admission",
+      "title": "University of Debrecen: application deadlines",
+      "checked": "2026-11-30",
+      "cycle": "2027 intakes",
+      "applicant": "International applicants with a secondary school-leaving certificate",
+      "status": "verified",
+      "note": "Deadlines: 1 November 2026 for January/February 2027 and 15 May 2027 for September 2027 (all programmes)."
+    },
+    {
+      "id": "b1-s-deb-md",
+      "url": "https://edu.unideb.hu/page.php?id=51",
+      "title": "University of Debrecen: Medicine programme",
+      "checked": "2026-11-30",
+      "cycle": "current catalogue",
+      "applicant": "International applicants with a secondary school-leaving certificate",
+      "status": "partial",
+      "note": "Six-year English-taught Doctor of Medicine programme; basic Hungarian required from year three."
+    },
+    {
+      "id": "b1-s-deb-fees",
+      "url": "https://edu.unideb.hu/p/tuition-fee-application-entrance-fee",
+      "title": "University of Debrecen: fees",
+      "checked": "2026-11-30",
+      "cycle": "2026/27",
+      "applicant": "International applicants with a secondary school-leaving certificate",
+      "status": "partial",
+      "note": "Application fee USD 150 and entrance exam fee USD 350; tuition includes health insurance, medical check-up and student card."
+    },
+    {
+      "id": "b1-s-deb-cost",
+      "url": "https://southasia.edu.unideb.hu/blog/blog-details/university-of-debrecen-tuition-fees-and-total-cost-of-study-for-international-students/",
+      "title": "University of Debrecen regional office: tuition overview",
+      "checked": "2026-11-30",
+      "cycle": "2026/27",
+      "applicant": "International applicants with a secondary school-leaving certificate",
+      "status": "partial",
+      "note": "Lists Medicine tuition at about USD 16,900 a year; confirm on the main fee page."
+    },
+    {
+      "id": "b1-s-wur-bes",
+      "url": "https://www.wur.nl/en/education/bachelor/bachelors-environmental-sciences",
+      "title": "Wageningen: BSc Environmental Sciences",
+      "checked": "2026-11-30",
+      "cycle": "current catalogue",
+      "applicant": "Non-EU/EFTA applicants with an international secondary diploma",
+      "status": "verified",
+      "note": "3-year full-time English-taught programme; mathematics, physics and chemistry required."
+    },
+    {
+      "id": "b1-s-wur-intl",
+      "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/international-prior-education",
+      "title": "Wageningen: admission with international prior education",
+      "checked": "2026-11-30",
+      "cycle": "current catalogue",
+      "applicant": "Non-EU/EFTA applicants with an international secondary diploma",
+      "status": "partial",
+      "note": "Diploma must be at least equal to Dutch VWO level; subject requirements per programme."
+    },
+    {
+      "id": "b1-s-wur-cost",
+      "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors",
+      "title": "Wageningen: bachelor study expenses",
+      "checked": "2026-11-30",
+      "cycle": "2027/28 estimate",
+      "applicant": "Non-EU/EFTA applicants with an international secondary diploma",
+      "status": "partial",
+      "note": "Non-EU/EFTA tuition estimate EUR 18,800 for 2027/28; first invoice includes 12.5 months of living allowance, insurance and residence permit; due 1 July."
+    },
+    {
+      "id": "b1-s-wur-apply",
+      "url": "https://www.wur.nl/en/education-programmes/bachelor/practical-information/apply-for-a-bachelors-programme.htm",
+      "title": "Wageningen: apply for a bachelor’s programme",
+      "checked": "2026-11-30",
+      "cycle": "current catalogue",
+      "applicant": "Non-EU/EFTA applicants with an international secondary diploma",
+      "status": "partial",
+      "note": "Certified documents for non-EU/EFTA applicants are due by 1 July."
+    },
+    {
+      "id": "b1-s-bil-fee",
+      "url": "https://w3.bilkent.edu.tr/bilkent/international-and-other-students-tuition-fees/",
+      "title": "Bilkent: tuition for international students",
+      "checked": "2026-11-30",
+      "cycle": "2026–2027",
+      "applicant": "International applicants admitted from abroad",
+      "status": "verified",
+      "note": "Students admitted in 2026: USD 18,400 a year including 10% VAT."
+    },
+    {
+      "id": "b1-s-bil-sch",
+      "url": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+      "title": "Bilkent: scholarships for international students",
+      "checked": "2026-11-30",
+      "cycle": "current catalogue",
+      "applicant": "International applicants admitted from abroad",
+      "status": "verified",
+      "note": "Tuition waivers from 20% to 100% in 20% steps; limited accommodation scholarships for top full-waiver students."
+    },
+    {
+      "id": "b1-s-bil-thm",
+      "url": "https://thm.bilkent.edu.tr/home-turkish/",
+      "title": "Bilkent: Tourism and Hotel Management",
+      "checked": "2026-11-30",
+      "cycle": "current catalogue",
+      "applicant": "International applicants admitted from abroad",
+      "status": "partial",
+      "note": "B.Sc. programme with two internship programmes and Erasmus exchange options."
+    },
+    {
+      "id": "b1-s-yon-adm",
+      "url": "https://uic.yonsei.ac.kr/admission.php?mid=m04_02_02",
+      "title": "Yonsei UIC: international freshman admission",
+      "checked": "2026-11-30",
+      "cycle": "Spring/Fall 2027",
+      "applicant": "International students: applicant and both parents are non-Korean citizens",
+      "status": "verified",
+      "note": "Spring 2027 round closed 22 September 2026; Fall 2027 round dates to be announced (March 2027). English proficiency evidence required from the 2027 intake."
+    },
+    {
+      "id": "b1-s-yon-econ",
+      "url": "https://uic.yonsei.ac.kr/main/major.php?mid=m02_02_02",
+      "title": "Yonsei UIC: Economics major",
+      "checked": "2026-11-30",
+      "cycle": "current catalogue",
+      "applicant": "International students: applicant and both parents are non-Korean citizens",
+      "status": "partial",
+      "note": "Economics is one of five Underwood Division majors."
+    },
+    {
+      "id": "b1-s-yon-faq",
+      "url": "https://uic.yonsei.ac.kr/main/admission.asp?mid=m04_05",
+      "title": "Yonsei UIC: admission FAQ",
+      "checked": "2026-11-30",
+      "cycle": "current catalogue",
+      "applicant": "International students: applicant and both parents are non-Korean citizens",
+      "status": "partial",
+      "note": "All UIC courses are taught in English; citizenship rules for the international track."
+    },
+    {
+      "id": "b1-s-itu-fee",
+      "url": "https://www.sis.itu.edu.tr/EN/student/tuition-fee/fees/20271020/tutionfees.php",
+      "title": "ITU: 2026–2027 tuition fees",
+      "checked": "2026-11-30",
+      "cycle": "2026–2027",
+      "applicant": "International applicants admitted through the international student quota",
+      "status": "verified",
+      "note": "Faculty of Maritime, international-quota students admitted 2023–2027: TRY 119,000 a year in two instalments."
+    },
+    {
+      "id": "b1-s-itu-prog",
+      "url": "https://www.tyyc.itu.edu.tr/ProgramHakkinda.php?Program=DUI_LS&Dili=EN",
+      "title": "ITU: Maritime Transportation and Management Engineering",
+      "checked": "2026-11-30",
+      "cycle": "current catalogue",
+      "applicant": "International applicants admitted through the international student quota",
+      "status": "partial",
+      "note": "Programme profile: ship management and operation for national and international maritime transport."
+    },
+    {
+      "id": "b1-s-zju-guide",
+      "url": "https://iczu.zju.edu.cn/admissionsen/2026/1110/c95498a3225495/page.htm",
+      "title": "Zhejiang University: Application Guide for Undergraduate Programs 2027",
+      "checked": "2026-11-30",
+      "cycle": "2027",
+      "applicant": "International applicants with foreign citizenship",
+      "status": "verified",
+      "note": "Applications open until 28 February 2027 (some majors 31 May 2027); application fee RMB 800."
+    },
+    {
+      "id": "b1-s-zju-catalog",
+      "url": "https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/291c6d13-dfab-41be-9d98-116e62a17387.pdf",
+      "title": "Zhejiang University: English-taught Undergraduate Programs 2027",
+      "checked": "2026-11-30",
+      "cycle": "2027",
+      "applicant": "International applicants with foreign citizenship",
+      "status": "verified",
+      "note": "Clinical Medicine (MBBS): 6 years, RMB 68,000/year, deadline 31 May 2027; IELTS 6.0 (5.0 each) or TOEFL iBT 75 (15 each); CSCA in English."
+    }
+  ]
+}

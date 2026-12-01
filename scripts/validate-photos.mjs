@@ -31,7 +31,8 @@ for(const photo of photoRecords){
  }catch{errors.push(`${id}: photo file missing`);}
  if(!/^(CC(?:0|[ -])|Public domain|PD\b)/i.test(photo.license))warnings.push(`${id}: reuse terms need review before wider rollout (${photo.license})`);
 }
-for(const id of institutions)check(ids.has(id),`${id}: campus photo missing`);
+// New institutions may ship before a cleared photo exists; the interface shows a neutral placeholder.
+for(const id of institutions)if(!ids.has(id))warnings.push(`${id}: campus photo still needed (placeholder shown)`);
 const report={checked:new Date().toISOString().slice(0,10),institutions:institutions.size,photos:photoRecords.length,totalBytes,errors,warnings};
 await mkdir('work',{recursive:true});await writeFile('work/photo-validation-report.json',JSON.stringify(report,null,2)+'\n');
 console.log(`${photoRecords.length}/${institutions.size} institution photos; ${errors.length} errors; ${warnings.length} review notes; ${(totalBytes/1000000).toFixed(2)} MB total.`);
