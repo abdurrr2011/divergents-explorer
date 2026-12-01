@@ -11,7 +11,12 @@ export const interestTopics = [
       "nu-bsc-cs",
       "km-p-kimep-cs",
       "more-prog-unbc-cs",
-      "more-prog-twente-tcs"
+      "more-prog-twente-tcs",
+      "b3-p-iitu-cs",
+      "b3-p-card-cs",
+      "b3-p-wut-cs",
+      "b3-p-inha-cse",
+      "b3-p-tal-cyber"
     ],
     "labels": {
       "en": "Computer Science",
@@ -30,7 +35,9 @@ export const interestTopics = [
     "programmeIds": [
       "kz-aitu-college-software",
       "kz-uk-software",
-      "kz-aitu-se"
+      "kz-aitu-se",
+      "b3-p-auca-sfw",
+      "b3-p-inha-cse"
     ],
     "labels": {
       "en": "Software Engineering",
@@ -93,7 +100,8 @@ export const interestTopics = [
     "parentId": "engineering",
     "programmeIds": [
       "ex-prog-tum-mechanical",
-      "b2-p-bme-mech"
+      "b2-p-bme-mech",
+      "b3-p-ku-eng"
     ],
     "labels": {
       "en": "Mechanical Engineering",
@@ -399,7 +407,8 @@ export const interestTopics = [
     "id": "topic-art",
     "parentId": "creative",
     "programmeIds": [
-      "prog-berea-art"
+      "prog-berea-art",
+      "b3-p-kcons-instr"
     ],
     "labels": {
       "en": "Fine Arts",
@@ -416,7 +425,8 @@ export const interestTopics = [
     "id": "topic-architecture",
     "parentId": "creative",
     "programmeIds": [
-      "aw-p-uct-bas"
+      "aw-p-uct-bas",
+      "b3-p-pm-arch"
     ],
     "labels": {
       "en": "Architecture",
@@ -434,7 +444,8 @@ export const interestTopics = [
     "parentId": "society",
     "programmeIds": [
       "prog-smc-psychology",
-      "exp-aw-p-monash"
+      "exp-aw-p-monash",
+      "b3-p-almau-psy"
     ],
     "labels": {
       "en": "Psychology",
