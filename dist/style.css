@@ -1079,3 +1079,15 @@ dialog[open] { animation: sheet-in .5s var(--spring) both; }
   .header-inner nav button { padding: 8px 8px; font-size: 12.5px; }
 }
 @media (min-width: 701px) and (max-width: 760px) { .header-inner nav button { padding: 8px 6px; font-size: 12px; } }
+
+/* Search suggestions */
+.search-wrap { position: relative; }
+.search-suggest { position: absolute; z-index: 15; top: calc(100% + 8px); left: 0; right: 0; max-height: min(420px, 60vh); overflow: auto; padding: 6px; border-radius: 16px; background: var(--paper); box-shadow: 0 0 0 .5px var(--hairline), var(--lift); transform-origin: top center; animation: suggest-in .22s var(--ease-out) both; }
+@keyframes suggest-in { from { opacity: 0; transform: translateY(-4px) scale(.98); } }
+.suggest-item { display: grid; grid-template-columns: 44px minmax(0,1fr); align-items: center; gap: 12px; min-height: 56px; padding: 6px 10px 6px 6px; border-radius: 11px; cursor: pointer; }
+.suggest-item:hover, .suggest-item[aria-selected=true] { background: var(--fill); }
+.suggest-item img, .suggest-ph { width: 44px; height: 44px; border-radius: 9px; object-fit: cover; background: var(--fill); }
+.suggest-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.suggest-text strong { font-size: 15px; font-weight: 600; letter-spacing: -.01em; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.suggest-text small { font-size: 13px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { .search-suggest { animation: none; } }
