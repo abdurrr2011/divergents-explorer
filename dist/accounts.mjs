@@ -36,30 +36,62 @@ export function createAccounts(ctx) {
 
   const isAdmin = () => profile?.role === 'admin' && !profile.blocked;
 
-  async function refreshProfile({merge = false} = {}) {
-    profile = user ? await backend.profile.get().catch(() => null) : null;
-    if (profile?.blocked) { await backend.auth.signOut(); user = null; profile = null; toast('Your account is blocked. Contact the school administrator.'); }
-    if (user && merge) {
-      const server = await backend.lists.load().catch(() => ({saved: [], compare: []}));
-      const local = ctx.getLists();
-      const saved = [...new Set([...server.saved, ...local.saved])].filter(ctx.routeExists);
-      const compare = [...new Set([...server.compare, ...local.compare])].filter(ctx.routeExists).slice(0, 3);
-      ctx.setLists(saved, compare);
-      await backend.lists.save(saved, compare).catch(() => {});
-    }
+  let guestLists = ctx.getLists();
+  let sessionId = null;
+  let sessionRevision = 0;
+  let listsReady = false;
+
+  async function refreshProfile() {
+    const revision = sessionRevision;
+    const next = user ? await backend.profile.get().catch(() => null) : null;
+    if (revision !== sessionRevision) return;
+    profile = next;
     if (ctx.page() === 'admin' && !isAdmin()) ctx.go('explore'); else ctx.render();
   }
 
+  async function switchSession(next) {
+    const nextId = next?.id ?? null;
+    if (nextId === sessionId) return;
+    const revision = ++sessionRevision;
+    if (!sessionId) guestLists = ctx.getLists();
+    sessionId = nextId;
+    user = next;
+    profile = null;
+    listsReady = false;
+    if (!next) {
+      ctx.setLists(guestLists.saved, guestLists.compare);
+      await refreshProfile();
+      return;
+    }
+    ctx.setLists([], []);
+    if (ctx.page() === 'admin') ctx.go('explore'); else ctx.render();
+    await refreshProfile();
+    if (revision !== sessionRevision) return;
+    if (profile?.blocked) {
+      await backend.auth.signOut();
+      toast('Your account is blocked. Contact the school administrator.');
+      return;
+    }
+    if (!profile) return;
+    try {
+      const lists = await backend.lists.load();
+      if (revision !== sessionRevision) return;
+      ctx.setLists(lists.saved.filter(ctx.routeExists), lists.compare.filter(ctx.routeExists).slice(0, 3));
+      listsReady = true;
+      ctx.render();
+    } catch {
+      if (revision === sessionRevision) toast('Could not sync your saved options.');
+    }
+  }
+
   async function start() {
-    backend.auth.onChange(async (event, next) => {
-      if (event === 'PASSWORD_RECOVERY') { recovery = true; user = next; openDialog('newpass'); return; }
+    backend.auth.onChange((event, next) => {
       if (event === 'TOKEN_REFRESHED' || event === 'INITIAL_SESSION') return;
-      const changed = (next?.id || null) !== (user?.id || null);
-      user = next;
-      if (changed) await refreshProfile({merge: !!next});
+      void switchSession(next);
+      if (event === 'PASSWORD_RECOVERY') { recovery = true; openDialog('newpass'); }
     });
-    user = await backend.auth.session().catch(() => null);
-    if (user) await refreshProfile({merge: true});
+    const restored = await backend.auth.session().catch(() => null);
+    if (sessionRevision === 0) await switchSession(restored);
   }
 
   // ---- Header pieces ---------------------------------------------------------------
@@ -94,7 +126,7 @@ export function createAccounts(ctx) {
            <p class="subtle small-print">We keep only your email, the optional name and grade, and your saved options.</p>` : ''}`;
     const submit = {signin: 'Sign in', signup: 'Create account', reset: 'Send reset link', newpass: 'Save password'}[authMode];
     return `${head}<div class="account-body"><h2 id="account-title">${titles[authMode]}</h2>
-      ${['signin', 'signup'].includes(authMode) ? `<div class="auth-tabs" role="group">${btn('acct-mode', 'Sign in', 'auth-tab' + (authMode === 'signin' ? ' selected' : ''), `data-mode="signin" aria-pressed="${authMode === 'signin'}"`)}${btn('acct-mode', 'Create account', 'auth-tab' + (authMode === 'signup' ? ' selected' : ''), `data-mode="signup" aria-pressed="${authMode === 'signup'}"`)}</div>` : ''}
+      ${backend.mode === 'demo' && ['signin', 'signup'].includes(authMode) ? `<div class="auth-tabs" role="group">${btn('acct-mode', 'Sign in', 'auth-tab' + (authMode === 'signin' ? ' selected' : ''), `data-mode="signin" aria-pressed="${authMode === 'signin'}"`)}${btn('acct-mode', 'Create account', 'auth-tab' + (authMode === 'signup' ? ' selected' : ''), `data-mode="signup" aria-pressed="${authMode === 'signup'}"`)}</div>` : ''}
       ${demo}<form id="auth-form" class="account-form" novalidate>${fields}<p class="form-error" role="alert"></p><button class="primary" type="submit">${submit}</button></form>
       ${authMode === 'signin' ? btn('acct-mode', 'Forgot password?', 'text-btn', 'data-mode="reset"') : ''}${authMode === 'reset' ? btn('acct-mode', 'Back to sign in', 'text-btn', 'data-mode="signin"') : ''}</div>`;
   }
@@ -109,7 +141,7 @@ export function createAccounts(ctx) {
     const button = form.querySelector('[type=submit]'); button.disabled = true;
     try {
       if (authMode === 'signin') { await backend.auth.signIn(data); dialog.close(); toast('Signed in. Your saved options now sync to your account.'); }
-      else if (authMode === 'signup') {
+      else if (authMode === 'signup' && backend.mode === 'demo') {
         const result = await backend.auth.signUp({email: data.email, password: data.password, displayName: data.display_name, grade: data.grade ? Number(data.grade) : null});
         if (result.needsConfirmation) { authMode = 'signin'; paintDialog(); formError('Check your email to confirm your account, then sign in.'); return; }
         dialog.close(); toast('Account created. Your saved options now sync to your account.');
@@ -310,7 +342,7 @@ export function createAccounts(ctx) {
     const a = el.dataset.action;
     if (a === 'acct-open') openDialog(user ? null : 'signin');
     else if (a === 'acct-close') dialog.close();
-    else if (a === 'acct-mode') { authMode = el.dataset.mode; paintDialog(); dialog.querySelector('input')?.focus(); }
+    else if (a === 'acct-mode') { if(el.dataset.mode === 'signup' && backend.mode !== 'demo') return; authMode = el.dataset.mode; paintDialog(); dialog.querySelector('input')?.focus(); }
     else if (a === 'acct-signout') { await backend.auth.signOut(); dialog.close(); toast('Signed out.'); }
     else if (a === 'page' && el.closest('#account')) dialog.close();
     else if (a === 'adm-tab') { adminTab = el.dataset.tab; ctx.render(); }
@@ -339,6 +371,8 @@ export function createAccounts(ctx) {
   return {
     start, headerButton, adminPage, isAdmin,
     afterRender(page) { if (page === 'admin' && isAdmin()) fillAdmin(); if (dialog.open) localize(dialog); },
-    listsChanged(saved, compare) { if (user) backend.lists.save(saved, compare).catch(() => toast('Could not sync your saved options. They are kept in this browser.')); }
+    hasSession: () => !!sessionId,
+    canChangeLists: () => !sessionId || listsReady,
+    listsChanged(saved, compare) { if (user && listsReady) backend.lists.save(saved, compare).catch(() => toast('Could not sync your saved options.')); }
   };
 }
