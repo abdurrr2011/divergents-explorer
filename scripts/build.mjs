@@ -10,4 +10,5 @@ await mkdir('dist',{recursive:true});
 for(const file of await readdir('src'))await copyFile(`src/${file}`,`dist/${file}`);
 await cp('public','dist',{recursive:true});
 await writeFile('dist/catalogue.json',JSON.stringify(data,null,2));
+await copyFile('dist/catalogue.json','dist/catalogue-data.json');
 console.log(`Built ${data.routes.length} routes / ${data.programmes.length} programmes.`);

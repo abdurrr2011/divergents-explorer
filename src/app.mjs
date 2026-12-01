@@ -24,7 +24,7 @@ let f={fields:[],year,costUnknown:true,testUnknown:false};
 let visibleLimit=6,locationOpen=false;
 let fit=newFit();
 let grade=currentGrade(prefs.currentGrade);
-const d=await fetch('./catalogue.json').then(r=>{if(!r.ok)throw Error('Catalogue unavailable');return r.json();}).catch(e=>{$('#main').innerHTML='<div class="empty">The catalogue could not load. Please reload this page.</div>';localizeDOM($('#main'),lang);throw e;});
+const d=await fetch('./catalogue-data.json').then(r=>{if(!r.ok)throw Error('Catalogue unavailable');return r.json();}).catch(e=>{$('#main').innerHTML='<div class="empty">The catalogue could not load. Please reload this page.</div>';localizeDOM($('#main'),lang);throw e;});
 const backend=await createBackend(storage).catch(()=>null);
 if(backend)applyCatalogueRecords(d,await backend.catalogue.published().catch(()=>[]),addPhrases);
 const routes=enrich(d);saved=Array.isArray(saved)?saved.filter(id=>routes.some(r=>r.id===id)):[];compare=Array.isArray(compare)?compare.filter(id=>routes.some(r=>r.id===id)).slice(0,3):[];
