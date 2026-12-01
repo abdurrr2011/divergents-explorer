@@ -84,6 +84,12 @@ flowchart LR
 
 See [architecture](docs/ARCHITECTURE.md) and [Git workflow](docs/GIT-WORKFLOW.md) for implementation and contribution details.
 
+## Deploy on Vercel
+
+In [Vercel → New Project](https://vercel.com/new), connect GitHub and import [abdurrr2011/divergents-explorer](https://github.com/abdurrr2011/divergents-explorer). Keep the repository root and select `main` as the production branch. The repository's `vercel.json` configures a static build using `npm ci`, `npm run build`, and the `dist/` output. Use Node.js 22 or newer. The catalogue needs no environment variables.
+
+After the first deployment, copy the assigned Vercel URL from the project overview. The project's footer links back to the GitHub repository. The current public build has school accounts disabled.
+
 ## Quality and maintenance
 
 `npm run check` validates catalogue and photographs, runs 90 automated checks and builds `dist/`. `npm run links` produces a separate source-link report; `npm run coverage` reports programmes and institutions by subject and region. [GitHub Actions](https://github.com/abdurrr2011/divergents-explorer/actions/workflows/check.yml) repeats these checks for pull requests and pushes to main; its run page records the current result.
