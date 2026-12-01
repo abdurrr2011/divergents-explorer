@@ -389,6 +389,111 @@ export const programmeNames = {
     "en": "Finance",
     "ru": "Финансы",
     "kk": "Қаржы"
+  },
+  "b1-p-alt-logistics": {
+    "en": "Logistics",
+    "ru": "Логистика",
+    "kk": "Логистика"
+  },
+  "b1-p-abai-languages": {
+    "en": "Teacher of two foreign languages",
+    "ru": "Учитель двух иностранных языков",
+    "kk": "Екі шет тілі мұғалімі"
+  },
+  "b1-p-ablai-translation": {
+    "en": "Translation Studies (Eastern languages)",
+    "ru": "Переводческое дело (восточные языки)",
+    "kk": "Аударма ісі (шығыс тілдері)"
+  },
+  "b1-p-kaznaru-ecology": {
+    "en": "Ecology",
+    "ru": "Экология",
+    "kk": "Экология"
+  },
+  "b1-p-iuth-tourism": {
+    "en": "Tourism and Hospitality",
+    "ru": "Туризм и гостеприимство",
+    "kk": "Туризм және қонақжайлылық"
+  },
+  "b1-p-deb-medicine": {
+    "en": "Medicine",
+    "ru": "Медицина",
+    "kk": "Медицина"
+  },
+  "b1-p-wur-env": {
+    "en": "Environmental Sciences",
+    "ru": "Науки об окружающей среде",
+    "kk": "Қоршаған орта туралы ғылымдар"
+  },
+  "b1-p-bil-thm": {
+    "en": "Tourism and Hotel Management",
+    "ru": "Туризм и гостиничный менеджмент",
+    "kk": "Туризм және қонақ үй менеджменті"
+  },
+  "b1-p-yon-econ": {
+    "en": "Economics",
+    "ru": "Экономика",
+    "kk": "Экономика"
+  },
+  "b1-p-itu-maritime": {
+    "en": "Maritime Transport Management",
+    "ru": "Управление морским транспортом",
+    "kk": "Теңіз көлігін басқару"
+  },
+  "b1-p-zju-mbbs": {
+    "en": "Medicine",
+    "ru": "Медицина",
+    "kk": "Медицина"
+  },
+  "b2-p-kbtu-petro": {
+    "en": "Petroleum Engineering",
+    "ru": "Нефтегазовое дело",
+    "kk": "Мұнай-газ ісі"
+  },
+  "b2-p-amu-med": {
+    "en": "Medicine",
+    "ru": "Медицина",
+    "kk": "Медицина"
+  },
+  "b2-p-seif-vet": {
+    "en": "Veterinary Medicine",
+    "ru": "Ветеринарная медицина",
+    "kk": "Ветеринарлық медицина"
+  },
+  "b2-p-buk-physics": {
+    "en": "Physics teacher",
+    "ru": "Учитель физики",
+    "kk": "Физика мұғалімі"
+  },
+  "b2-p-kaznai-graphic": {
+    "en": "Graphic Design (college)",
+    "ru": "Графический дизайн (колледж)",
+    "kk": "Графикалық дизайн (колледж)"
+  },
+  "b2-p-turan-tourism": {
+    "en": "Tourism",
+    "ru": "Туризм",
+    "kk": "Туризм"
+  },
+  "b2-p-bme-mech": {
+    "en": "Mechanical Engineering",
+    "ru": "Машиностроение",
+    "kk": "Машина жасау"
+  },
+  "b2-p-ctu-pilot": {
+    "en": "Professional Pilot",
+    "ru": "Профессиональный пилот",
+    "kk": "Кәсіби ұшқыш"
+  },
+  "b2-p-skku-sport": {
+    "en": "Sport Science",
+    "ru": "Спортивная наука",
+    "kk": "Спорт ғылымы"
+  },
+  "b2-p-fu-stk": {
+    "en": "Studienkolleg (Germany)",
+    "ru": "Штудиенколлег (Германия)",
+    "kk": "Штудиенколлег (Германия)"
   }
 };
 export function programmeName(programme,lang='en'){return programmeNames[programme.id]?.[lang]||programme.name;}
@@ -662,5 +767,90 @@ export const programmeNameAliases = {
     "University preparation",
     "Подготовка к университету",
     "Университетке дайындық"
+  ],
+  "b1-p-alt-logistics": [
+    "Transport logistics",
+    "Транспортная логистика",
+    "Көлік логистикасы"
+  ],
+  "b1-p-abai-languages": [
+    "Foreign language teacher",
+    "Учитель иностранного языка",
+    "Шет тілі мұғалімі"
+  ],
+  "b1-p-ablai-translation": [
+    "Translator",
+    "Переводчик",
+    "Аудармашы"
+  ],
+  "b1-p-iuth-tourism": [
+    "Tourism",
+    "Туризм",
+    "Туризм"
+  ],
+  "b1-p-deb-medicine": [
+    "Doctor",
+    "Врач",
+    "Дәрігер"
+  ],
+  "b1-p-wur-env": [
+    "Ecology",
+    "Экология",
+    "Экология"
+  ],
+  "b1-p-bil-thm": [
+    "Hospitality",
+    "Гостеприимство",
+    "Қонақжайлылық"
+  ],
+  "b1-p-itu-maritime": [
+    "Logistics",
+    "Логистика",
+    "Логистика"
+  ],
+  "b1-p-zju-mbbs": [
+    "Doctor",
+    "Врач",
+    "Дәрігер"
+  ],
+  "b2-p-kbtu-petro": [
+    "Oil and gas",
+    "Нефть и газ",
+    "Мұнай және газ"
+  ],
+  "b2-p-amu-med": [
+    "Doctor",
+    "Врач",
+    "Дәрігер"
+  ],
+  "b2-p-seif-vet": [
+    "Veterinarian",
+    "Ветеринар",
+    "Ветеринар"
+  ],
+  "b2-p-buk-physics": [
+    "Physics",
+    "Физика",
+    "Физика"
+  ],
+  "b2-p-kaznai-graphic": [
+    "Design",
+    "Дизайн",
+    "Дизайн"
+  ],
+  "b2-p-ctu-pilot": [
+    "Pilot",
+    "Пилот",
+    "Ұшқыш"
+  ],
+  "b2-p-skku-sport": [
+    "Sport",
+    "Спорт",
+    "Спорт"
+  ],
+  "b2-p-fu-stk": [
+    "Preparatory course Germany",
+    "Подготовка к вузу в Германии",
+    "Германиядағы дайындық курсы"
   ]
 };

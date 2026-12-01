@@ -122,11 +122,11 @@ function results(state, {routes, routeCard, btn, escape: e}) {
       <p><strong>Check first:</strong> ${e(match.route.nextAction)}</p>
     </div>`;
   };
-  return `<div class="page-body fit-results"><div class="fit-result-head"><h1>Your university fits</h1>
-    <p>Explore the programme, costs and admission conditions for each option.</p>
-    ${matches.length ? `<p><strong>${matches.length} / ${institutionCount}</strong> · Matching institutions</p>` : ''}
-    ${priorities.some(key=>['size','climate','life'].includes(key)) ? `<p>Check separately: ${priorityCards.filter(([id])=>priorities.includes(id)&&['size','climate','life'].includes(id)).map(([, ,title])=>title).join(' · ')}</p>` : ''}
-    ${btn('fit-edit','Edit answers','secondary')} ${btn('fit-reset','Start over','text-btn')}
+  return `<div class="page-body fit-results"><div class="fit-result-head"><div class="fit-head-copy"><h1>Your university fits</h1>
+    <p>Explore the programme, costs and admission conditions for each option.</p></div>
+    <aside class="fit-summary">${matches.length ? `<p class="fit-count"><strong>${matches.length} / ${institutionCount}</strong><span>Matching institutions</span></p>` : ''}
+    ${priorities.some(key=>['size','climate','life'].includes(key)) ? `<p class="fit-check">Check separately: ${priorityCards.filter(([id])=>priorities.includes(id)&&['size','climate','life'].includes(id)).map(([, ,title])=>title).join(' · ')}</p>` : ''}
+    <div class="fit-summary-actions">${btn('fit-edit','Edit answers','secondary')} ${btn('fit-reset','Start over','text-btn')}</div></aside>
     </div>${matches.length ? Object.keys(groupTitles).filter(key => groups[key]?.length).map(key =>
       `<section class="fit-group"><h2>${groupTitles[key]}</h2><div class="results">${groups[key].map(match => routeCard(match.route, note(match))).join('')}</div></section>`).join('') +
       '<p class="fit-result-tip">Save two or three options, then compare costs, tests and deadlines.</p>' :
@@ -140,10 +140,12 @@ export function fitPage(state, options) {
   if (step < 0) return `<section class="hero fit-landing"><div class="hero-content"><p class="hero-eyebrow">Worldwide university discovery</p><h1>Global University Fit Finder</h1>
     <p class="hero-subtitle">Find programmes that fit your interests, budget and way of learning.</p>
     ${btn('fit-next','Start the fit finder','primary')}
-    <p class="fit-privacy">Five quick steps. Your answers stay in this tab.</p></div></section>`;
+    <p class="fit-privacy">Five quick steps. Your answers stay in this tab.</p><ol class="fit-steps">${titles.map(title => `<li>${title}</li>`).join('')}</ol>
+    <p class="fit-outcome">You get up to nine matching institutions, grouped by your answers.</p></div></section>`;
   return `<div class="page-body narrow"><form id="fit-form" class="fit-form">
     <p class="fit-step">Step ${step + 1} / ${titles.length}</p>
     <progress aria-label="Question progress" value="${step + 1}" max="${titles.length}"></progress>
+    <div class="fit-meter" aria-hidden="true">${titles.map((_, i) => `<span class="${i < step ? 'done' : i === step ? 'now' : ''}"></span>`).join('')}</div>
     <h1 id="fit-question" tabindex="-1">${titles[step]}</h1>
     <div class="fit-fields">${questions(step, {...options, answers: state.answers})}</div>
     <div class="fit-actions">${btn('fit-back','Back','secondary')}<button class="primary" type="submit" ${fitStepAnswered(state) ? '' : 'disabled'}>${step === titles.length - 1 ? 'See my matches' : 'Continue'}</button></div>
