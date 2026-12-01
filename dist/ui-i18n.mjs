@@ -1,5 +1,6 @@
 // Interface phrases: English, Russian, Kazakh.
 export const uiPhrases = [
+  ["Project source code", "Код проекта", "Жобаның бастапқы коды"],
   [
     "Skip to content",
     "Перейти к содержимому",
