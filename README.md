@@ -23,18 +23,22 @@ A multilingual college and university explorer for students in Kazakhstan, devel
 - Check tuition in its native currency, scholarship coverage, exams and sourced deadlines.
 - Explore real campus photography with recorded credits and provenance.
 
+## Accounts and admin panel
+
+Students can sign in so their saved and compared options sync across devices. Administrators get an Admin page to add or edit programmes (in English, Russian and Kazakh), manage users and view statistics. The repository ships in **demo mode** (everything stays in the browser); see [docs/ACCOUNTS.md](docs/ACCOUNTS.md) to connect Supabase.
+
 ## Current coverage
 
 | Catalogue | Records |
 | --- | ---: |
-| Institutions | 33 |
-| Programmes and major options | 78 |
-| Admissions routes | 84 |
-| Official source records | 205 |
-| Campus photo records | 33 |
+| Institutions | 54 |
+| Programmes and major options | 99 |
+| Admissions routes | 105 |
+| Official source records | 254 |
+| Campus photo records | 33 (placeholders for 21 new institutions) |
 | Interface languages | 3 |
 
-The subject menu has 40 specific specialities inside 12 broader groups. Each specific topic links to actual researched programmes. These are browsing choices, not additional degree records. The Country control opens the region menu, then the countries inside the selected region; Kazakhstan also has a shortcut. Internal classification supports 120 subject categories and navigation includes 249 countries and territories. Data Science has 12 degree/major options at 11 institutions. All 12 broad interests have real examples. Coverage is still sparse in transport, teaching, languages, services, Africa and Latin America. See the [latest research notes](docs/EXPANSION-MORE.md) and [expansion priorities](docs/ROADMAP.md).
+The subject menu has 40 specific specialities inside 12 broader groups. Each specific topic links to actual researched programmes. These are browsing choices, not additional degree records. The Country control opens the region menu, then the countries inside the selected region; Kazakhstan also has a shortcut. Internal classification supports 120 subject categories and navigation includes 249 countries and territories. Data Science has 12 degree/major options at 11 institutions. All 12 broad interests have real examples. Batch 2 added transport (pilot), teaching (physics), veterinary, tourism, sport and petroleum routes, plus an “If you are under 18” note on international routes. Coverage is still sparse in languages, services, Africa and Latin America. See the [latest research notes](docs/EXPANSION-MORE.md) and [expansion priorities](docs/ROADMAP.md).
 
 Source cycles stay independent of the student's planned entry year. Unknown eligibility, costs and tests remain explicit. A sourced listing does not guarantee admission, diploma recognition or funding.
 

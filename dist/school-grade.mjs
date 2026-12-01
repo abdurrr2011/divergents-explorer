@@ -19,6 +19,6 @@ export function schoolGradePicker(grade) {
       <option value="" ${!grade ? 'selected' : ''}>Choose a grade (optional)</option>
       ${schoolGrades.map(value => `<option value="${value}" ${grade === value ? 'selected' : ''}>Grade ${value}</option>`).join('')}
     </select>
-    <p id="grade-guidance" aria-live="polite">${guidance[grade] || 'Choose your current grade for a suggested next step.'}</p>
+    <p id="grade-guidance" aria-live="polite">${guidance[grade] || ''}</p>
   </div>`;
 }

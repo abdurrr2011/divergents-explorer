@@ -12,14 +12,19 @@ import {researchPhrases as extraPhrases} from './research-extra-i18n.mjs';
 import {researchPhrases as worldMorePhrases} from './research-world-more-i18n.mjs';
 import {researchPhrases as kzMorePhrases} from './research-kz-more-i18n.mjs';
 import {researchPhrases as europeMorePhrases} from './research-europe-more-i18n.mjs';
+import {researchPhrases as batch1Phrases} from './research-batch1-i18n.mjs';
+import {researchPhrases as batch2Phrases} from './research-batch2-i18n.mjs';
 import {uiPhrases} from './ui-i18n.mjs';
 import {translations} from './i18n.mjs';
 const escapeRE=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 const maps={ru:new Map(),kk:new Map()};
 const core=Object.entries(translations.en).map(([key,en])=>[en,translations.ru[key],translations.kk[key]]);
-export const allCataloguePhrases=[...cataloguePhrases,...kazakhstanPhrases,...europeAmericasPhrases,...asiaWorldPhrases,...extraPhrases,...worldMorePhrases,...kzMorePhrases,...europeMorePhrases];
+export const allCataloguePhrases=[...cataloguePhrases,...kazakhstanPhrases,...europeAmericasPhrases,...asiaWorldPhrases,...extraPhrases,...worldMorePhrases,...kzMorePhrases,...europeMorePhrases,...batch1Phrases,...batch2Phrases];
 for(const [en,ru,kk]of [...allCataloguePhrases,...core,...uiPhrases,...fitPhrases]){maps.ru.set(en,ru);maps.kk.set(en,kk);}
-const patterns=Object.fromEntries(Object.entries(maps).map(([lang,map])=>[lang,new RegExp(`(?<![\\p{L}\\p{N}_])(?:${[...map.keys()].sort((a,b)=>b.length-a.length).map(escapeRE).join('|')})(?![\\p{L}\\p{N}_])`,'gu')]));
+const buildPattern=map=>new RegExp(`(?<![\\p{L}\\p{N}_])(?:${[...map.keys()].sort((a,b)=>b.length-a.length).map(escapeRE).join('|')})(?![\\p{L}\\p{N}_])`,'gu');
+const patterns=Object.fromEntries(Object.entries(maps).map(([lang,map])=>[lang,buildPattern(map)]));
+// Admin-published catalogue records bring their own [en, ru, kk] rows.
+export function addPhrases(rows){let added=false;for(const row of rows||[]){if(!Array.isArray(row)||typeof row[0]!=='string'||!row[0].trim())continue;const [en,ru,kk]=row;if(ru){maps.ru.set(en,ru);added=true;}if(kk){maps.kk.set(en,kk);added=true;}}if(added)for(const lang of Object.keys(maps))patterns[lang]=buildPattern(maps[lang]);}
 export function translateText(value,lang='en'){
  const text=String(value??'');if(lang==='en'||!maps[lang])return localizeCurrencies(text,lang);
  const trimmed=text.trim();let match;
