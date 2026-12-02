@@ -39,3 +39,30 @@ The original downloaded image bytes are retained; CSS crops display frames. Exac
 | Astana IT College | Astana IT College: shared EXPO campus, Astana | Astana IT University | Reuse terms unspecified | [Source](https://astanait.edu.kz/en/college) |
 | Astana IT University | Astana IT University EXPO campus, Astana | Astana IT University | Reuse terms unspecified | [Source](https://astanait.edu.kz/en/college) |
 | Ust-Kamenogorsk Higher Polytechnic College | Ust-Kamenogorsk Higher Polytechnic College, Oskemen | Vipusknik.kz | Reuse terms unspecified | [Source](https://vipusknik.kz/ru/institutions/colleges/ust-kamenogorskiy-politekhnicheskiy-kolledzh) |
+
+## Campus photographs for batch 3
+
+- Abai Kazakh National Pedagogical University · Mheidegger / Wikimedia Commons · Public domain · [Commons file](https://commons.wikimedia.org/wiki/File:KazNPU_imeni_Abaya.JPG)
+- Bilkent University · Bilkent University / Wikimedia Commons · CC BY 2.5 · [Commons file](https://commons.wikimedia.org/wiki/File:Bilkent-University.jpg)
+- University of Debrecen · Yoav Dothan / Wikimedia Commons · Public domain · [Commons file](https://commons.wikimedia.org/wiki/File:DebrecenDSCN3583.JPG)
+- Istanbul Technical University · Dikkülah / Wikimedia Commons · CC BY-SA 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:ITU_Pond6.jpg)
+- International University of Tourism and Hospitality · Мағыпар / Wikimedia Commons · CC BY-SA 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:%D0%A2%D1%83%D1%80%D0%BA%D0%B5%D1%81%D1%82%D0%B0%D0%BD._%D0%9C%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82_%D1%82%D1%83%D1%80%D0%B8%D0%B7%D0%BC%D0%B0.jpg)
+- Kazakh National Agrarian Research University · Николай Максимович / Wikimedia Commons · CC BY 3.0 · [Commons file](https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D0%BA%D0%B8%D0%B9_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B0%D0%B3%D1%80%D0%B0%D1%80%D0%BD%D1%8B%D0%B9_%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82_(%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B)_-_panoramio.jpg)
+- Wageningen University & Research · Van Gooien / Wikimedia Commons · CC BY-SA 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:Wageningen_Campus_augustus2017.jpg)
+- Yonsei University · Striker9498 / Wikimedia Commons · CC BY-SA 3.0 · [Commons file](https://commons.wikimedia.org/wiki/File:20230624_%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90_%EC%96%B8%EB%8D%94%EC%9A%B0%EB%93%9C%ED%99%80.jpg)
+- Zhejiang University · This illustration was made by Peter Potrowl . Please credit this with : © Peter Potrowl in the immediate vicinity of the image. A link to my website sitemai.eu would be much appreciated but isn't mandatory. An email to Peter Potrowl would be appreciated too. Do not copy this image illegally by ignoring the terms of the license below, as it is not in the public domain. If you would like special permission to use, license, or purchase the image please contact me Peter Potrowl to negotiate terms. More free pictures in my website . Donations are accepted here and here . ( talk ) / Wikimedia Commons · CC BY 3.0 · [Commons file](https://commons.wikimedia.org/wiki/File:Yuquan_campus_10.jpg)
+- Budapest University of Technology and Economics · Bonpethu / Wikimedia Commons · CC BY-SA 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:BME_K_building.png)
+- Karaganda Buketov University · Nikolay Olkhovoy / Wikimedia Commons · CC BY 3.0 · [Commons file](https://commons.wikimedia.org/wiki/File:Karaganda_State_University.JPG)
+- Czech Technical University in Prague · Petr Kadlec / Wikimedia Commons · CC BY-SA 3.0 · [Commons file](https://commons.wikimedia.org/wiki/File:CVUT_Karlovo_namesti.jpg)
+- Freie Universität Berlin · torinberl / Wikimedia Commons · CC BY-SA 3.0 · [Commons file](https://commons.wikimedia.org/wiki/File:Freie_Universitaet_Berlin_-_Gebaeudekomplex_Rost-_und_Silberlaube.jpg)
+- Temirbek Zhurgenov Kazakh National Academy of Arts · AloisNazarov / Wikimedia Commons · CC BY-SA 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%A1%D0%BE%D0%B2%D0%BD%D0%B0%D1%80%D0%BA%D0%BE%D0%BC%D0%B0_%D0%9A%D0%B0%D0%B7%D0%90%D0%A1%D0%A1%D0%A0_(%D0%90%D0%BB%D0%BC%D0%B0-%D0%90%D1%82%D0%B0)-3.jpg)
+- Kazakh-British Technical University · КБТУ / Wikimedia Commons · CC BY-SA 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:Kbtu1.jpg)
+- Sungkyunkwan University · Jpbarrass / Wikimedia Commons · Public domain · [Commons file](https://commons.wikimedia.org/wiki/File:Sungkyunkwan_University_Suwon_Engineering_Building_2_Trees_1.JPG)
+- International Information Technology University · МаратД / Wikimedia Commons · CC BY-SA 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:International_Information_Technology_University_in_Almaty.jpg)
+- Inha University in Tashkent · Yunuskhuja Tuygunkhujaev / Wikimedia Commons · CC BY-SA 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:IUT1.jpg)
+- Kurmangazy Kazakh National Conservatory · Matti Blume / Wikimedia Commons · CC BY-SA 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:Kazakh_National_Conservatory,_Almaty_(P1180245).jpg)
+- Politecnico di Milano · Luigi Brambilla / Wikimedia Commons · CC BY-SA 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:Politecnico_di_MIlano.jpg)
+- Tallinn University of Technology · Enriko Sala / Wikimedia Commons · CC BY-SA 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:TLA_1465_1_7101_Tallinna_Tehnika%C3%BClikool_26_09_2008_fotogr_Enriko_Sala.jpg)
+- Warsaw University of Technology · Adrian Grycuk / Wikimedia Commons · CC BY-SA 3.0 pl · [Commons file](https://commons.wikimedia.org/wiki/File:Gmach_G%C5%82%C3%B3wny_Politechniki_Warszawskiej_2018.jpg)
+
+Remaining institutions use the standard placeholder until a suitable photograph with a verified reuse licence is found.

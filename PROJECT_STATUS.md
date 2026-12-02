@@ -6,12 +6,12 @@
 | --- | --- |
 | Source repository | Public, authorised by the owner |
 | Hosted application | Public catalogue; account features disabled |
-| Catalogue | 54 institutions, 99 programmes, 105 admission routes |
-| Evidence | 254 source records; individual cycles and verification limits retained |
+| Catalogue | 65 institutions, 110 programmes, 116 admission routes |
+| Evidence | 277 source records; individual cycles and verification limits retained |
 | Languages | English, Russian, Kazakh |
 | Subject navigation | 40 focused specialities in 12 broad groups |
 | Destination navigation | Country panel: main regions, then their countries; Kazakhstan shortcut |
-| Photographs | 33 of 54 institutions covered; batch-1 and batch-2 institutions (Nov 2026) show a placeholder until cleared photos are added |
+| Photographs | 33 of 65 institutions covered; batch-1 to batch-3 institutions (Nov 2026) show a placeholder until cleared photos are added |
 | Automated verification | 90 logic/DOM checks, catalogue/photo validation and static build |
 | Remote CI | Runs on pull requests and main; see the current Actions result |
 | Browser visual verification | Pending: supported controls unavailable during development |

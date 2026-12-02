@@ -494,6 +494,61 @@ export const programmeNames = {
     "en": "Studienkolleg (Germany)",
     "ru": "Штудиенколлег (Германия)",
     "kk": "Штудиенколлег (Германия)"
+  },
+  "b3-p-iitu-cs": {
+    "en": "Computer Science",
+    "ru": "Информатика",
+    "kk": "Информатика"
+  },
+  "b3-p-almau-psy": {
+    "en": "Psychology",
+    "ru": "Психология",
+    "kk": "Психология"
+  },
+  "b3-p-kcons-instr": {
+    "en": "Instrumental Performance",
+    "ru": "Инструментальное исполнительство",
+    "kk": "Аспаптық орындаушылық"
+  },
+  "b3-p-knus-coach": {
+    "en": "Sports Coaching",
+    "ru": "Тренерская деятельность",
+    "kk": "Жаттықтырушылық қызмет"
+  },
+  "b3-p-card-cs": {
+    "en": "Computer Science",
+    "ru": "Информатика",
+    "kk": "Информатика"
+  },
+  "b3-p-tal-cyber": {
+    "en": "Cyber Security",
+    "ru": "Кибербезопасность",
+    "kk": "Киберқауіпсіздік"
+  },
+  "b3-p-auca-sfw": {
+    "en": "Software Engineering",
+    "ru": "Программная инженерия",
+    "kk": "Бағдарламалық инженерия"
+  },
+  "b3-p-inha-cse": {
+    "en": "Computer Science and Software Engineering",
+    "ru": "Информатика и программная инженерия",
+    "kk": "Информатика және бағдарламалық инженерия"
+  },
+  "b3-p-wut-cs": {
+    "en": "Computer Science",
+    "ru": "Информатика",
+    "kk": "Информатика"
+  },
+  "b3-p-pm-arch": {
+    "en": "Architecture",
+    "ru": "Архитектура",
+    "kk": "Сәулет"
+  },
+  "b3-p-ku-eng": {
+    "en": "Engineering and Science",
+    "ru": "Инженерия и естественные науки",
+    "kk": "Инженерия және жаратылыстану ғылымдары"
   }
 };
 export function programmeName(programme,lang='en'){return programmeNames[programme.id]?.[lang]||programme.name;}
@@ -852,5 +907,24 @@ export const programmeNameAliases = {
     "Preparatory course Germany",
     "Подготовка к вузу в Германии",
     "Германиядағы дайындық курсы"
+  ],
+  "b3-p-kcons-instr": [
+    "music",
+    "музыка",
+    "фортепиано",
+    "скрипка"
+  ],
+  "b3-p-knus-coach": [
+    "coach",
+    "тренер",
+    "спорт"
+  ],
+  "b3-p-tal-cyber": [
+    "cybersecurity",
+    "кибербезопасность"
+  ],
+  "b3-p-pm-arch": [
+    "architect",
+    "архитектор"
   ]
 };

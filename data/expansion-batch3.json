@@ -1,0 +1,1408 @@
+{
+  "institutions": [
+    {
+      "id": "b3-i-iitu",
+      "name": "International Information Technology University",
+      "country": "Kazakhstan",
+      "region": "Kazakhstan",
+      "city": "Almaty",
+      "aliases": [
+        "IITU",
+        "МУИТ",
+        "ХАТУ",
+        "Международный университет информационных технологий"
+      ],
+      "sourceIds": [
+        "b3-s-iitu-cs"
+      ]
+    },
+    {
+      "id": "b3-i-almau",
+      "name": "Almaty Management University",
+      "country": "Kazakhstan",
+      "region": "Kazakhstan",
+      "city": "Almaty",
+      "aliases": [
+        "AlmaU",
+        "АлмаУ",
+        "Алматы Менеджмент Университет"
+      ],
+      "sourceIds": [
+        "b3-s-almau-fee"
+      ]
+    },
+    {
+      "id": "b3-i-kcons",
+      "name": "Kurmangazy Kazakh National Conservatory",
+      "country": "Kazakhstan",
+      "region": "Kazakhstan",
+      "city": "Almaty",
+      "aliases": [
+        "Kazakh National Conservatory",
+        "Консерватория им. Курмангазы",
+        "Құрманғазы атындағы консерватория"
+      ],
+      "sourceIds": [
+        "b3-s-kcons-fee"
+      ]
+    },
+    {
+      "id": "b3-i-knus",
+      "name": "Kazakh National University of Sports",
+      "country": "Kazakhstan",
+      "region": "Kazakhstan",
+      "city": "Almaty",
+      "aliases": [
+        "KNUS",
+        "КазНУС",
+        "Казахская академия спорта и туризма",
+        "ҚазҰСУ"
+      ],
+      "sourceIds": [
+        "b3-s-knus-fee"
+      ]
+    },
+    {
+      "id": "b3-i-cardiffkz",
+      "name": "Cardiff University Kazakhstan",
+      "country": "Kazakhstan",
+      "region": "Kazakhstan",
+      "city": "Astana",
+      "aliases": [
+        "Cardiff Kazakhstan",
+        "Кардиффский университет",
+        "Кардифф университеті"
+      ],
+      "sourceIds": [
+        "b3-s-card-cs"
+      ]
+    },
+    {
+      "id": "b3-i-taltech",
+      "name": "Tallinn University of Technology",
+      "country": "Estonia",
+      "region": "Europe",
+      "city": "Tallinn",
+      "aliases": [
+        "TalTech",
+        "Таллинский технический университет",
+        "Таллин технологиялық университеті"
+      ],
+      "sourceIds": [
+        "b3-s-tal-cyber"
+      ]
+    },
+    {
+      "id": "b3-i-auca",
+      "name": "American University of Central Asia",
+      "country": "Kyrgyzstan",
+      "region": "Asia",
+      "city": "Bishkek",
+      "aliases": [
+        "AUCA",
+        "АУЦА",
+        "Американский университет в Центральной Азии"
+      ],
+      "sourceIds": [
+        "b3-s-auca-bro"
+      ]
+    },
+    {
+      "id": "b3-i-inha",
+      "name": "Inha University in Tashkent",
+      "country": "Uzbekistan",
+      "region": "Asia",
+      "city": "Tashkent",
+      "aliases": [
+        "IUT",
+        "Инха",
+        "Университет Инха в Ташкенте"
+      ],
+      "sourceIds": [
+        "b3-s-inha-faq"
+      ]
+    },
+    {
+      "id": "b3-i-wut",
+      "name": "Warsaw University of Technology",
+      "country": "Poland",
+      "region": "Europe",
+      "city": "Warsaw",
+      "aliases": [
+        "WUT",
+        "Politechnika Warszawska",
+        "Варшавский политехнический университет"
+      ],
+      "sourceIds": [
+        "b3-s-wut-fee"
+      ]
+    },
+    {
+      "id": "b3-i-polimi",
+      "name": "Politecnico di Milano",
+      "country": "Italy",
+      "region": "Europe",
+      "city": "Milan",
+      "aliases": [
+        "PoliMi",
+        "Миланский политехнический университет",
+        "Милан политехникалық университеті"
+      ],
+      "sourceIds": [
+        "b3-s-pm-arch"
+      ]
+    },
+    {
+      "id": "b3-i-khalifa",
+      "name": "Khalifa University",
+      "country": "United Arab Emirates",
+      "region": "Asia",
+      "city": "Abu Dhabi",
+      "aliases": [
+        "KU",
+        "Университет Халифы",
+        "Халифа университеті"
+      ],
+      "sourceIds": [
+        "b3-s-ku-adm"
+      ]
+    }
+  ],
+  "programmes": [
+    {
+      "id": "b3-p-iitu-cs",
+      "institutionId": "b3-i-iitu",
+      "name": "Computer Science — 6B06101",
+      "field": "Technology",
+      "subjectCodes": [
+        "0613"
+      ],
+      "qualification": "Bachelor of ICT",
+      "duration": "4 years",
+      "languages": [
+        "English"
+      ],
+      "description": "Build software and AI systems on a strong mathematical foundation.",
+      "curriculum": "Programming, algorithms and mathematics, taught in English.",
+      "practical": "Graduates work as developers, data analysts and machine-learning engineers; employers named include Kaspi Bank, Halyk Bank, Kazakhtelecom and Air Astana.",
+      "campus": "Almaty",
+      "sourceIds": [
+        "b3-s-iitu-cs"
+      ],
+      "descriptionLanguage": "en",
+      "credits": "Not yet verified"
+    },
+    {
+      "id": "b3-p-almau-psy",
+      "institutionId": "b3-i-almau",
+      "name": "Psychology — 6B03104",
+      "field": "Social sciences",
+      "subjectCodes": [
+        "0313"
+      ],
+      "qualification": "Bachelor’s degree",
+      "duration": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Study how people think, feel and behave, and how to help them.",
+      "curriculum": "Psychology bachelor programme at a private business university.",
+      "practical": "Practice arrangements need confirmation.",
+      "campus": "Almaty",
+      "sourceIds": [
+        "b3-s-almau-fee"
+      ],
+      "descriptionLanguage": "en",
+      "credits": "Not yet verified"
+    },
+    {
+      "id": "b3-p-kcons-instr",
+      "institutionId": "b3-i-kcons",
+      "name": "Instrumental Performance",
+      "field": "Arts & design",
+      "subjectCodes": [
+        "0215"
+      ],
+      "qualification": "Bachelor’s degree",
+      "duration": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Train as a professional performer on piano, strings, wind or percussion.",
+      "curriculum": "Instrumental performance; the conservatory also teaches composition, vocal art, conducting and traditional music.",
+      "practical": "Concert and ensemble practice; confirm details with the conservatory.",
+      "campus": "Almaty",
+      "sourceIds": [
+        "b3-s-kcons-fee"
+      ],
+      "descriptionLanguage": "en",
+      "credits": "Not yet verified"
+    },
+    {
+      "id": "b3-p-knus-coach",
+      "institutionId": "b3-i-knus",
+      "name": "Coaching Activity (by sport) — 6B11501",
+      "field": "Health & life sciences",
+      "subjectCodes": [
+        "1014"
+      ],
+      "qualification": "Bachelor’s degree",
+      "duration": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Become a coach in your sport and learn how to train athletes.",
+      "curriculum": "Coaching in a chosen sport at a specialised sports university.",
+      "practical": "Coaching practice details need confirmation.",
+      "campus": "Almaty",
+      "sourceIds": [
+        "b3-s-knus-fee"
+      ],
+      "descriptionLanguage": "en",
+      "credits": "Not yet verified"
+    },
+    {
+      "id": "b3-p-card-cs",
+      "institutionId": "b3-i-cardiffkz",
+      "name": "Computer Science BSc",
+      "field": "Technology",
+      "subjectCodes": [
+        "0613"
+      ],
+      "qualification": "Bachelor of Science",
+      "duration": "3 years",
+      "languages": [
+        "English"
+      ],
+      "description": "A British computer science degree taught at Cardiff’s campus in Astana.",
+      "curriculum": "Year 1 programming, computer systems and mathematics; Year 2 software engineering, algorithms and AI; Year 3 individual project and options such as machine learning.",
+      "practical": "Individual project in the final year.",
+      "campus": "Astana",
+      "sourceIds": [
+        "b3-s-card-cs"
+      ],
+      "descriptionLanguage": "en",
+      "credits": "Not yet verified"
+    },
+    {
+      "id": "b3-p-tal-cyber",
+      "institutionId": "b3-i-taltech",
+      "name": "Cyber Security Engineering BSc",
+      "field": "Technology",
+      "subjectCodes": [
+        "0612"
+      ],
+      "qualification": "Bachelor of Science in Engineering",
+      "duration": "3 years",
+      "languages": [
+        "English"
+      ],
+      "description": "Learn to protect computer systems and networks in Estonia, a leading digital country.",
+      "curriculum": "Cyber security engineering; prior programming knowledge helps but is not required.",
+      "practical": "Programme-specific practice needs verification.",
+      "campus": "Tallinn",
+      "sourceIds": [
+        "b3-s-tal-cyber"
+      ],
+      "descriptionLanguage": "en",
+      "credits": "Not yet verified"
+    },
+    {
+      "id": "b3-p-auca-sfw",
+      "institutionId": "b3-i-auca",
+      "name": "Software Engineering",
+      "field": "Technology",
+      "subjectCodes": [
+        "0613"
+      ],
+      "qualification": "Bachelor’s degree",
+      "duration": "To be confirmed",
+      "languages": [
+        "English"
+      ],
+      "description": "An American-style liberal arts university with a software engineering major in Bishkek.",
+      "curriculum": "Software engineering with general education courses in the liberal arts tradition.",
+      "practical": "Practice arrangements need confirmation.",
+      "campus": "Bishkek",
+      "sourceIds": [
+        "b3-s-auca-bro"
+      ],
+      "descriptionLanguage": "en",
+      "credits": "Not yet verified"
+    },
+    {
+      "id": "b3-p-inha-cse",
+      "institutionId": "b3-i-inha",
+      "name": "Computer Science and Software Engineering",
+      "field": "Technology",
+      "subjectCodes": [
+        "0613"
+      ],
+      "qualification": "Bachelor of Science",
+      "duration": "To be confirmed",
+      "languages": [
+        "English"
+      ],
+      "description": "A Korean university’s computer science degree taught in Tashkent.",
+      "curriculum": "Computer science and software engineering at the School of Computer and Information Engineering.",
+      "practical": "Graduates receive a diploma from Inha University (Korea); confirm internship options.",
+      "campus": "Tashkent",
+      "sourceIds": [
+        "b3-s-inha-faq"
+      ],
+      "descriptionLanguage": "en",
+      "credits": "Not yet verified"
+    },
+    {
+      "id": "b3-p-wut-cs",
+      "institutionId": "b3-i-wut",
+      "name": "Computer Science and Information Systems",
+      "field": "Technology",
+      "subjectCodes": [
+        "0613"
+      ],
+      "qualification": "Bachelor of Science in Engineering",
+      "duration": "To be confirmed",
+      "languages": [
+        "English"
+      ],
+      "description": "An English-taught computer science degree at Poland’s leading technical university.",
+      "curriculum": "Mathematics first, then computer science and programming, at the Faculty of Mathematics and Information Science.",
+      "practical": "Practice arrangements need confirmation.",
+      "campus": "Warsaw",
+      "sourceIds": [
+        "b3-s-wut-fee"
+      ],
+      "descriptionLanguage": "en",
+      "credits": "Not yet verified"
+    },
+    {
+      "id": "b3-p-pm-arch",
+      "institutionId": "b3-i-polimi",
+      "name": "Architectural Design",
+      "field": "Arts & design",
+      "subjectCodes": [
+        "0731"
+      ],
+      "qualification": "Laurea (Bachelor of Science)",
+      "duration": "To be confirmed",
+      "languages": [
+        "English"
+      ],
+      "description": "Learn to design buildings and cities at one of Europe’s best-known design schools.",
+      "curriculum": "Architectural design at the School of Architecture, Urban Planning and Construction Engineering.",
+      "practical": "Design studios; confirm details.",
+      "campus": "Milan",
+      "sourceIds": [
+        "b3-s-pm-arch"
+      ],
+      "descriptionLanguage": "en",
+      "credits": "Not yet verified"
+    },
+    {
+      "id": "b3-p-ku-eng",
+      "institutionId": "b3-i-khalifa",
+      "name": "Engineering and science bachelor’s degrees",
+      "field": "Engineering",
+      "subjectCodes": [
+        "071"
+      ],
+      "qualification": "Bachelor of Science",
+      "duration": "To be confirmed",
+      "languages": [
+        "English"
+      ],
+      "description": "A research university in Abu Dhabi with merit scholarships for international students.",
+      "curriculum": "16 bachelor’s programmes in engineering, computing and science; choose the major when applying.",
+      "practical": "Confirm research and internship options for your major.",
+      "campus": "Abu Dhabi",
+      "sourceIds": [
+        "b3-s-ku-cat",
+        "b3-s-ku-adm"
+      ],
+      "descriptionLanguage": "en",
+      "credits": "Not yet verified"
+    }
+  ],
+  "routes": [
+    {
+      "id": "b3-r-iitu-cs",
+      "programmeId": "b3-p-iitu-cs",
+      "name": "School-leaver UNT route",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "cycle": "2026 admission",
+      "applicant": "Kazakhstan school leavers",
+      "eligibility": "UNT with Computer Science and Mathematics. The minimum score for this programme is not published on its page.",
+      "recognition": "Domestic school-leaver route; confirm diploma and original-document requirements.",
+      "subjects": "Computer Science + Mathematics",
+      "tests": {
+        "UNT": {
+          "status": "required",
+          "detail": "Computer Science and Mathematics."
+        },
+        "SAT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Teaching is in English; ask whether an English test is needed."
+        }
+      },
+      "tuition": {
+        "amount": 1479000,
+        "currency": "KZT",
+        "period": "year",
+        "note": "Published as “from 1,479,000 KZT”; confirm the exact 2027 fee."
+      },
+      "nextAction": "Prepare Computer Science and Mathematics for the UNT and submit documents between late June and late August.",
+      "sourceIds": [
+        "b3-s-iitu-cs",
+        "b3-s-iitu-adm"
+      ],
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ],
+      "living": "No verified living-cost estimate.",
+      "mandatoryFees": "Ask for the current mandatory-fee schedule."
+    },
+    {
+      "id": "b3-r-almau-psy",
+      "programmeId": "b3-p-almau-psy",
+      "name": "School-leaver UNT route",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "cycle": "2025–2026 fees",
+      "applicant": "Kazakhstan school leavers",
+      "eligibility": "Domestic bachelor admission through the UNT; confirm the profile subjects for Psychology.",
+      "recognition": "Domestic school-leaver route; confirm diploma and original-document requirements.",
+      "subjects": "To be confirmed with the admissions office.",
+      "tests": {
+        "UNT": {
+          "status": "required",
+          "detail": "UNT is part of domestic bachelor admission; subjects need confirmation."
+        },
+        "SAT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        }
+      },
+      "tuition": {
+        "amount": 2600000,
+        "currency": "KZT",
+        "period": "year",
+        "note": "2025–2026 fee; the university raises bachelor fees by 10% a year, so expect more in 2027."
+      },
+      "nextAction": "Ask AlmaU for the 2027 fee and which UNT subjects count for Psychology.",
+      "sourceIds": [
+        "b3-s-almau-fee"
+      ],
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ],
+      "living": "No verified living-cost estimate.",
+      "mandatoryFees": "Ask for the current mandatory-fee schedule."
+    },
+    {
+      "id": "b3-r-kcons-instr",
+      "programmeId": "b3-p-kcons-instr",
+      "name": "School-leaver route · creative exams",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "cycle": "2025–2026 fees",
+      "applicant": "Kazakhstan school leavers",
+      "eligibility": "Music programmes use creative entrance exams; confirm the exam programme and whether a music-school diploma is expected.",
+      "recognition": "Domestic school-leaver route; confirm diploma and original-document requirements.",
+      "subjects": "Creative exams in music (to be confirmed).",
+      "tests": {
+        "UNT": {
+          "status": "unknown",
+          "detail": "Music programmes usually admit through creative exams; confirm the current rules."
+        },
+        "SAT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        }
+      },
+      "tuition": {
+        "amount": 911883,
+        "currency": "KZT",
+        "period": "year",
+        "note": "2025–2026 fee for citizens of Kazakhstan; traditional music costs 830,000 KZT."
+      },
+      "nextAction": "Ask the conservatory for the creative-exam programme and start preparing your repertoire.",
+      "sourceIds": [
+        "b3-s-kcons-fee"
+      ],
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ],
+      "living": "No verified living-cost estimate.",
+      "mandatoryFees": "Ask for the current mandatory-fee schedule."
+    },
+    {
+      "id": "b3-r-knus-coach",
+      "programmeId": "b3-p-knus-coach",
+      "name": "School-leaver route",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "cycle": "2026–2027",
+      "applicant": "Kazakhstan school leavers",
+      "eligibility": "Sports programmes usually include creative (sport) exams; confirm the exam rules for Coaching Activity.",
+      "recognition": "Domestic school-leaver route; confirm diploma and original-document requirements.",
+      "subjects": "Sport exams (to be confirmed).",
+      "tests": {
+        "UNT": {
+          "status": "unknown",
+          "detail": "Confirm whether this programme uses UNT subjects or sport exams."
+        },
+        "SAT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        }
+      },
+      "tuition": {
+        "amount": 1200000,
+        "currency": "KZT",
+        "period": "year",
+        "note": "2026–2027 first-year fee after school."
+      },
+      "living": "Dormitory: 30,000 KZT per month for a bed space (2026–2027).",
+      "nextAction": "Ask KNUS about the sport exam for your discipline and keep your competition certificates.",
+      "sourceIds": [
+        "b3-s-knus-fee"
+      ],
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ],
+      "mandatoryFees": "Ask for the current mandatory-fee schedule."
+    },
+    {
+      "id": "b3-r-card-cs",
+      "programmeId": "b3-p-card-cs",
+      "name": "Direct entry or Foundation Year",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "cycle": "September 2026 entry",
+      "applicant": "Kazakhstan nationals (self-funded or state scholarship)",
+      "eligibility": "Direct entry lists A-level grades BBC with GCSE Maths B or equivalent. School leavers with the Kazakhstan attestat should ask whether they enter Year 1 or the STEM Foundation Year first.",
+      "recognition": "Ask admissions whether the attestat and UNT give direct entry or require the Foundation Year.",
+      "subjects": "Mathematics is expected.",
+      "tests": {
+        "UNT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "SAT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "required",
+          "detail": "IELTS 6.5 overall with no component below 5.5, or TOEFL or Cardiff’s own English test."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "alternative",
+          "detail": "IELTS 6.5 overall with no component below 5.5, or TOEFL or Cardiff’s own English test."
+        }
+      },
+      "tuition": {
+        "amount": 16000,
+        "currency": "USD",
+        "period": "year",
+        "note": "Fee for Kazakhstani students starting in September 2026, paid in tenge; later years rise with inflation."
+      },
+      "mandatoryFees": "No application fee.",
+      "nextAction": "Apply before 31 July for the 10% early discount, and ask whether you need the Foundation Year.",
+      "sourceIds": [
+        "b3-s-card-cs",
+        "b3-s-card-fy",
+        "b3-s-card-apply",
+        "b3-s-card-fund"
+      ],
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ],
+      "living": "No verified living-cost estimate."
+    },
+    {
+      "id": "b3-r-tal-cyber",
+      "programmeId": "b3-p-tal-cyber",
+      "name": "International applicant · test and interview",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "cycle": "2027/2028",
+      "applicant": "Applicants from outside the EU and OECD (including Kazakhstan)",
+      "eligibility": "School average of at least 60% of the top grade; a 5-hour online test in logic, algorithms and basic maths; a motivation letter; and a 20–25 minute interview. Each step needs at least 60 points.",
+      "recognition": "Confirm how TalTech converts the Kazakhstan attestat average.",
+      "subjects": "Logic, algorithmic thinking and basic mathematics.",
+      "tests": {
+        "UNT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "SAT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "required",
+          "detail": "English proficiency is required; check the score on TalTech’s English requirements page."
+        }
+      },
+      "tuition": {
+        "amount": 7000,
+        "currency": "EUR",
+        "period": "year",
+        "note": "Fee for non-EU students; limited tuition waivers exist."
+      },
+      "nextAction": "Practise logic and algorithm puzzles and apply in DreamApply between 1 February and 22 March 2027.",
+      "sourceIds": [
+        "b3-s-tal-cyber",
+        "b3-s-tal-cal"
+      ],
+      "under18": "Not verified for this university: ask whether students under 18 need a parent’s written consent or a guardian in the country.",
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ],
+      "living": "No verified living-cost estimate.",
+      "mandatoryFees": "Ask for the current mandatory-fee schedule."
+    },
+    {
+      "id": "b3-r-auca-sfw",
+      "programmeId": "b3-p-auca-sfw",
+      "name": "Undergraduate application · ELPT+M or SAT",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "cycle": "2026–2027 (2027 dates to confirm)",
+      "applicant": "International undergraduate applicants",
+      "eligibility": "Take AUCA’s ELPT+M exam (English, essay, mathematics) or submit TOEFL/IELTS plus SAT/ACT.",
+      "recognition": "Confirm document requirements for the Kazakhstan attestat.",
+      "subjects": "English, essay and mathematics.",
+      "tests": {
+        "UNT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "SAT": {
+          "status": "optional",
+          "detail": "SAT or ACT can replace the mathematics part."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "optional",
+          "detail": "IELTS or TOEFL can replace part of the ELPT+M."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "alternative",
+          "detail": "AUCA’s own English test, or IELTS/TOEFL."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "USD",
+        "period": "unknown",
+        "note": "Software Engineering tuition was not found; the Business Administration bachelor costs US$6,750 per year."
+      },
+      "nextAction": "Book the ELPT+M exam early and ask about the scholarship for applicants from Kazakhstan.",
+      "sourceIds": [
+        "b3-s-auca-app",
+        "b3-s-auca-bro",
+        "b3-s-auca-seba"
+      ],
+      "under18": "Not verified for this university: ask whether students under 18 need a parent’s written consent or a guardian in the country.",
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ],
+      "living": "No verified living-cost estimate.",
+      "mandatoryFees": "Ask for the current mandatory-fee schedule."
+    },
+    {
+      "id": "b3-r-inha-cse",
+      "programmeId": "b3-p-inha-cse",
+      "name": "International applicant · entrance exam",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "cycle": "2026/2027",
+      "applicant": "International students (foreign passport holders)",
+      "eligibility": "IUT entrance examination; international applicants apply on the university’s international admission platform.",
+      "recognition": "Confirm document requirements for the Kazakhstan attestat.",
+      "subjects": "Entrance exam (content to be confirmed).",
+      "tests": {
+        "UNT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "SAT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Confirm the English requirement for international applicants."
+        }
+      },
+      "tuition": {
+        "amount": 4000,
+        "currency": "USD",
+        "period": "year",
+        "note": "2026/2027 fee for international students; subject to change."
+      },
+      "nextAction": "Ask Inha admissions for the international exam dates and sample tests.",
+      "sourceIds": [
+        "b3-s-inha-fee",
+        "b3-s-inha-faq",
+        "b3-s-inha-exam"
+      ],
+      "under18": "Not verified for this university: ask whether students under 18 need a parent’s written consent or a guardian in the country.",
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ],
+      "living": "No verified living-cost estimate.",
+      "mandatoryFees": "Ask for the current mandatory-fee schedule."
+    },
+    {
+      "id": "b3-r-wut-cs",
+      "programmeId": "b3-p-wut-cs",
+      "name": "International applicant (non-EU)",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "cycle": "2026/2027",
+      "applicant": "Non-EU applicants to English-taught programmes",
+      "eligibility": "Online application for English-taught programmes; confirm the selection criteria and deadline.",
+      "recognition": "Confirm recognition of the Kazakhstan attestat in Poland.",
+      "subjects": "To be confirmed with the admissions office.",
+      "tests": {
+        "UNT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "SAT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "required",
+          "detail": "Programme is taught in English; check the accepted certificates."
+        }
+      },
+      "tuition": {
+        "amount": 11400,
+        "currency": "EUR",
+        "period": "year",
+        "note": "Two semesters at the 2026/2027 base amount of EUR 5,700; the exact fee depends on the credits taken."
+      },
+      "nextAction": "Check the 2027 deadline on the university’s admissions page in spring.",
+      "sourceIds": [
+        "b3-s-wut-fee"
+      ],
+      "under18": "Not verified for this university: ask whether students under 18 need a parent’s written consent or a guardian in the country.",
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ],
+      "living": "No verified living-cost estimate.",
+      "mandatoryFees": "Ask for the current mandatory-fee schedule."
+    },
+    {
+      "id": "b3-r-pm-arch",
+      "programmeId": "b3-p-pm-arch",
+      "name": "International applicant · ARCHED test",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "cycle": "2026/2027 (2027 dates to confirm)",
+      "applicant": "International applicants (outside the EU, living abroad)",
+      "eligibility": "Sit the ARCHED admission test in English; international students in the reserved quota must take it whatever their other results.",
+      "recognition": "Confirm recognition of the Kazakhstan attestat in Italy.",
+      "subjects": "ARCHED architecture admission test.",
+      "tests": {
+        "UNT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "SAT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "required",
+          "detail": "English proficiency is required for English-taught programmes."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "EUR",
+        "period": "unknown",
+        "note": "Tuition was not checked for this record."
+      },
+      "nextAction": "Register for the 2027 ARCHED test early; it was held once, in July, in 2026.",
+      "sourceIds": [
+        "b3-s-pm-arch",
+        "b3-s-pm-eng"
+      ],
+      "under18": "Not verified for this university: ask whether students under 18 need a parent’s written consent or a guardian in the country.",
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ],
+      "living": "No verified living-cost estimate.",
+      "mandatoryFees": "Ask for the current mandatory-fee schedule."
+    },
+    {
+      "id": "b3-r-ku-eng",
+      "programmeId": "b3-p-ku-eng",
+      "name": "International applicant · merit scholarship",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "cycle": "2027 (autumn intake)",
+      "applicant": "International undergraduate applicants",
+      "eligibility": "Mathematics and one science (Physics, Biology or Chemistry); finished school within the last two years; for the Russian curriculum at least 4.0 in grade 11. An SAT Math score of 700 strengthens the application.",
+      "recognition": "Ask how the Kazakhstan attestat is assessed.",
+      "subjects": "Mathematics + Physics, Biology or Chemistry",
+      "tests": {
+        "UNT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "SAT": {
+          "status": "optional",
+          "detail": "SAT Math 700 strengthens the application."
+        },
+        "ACT": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "IELTS": {
+          "status": "required",
+          "detail": "IELTS Academic 6.0 or TOEFL iBT 79 is mandatory."
+        },
+        "TOEFL": {
+          "status": "unknown",
+          "detail": "Requirement not verified for this applicant route."
+        },
+        "ENGLISH": {
+          "status": "required",
+          "detail": "IELTS Academic 6.0 or TOEFL iBT 79 is mandatory."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "USD",
+        "period": "unknown",
+        "note": "Tuition was not checked; merit scholarships can cover 75–100% of it."
+      },
+      "nextAction": "Get IELTS 6.0 and an SAT Math score before January, then apply by 1 February 2027.",
+      "sourceIds": [
+        "b3-s-ku-adm",
+        "b3-s-ku-sch"
+      ],
+      "under18": "Not verified for this university: ask whether students under 18 need a parent’s written consent or a guardian in the country.",
+      "questions": [
+        "Confirm the selected intake, tuition, funding conditions and document deadlines before applying."
+      ],
+      "living": "No verified living-cost estimate.",
+      "mandatoryFees": "Ask for the current mandatory-fee schedule."
+    }
+  ],
+  "awards": [
+    {
+      "id": "b3-a-card",
+      "routeIds": [
+        "b3-r-card-cs"
+      ],
+      "name": "Cardiff University Kazakhstan scholarships",
+      "coverage": "partial",
+      "benefits": "Scholarships of 15% or 30% off tuition for each year; 10% off for applying by 31 July; 5% off for paying the year in full.",
+      "eligibility": "Self-funded Foundation Year and undergraduate students who meet the conditions.",
+      "application": "See the university’s fee-reduction terms.",
+      "renewal": "Depends on academic progress and standing.",
+      "upfront": "Remaining tuition and living costs.",
+      "cycle": "2026 entry",
+      "sourceIds": [
+        "b3-s-card-fund"
+      ]
+    },
+    {
+      "id": "b3-a-ku",
+      "routeIds": [
+        "b3-r-ku-eng"
+      ],
+      "name": "Khalifa University scholarships for international students",
+      "coverage": "tuition_only",
+      "benefits": "Tier I: full tuition and textbooks. Tier II: 75% tuition waiver.",
+      "eligibility": "International undergraduate applicants selected on academic merit.",
+      "application": "Indicate interest in a scholarship when applying for admission.",
+      "renewal": "Not stated on the checked page.",
+      "upfront": "Living costs and any costs the tier does not cover.",
+      "cycle": "current catalogue",
+      "sourceIds": [
+        "b3-s-ku-sch"
+      ]
+    }
+  ],
+  "deadlines": [
+    {
+      "id": "b3-d-iitu",
+      "routeIds": [
+        "b3-r-iitu-cs"
+      ],
+      "type": "document",
+      "label": "Document submission (20 June – 25 August in 2026)",
+      "date": null,
+      "time": null,
+      "timezone": null,
+      "cycle": "2027",
+      "applicant": "Kazakhstan school leavers",
+      "status": "awaiting_publication",
+      "nextAction": "Check the IITU admission page in June 2027.",
+      "sourceIds": [
+        "b3-s-iitu-adm"
+      ]
+    },
+    {
+      "id": "b3-d-card",
+      "routeIds": [
+        "b3-r-card-cs"
+      ],
+      "type": "admission",
+      "label": "Application deadline for Kazakhstan nationals (30 August in 2026)",
+      "date": null,
+      "time": null,
+      "timezone": null,
+      "cycle": "2027",
+      "applicant": "Kazakhstan nationals (self-funded or state scholarship)",
+      "status": "awaiting_publication",
+      "nextAction": "Apply by the end of July for the early-application discount.",
+      "sourceIds": [
+        "b3-s-card-apply",
+        "b3-s-card-fund"
+      ]
+    },
+    {
+      "id": "b3-d-tal",
+      "routeIds": [
+        "b3-r-tal-cyber"
+      ],
+      "type": "admission",
+      "label": "DreamApply deadline for applicants outside the EU and OECD",
+      "date": "2027-03-22",
+      "time": null,
+      "timezone": "Europe/Tallinn",
+      "cycle": "2027/28",
+      "applicant": "Applicants from outside the EU and OECD (including Kazakhstan)",
+      "status": "confirmed",
+      "nextAction": "Applications open on 1 February 2027.",
+      "sourceIds": [
+        "b3-s-tal-cal"
+      ]
+    },
+    {
+      "id": "b3-d-auca",
+      "routeIds": [
+        "b3-r-auca-sfw"
+      ],
+      "type": "admission",
+      "label": "First-round deadline (10 April in 2026; second round 12 June)",
+      "date": null,
+      "time": null,
+      "timezone": null,
+      "cycle": "2027",
+      "applicant": "International undergraduate applicants",
+      "status": "awaiting_publication",
+      "nextAction": "Check AUCA admissions in early 2027.",
+      "sourceIds": [
+        "b3-s-auca-app"
+      ]
+    },
+    {
+      "id": "b3-d-pm",
+      "routeIds": [
+        "b3-r-pm-arch"
+      ],
+      "type": "test",
+      "label": "ARCHED test in English (23 July in 2026)",
+      "date": null,
+      "time": null,
+      "timezone": "Europe/Rome",
+      "cycle": "2027",
+      "applicant": "International applicants (outside the EU, living abroad)",
+      "status": "awaiting_publication",
+      "nextAction": "Watch for the 2027 test date and registration.",
+      "sourceIds": [
+        "b3-s-pm-arch"
+      ]
+    },
+    {
+      "id": "b3-d-ku",
+      "routeIds": [
+        "b3-r-ku-eng"
+      ],
+      "type": "admission",
+      "label": "Fall 2027 application deadline",
+      "date": "2027-02-01",
+      "time": null,
+      "timezone": "Asia/Dubai",
+      "cycle": "2027 (autumn intake)",
+      "applicant": "International undergraduate applicants",
+      "status": "confirmed",
+      "nextAction": "Tick the scholarship box when you apply.",
+      "sourceIds": [
+        "b3-s-ku-adm"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "b3-s-iitu-cs",
+      "url": "https://iitu.edu.kz/en/facultie/fctc/computer-science-bachelor/",
+      "title": "IITU: Computer Science bachelor programme",
+      "checked": "2026-12-01",
+      "cycle": "current catalogue",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "6B06101 Computer Science: 4 years, English, Bachelor of ICT, UNT Computer Science + Mathematics, tuition from 1,479,000 KZT."
+    },
+    {
+      "id": "b3-s-iitu-adm",
+      "url": "https://admission.iitu.edu.kz/bachelor_degree_eng",
+      "title": "IITU: bachelor admission",
+      "checked": "2026-12-01",
+      "cycle": "2026 admission",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Document submission ran from 20 June to 25 August 2026."
+    },
+    {
+      "id": "b3-s-almau-fee",
+      "url": "https://almau.edu.kz/wp-content/uploads/2025/07/Tuition-fee-2025-2026.pdf",
+      "title": "AlmaU: tuition fees 2025–2026",
+      "checked": "2026-12-01",
+      "cycle": "2025–2026",
+      "applicant": "Kazakhstan school leavers",
+      "status": "partial",
+      "note": "6B03104 Psychology: 2,600,000 KZT per year; bachelor fees rise 10% each year."
+    },
+    {
+      "id": "b3-s-kcons-fee",
+      "url": "https://conservatoire.edu.kz/upload/09-2025/stoymost-2025-2026-rus",
+      "title": "Kurmangazy Conservatory: tuition 2025–2026",
+      "checked": "2026-12-01",
+      "cycle": "2025–2026",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Bachelor performance, composition and vocal programmes: 911,883 KZT; traditional music 830,000 KZT; arts management 730,000 KZT; other foreign citizens 1,350,000 KZT."
+    },
+    {
+      "id": "b3-s-knus-fee",
+      "url": "https://knus.edu.kz/en/student/additional/tuition-fees",
+      "title": "Kazakh National University of Sports: tuition fees 2026–2027",
+      "checked": "2026-12-01",
+      "cycle": "2026–2027",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "All first-year bachelor programmes, including 6B11501 Coaching Activity: 1,200,000 KZT per year after school; dormitory 30,000 KZT per month."
+    },
+    {
+      "id": "b3-s-card-cs",
+      "url": "https://www.cardiff.ac.uk/kazakhstan/courses/computer-science-bsc",
+      "title": "Cardiff University Kazakhstan: Computer Science (BSc)",
+      "checked": "2026-12-01",
+      "cycle": "September 2026",
+      "applicant": "Kazakhstan nationals (self-funded or state scholarship)",
+      "status": "verified",
+      "note": "3-year BSc; US$16,000 per year for Kazakhstani students; A-level BBC or equivalent; IELTS 6.5 with no component below 5.5."
+    },
+    {
+      "id": "b3-s-card-fy",
+      "url": "https://www.cardiff.ac.uk/kazakhstan/courses/foundation-year",
+      "title": "Cardiff University Kazakhstan: Foundation Year",
+      "checked": "2026-12-01",
+      "cycle": "September 2026",
+      "applicant": "Kazakhstan nationals (self-funded or state scholarship)",
+      "status": "verified",
+      "note": "STEM Foundation leads to BSc Computer Sciences; US$16,000 per year for Kazakhstani students."
+    },
+    {
+      "id": "b3-s-card-apply",
+      "url": "https://www.cardiff.ac.uk/kazakhstan/how-to-apply",
+      "title": "Cardiff University Kazakhstan: how to apply",
+      "checked": "2026-12-01",
+      "cycle": "2026 entry",
+      "applicant": "Kazakhstan nationals (self-funded or state scholarship)",
+      "status": "verified",
+      "note": "Undergraduate deadline for nationals of Kazakhstan: 30 August 2026; unsuccessful state-scholarship applicants may switch to self-funded."
+    },
+    {
+      "id": "b3-s-card-fund",
+      "url": "https://www.cardiff.ac.uk/kazakhstan/fees-and-funding",
+      "title": "Cardiff University Kazakhstan: fees and funding",
+      "checked": "2026-12-01",
+      "cycle": "2026 entry",
+      "applicant": "Kazakhstan nationals (self-funded or state scholarship)",
+      "status": "verified",
+      "note": "No application fee; 10% off for applying by 31 July 2026; 5% off for paying the year in full; scholarships of 15% and 30% per year."
+    },
+    {
+      "id": "b3-s-tal-cyber",
+      "url": "https://taltech.ee/en/bachelors-programmes/cyber-security-engineering",
+      "title": "TalTech: Cyber Security Engineering (BSc)",
+      "checked": "2026-12-01",
+      "cycle": "current catalogue",
+      "applicant": "Applicants from outside the EU and OECD (including Kazakhstan)",
+      "status": "verified",
+      "note": "3 years, English; €7000 per year for non-EU students; online test, motivation letter and interview, each needing at least 60 points."
+    },
+    {
+      "id": "b3-s-tal-cal",
+      "url": "https://oigusaktid.taltech.ee/wp-content/uploads/2026/04/TT_I-ja-II-astme-tasemeoppe-vastuvotukalendri-2027-2028.-oppeaastaks-kehtestamine-EN.pdf",
+      "title": "TalTech: admission calendar 2027/2028",
+      "checked": "2026-12-01",
+      "cycle": "2027/2028",
+      "applicant": "Applicants from outside the EU and OECD (including Kazakhstan)",
+      "status": "verified",
+      "note": "English-taught programmes via DreamApply: 1 February – 22 March for third-country nationals."
+    },
+    {
+      "id": "b3-s-auca-app",
+      "url": "https://auca.kg/uploads/TALENT%20Program/docs/AUCA_Admissions_Application_2026.doc",
+      "title": "AUCA: application for admission 2026–2027",
+      "checked": "2026-12-01",
+      "cycle": "2026–2027",
+      "applicant": "International undergraduate applicants",
+      "status": "verified",
+      "note": "Submission deadlines: first round 10 April 2026, second round 12 June 2026; IELTS or Duolingo certificates accepted for undergraduate applicants."
+    },
+    {
+      "id": "b3-s-auca-bro",
+      "url": "https://www.auca.kg/uploads/Admission Sample Exams/ENG brochure 2026.pdf",
+      "title": "AUCA: admissions brochure 2026",
+      "checked": "2026-12-01",
+      "cycle": "2026",
+      "applicant": "International undergraduate applicants",
+      "status": "verified",
+      "note": "Applicants take the ELPT+M (English test, essay, mathematics) or submit TOEFL/IELTS and SAT/ACT."
+    },
+    {
+      "id": "b3-s-auca-seba",
+      "url": "https://seba.auca.kg/?p=129",
+      "title": "AUCA Business School: fees and scholarships",
+      "checked": "2026-12-01",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicants",
+      "status": "partial",
+      "note": "Bachelor of Business Administration US$6,750 per year; a scholarship supports candidates from Kazakhstan and neighbouring countries in Software Engineering and other majors."
+    },
+    {
+      "id": "b3-s-inha-fee",
+      "url": "https://inha.uz/admissions/tuitions/",
+      "title": "Inha University in Tashkent: tuition",
+      "checked": "2026-12-01",
+      "cycle": "2026/2027",
+      "applicant": "International students (foreign passport holders)",
+      "status": "verified",
+      "note": "School of Computer and Information Engineering: US$4,000 for international students in 2026/2027 (subject to change)."
+    },
+    {
+      "id": "b3-s-inha-faq",
+      "url": "https://inha.uz/admissions/faq/",
+      "title": "Inha University in Tashkent: FAQ",
+      "checked": "2026-12-01",
+      "cycle": "current catalogue",
+      "applicant": "International students (foreign passport holders)",
+      "status": "verified",
+      "note": "Majors: Computer Science and Software Engineering; Information and Communication Engineering; Logistics."
+    },
+    {
+      "id": "b3-s-inha-exam",
+      "url": "https://inha.uz/general/second-entrance-exams-for-inha-university-in-tashkent/",
+      "title": "Inha University in Tashkent: entrance exams",
+      "checked": "2026-12-01",
+      "cycle": "current catalogue",
+      "applicant": "International students (foreign passport holders)",
+      "status": "partial",
+      "note": "Admission is by entrance exam; several exam rounds run in summer."
+    },
+    {
+      "id": "b3-s-wut-fee",
+      "url": "https://eng.pw.edu.pl/index.php/content/download/6121/51090/file/131_2026_cudz_2026_ENG.pdf",
+      "title": "Warsaw University of Technology: tuition for foreigners 2026/2027",
+      "checked": "2026-12-01",
+      "cycle": "2026/2027",
+      "applicant": "Non-EU applicants to English-taught programmes",
+      "status": "verified",
+      "note": "Computer Science and Information Systems (English, first cycle): EUR 5,700 — the base amount used to calculate each semester’s fee."
+    },
+    {
+      "id": "b3-s-pm-arch",
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/architecture",
+      "title": "Politecnico di Milano: admission to Architecture",
+      "checked": "2026-12-01",
+      "cycle": "2026/2027",
+      "applicant": "International applicants (outside the EU, living abroad)",
+      "status": "verified",
+      "note": "The ARCHED admission test is compulsory for the Architectural Design bachelor’s programme; the English test took place on 23 July 2026."
+    },
+    {
+      "id": "b3-s-pm-eng",
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/architecture/what-the-test-arched-consists-of-and-how-to-prepare",
+      "title": "Politecnico di Milano: about the ARCHED test",
+      "checked": "2026-12-01",
+      "cycle": "2026/2027",
+      "applicant": "International applicants (outside the EU, living abroad)",
+      "status": "partial",
+      "note": "English proficiency is required."
+    },
+    {
+      "id": "b3-s-ku-adm",
+      "url": "https://www.ku.ac.ae/?p=102620",
+      "title": "Khalifa University: undergraduate admissions",
+      "checked": "2026-12-01",
+      "cycle": "Fall 2027",
+      "applicant": "International undergraduate applicants",
+      "status": "verified",
+      "note": "Applications for Fall 2027 accepted until 1 February 2027; IELTS 6.0 or TOEFL iBT 79 mandatory; mathematics plus one science; Russian-curriculum applicants need at least 4.0 in grade 11; graduation within the last two years."
+    },
+    {
+      "id": "b3-s-ku-sch",
+      "url": "https://www.ku.ac.ae/undergraduate-scholarships",
+      "title": "Khalifa University: undergraduate scholarships",
+      "checked": "2026-12-01",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicants",
+      "status": "verified",
+      "note": "International students: Tier I full tuition and textbooks; Tier II 75% tuition waiver."
+    },
+    {
+      "id": "b3-s-ku-cat",
+      "url": "https://www.ku.ac.ae/?p=1129",
+      "title": "Khalifa University: undergraduate catalog",
+      "checked": "2026-12-01",
+      "cycle": "2022–2023",
+      "applicant": "International undergraduate applicants",
+      "status": "partial",
+      "note": "16 bachelor’s degree programmes."
+    }
+  ]
+}
