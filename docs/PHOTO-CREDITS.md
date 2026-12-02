@@ -66,3 +66,5 @@ The original downloaded image bytes are retained; CSS crops display frames. Exac
 - Warsaw University of Technology · Adrian Grycuk / Wikimedia Commons · CC BY-SA 3.0 pl · [Commons file](https://commons.wikimedia.org/wiki/File:Gmach_G%C5%82%C3%B3wny_Politechniki_Warszawskiej_2018.jpg)
 
 Remaining institutions use the standard placeholder until a suitable photograph with a verified reuse licence is found.
+
+- ALT University · Думан Имангалиев / Wikimedia Commons · CC BY-SA 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D1%8F_%D0%90%D0%9B%D0%A2.jpg)
