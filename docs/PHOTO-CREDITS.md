@@ -82,3 +82,14 @@ City views are labelled on the cards. The AUCA image shows its former building i
 - b3-i-cardiffkz · Astana city view · Dauren Nabijan / Wikimedia Commons · CC0 · [Commons file](https://commons.wikimedia.org/wiki/File:Astana_Esil_view.jpg)
 - b3-i-khalifa · Abu Dhabi city view · comedian44 / Wikimedia Commons · CC BY-SA 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:Abu_Dhabi_Skyline.jpg)
 - b3-i-auca · Former AUCA building, Bishkek, 2005 · Zimka ( talk ) ( Uploads ) / Wikimedia Commons · CC BY-SA 3.0 · [Commons file](https://commons.wikimedia.org/wiki/File:American_University_of_Central_Asia,_Bishkek_(2005).jpg)
+
+## Subject coverage expansion
+
+- University of Waterloo · Waterloo campus · Maria Ly from San Francisco, USA / Wikimedia Commons · CC BY-SA 2.0 · [Commons file](https://commons.wikimedia.org/wiki/File:University_of_Waterloo_campus_-a.jpg)
+- University of Auckland · Clock Tower building · Colin Rose from Montreal, Canada / Wikimedia Commons · CC BY 2.0 · [Commons file](https://commons.wikimedia.org/wiki/File:University_of_Auckland_Clock_Tower.jpg)
+- Cornell University · Historic postcard of Martha Van Rensselaer Hall · William Jubb Co., Syracuse (publisher) / Wikimedia Commons · Public domain · [Commons file](https://commons.wikimedia.org/wiki/File:Cornell_University_-_Martha_Van_Rensselaer_Hall.jpg)
+- University of California, Davis · Mrak Hall across Lake Spafford · KMashian / Wikimedia Commons · CC BY 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:Mrak_Hall_(UC_Davis)_Across_Lake_Spafford.jpg)
+- Purdue University · Hovde Hall · Julian Herzog ( Website ) / Wikimedia Commons · CC BY 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:Frederick_L_Hovde_Hall_of_Administration_Purdue_University_2016_01.jpg)
+- University of Surrey · Stag Hill campus · Geographer / Wikimedia Commons · CC BY-SA 2.0 · [Commons file](https://commons.wikimedia.org/wiki/File:Austin_Pearce_Building_on_Stag_Hill_Campus_at_The_University_of_Surrey_-_geograph.org.uk_-_3933643.jpg)
+- Haaga-Helia University of Applied Sciences · Pasila campus, Helsinki · Oona Räisänen ( Mysid ) / Wikimedia Commons · CC BY-SA 3.0 · [Commons file](https://commons.wikimedia.org/wiki/File:Haaga-Helia_Pasila.jpg)
+- University of Warwick · University campus · David P Howard / Wikimedia Commons · CC BY-SA 2.0 · [Commons file](https://commons.wikimedia.org/wiki/File:University_of_Warwick_Campus_-_geograph.org.uk_-_3281772.jpg)

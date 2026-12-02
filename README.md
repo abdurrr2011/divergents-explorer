@@ -31,14 +31,14 @@ The code includes optional account sync and an admin panel. Account mode is disa
 
 | Catalogue | Records |
 | --- | ---: |
-| Institutions | 65 |
-| Programmes and major options | 110 |
-| Admissions routes | 116 |
-| Official source records | 277 |
-| Campus photo records | 33 (placeholders for 32 new institutions) |
+| Institutions | 73 |
+| Programmes and major options | 147 |
+| Admissions routes | 153 |
+| Official source records | 297 |
+| Campus photo records | 73 (including labelled context images) |
 | Interface languages | 3 |
 
-The subject menu has 40 specific specialities inside 12 broader groups. Each specific topic links to actual researched programmes. These are browsing choices, not additional degree records. The Country control opens the region menu, then the countries inside the selected region; Kazakhstan also has a shortcut. Internal classification supports 120 subject categories and navigation includes 249 countries and territories. Data Science has 12 degree/major options at 11 institutions. All 12 broad interests have real examples. Batch 2 added transport (pilot), teaching (physics), veterinary, tourism, sport and petroleum routes, plus an “If you are under 18” note on international routes. Batch 3 added music, sports coaching, psychology, cyber security and architecture, plus Central Asia (Kyrgyzstan, Uzbekistan), Estonia, Poland and the UAE. Search suggests matching institutions while you type. Coverage is still sparse in languages, services, Africa and Latin America. See the [latest research notes](docs/EXPANSION-MORE.md) and [expansion priorities](docs/ROADMAP.md).
+The subject menu has 42 specific specialities inside 12 broader groups. Each specific topic links to actual researched programmes. These are browsing choices, not additional degree records. The Country control opens the region menu, then the countries inside the selected region; Kazakhstan also has a shortcut. Internal classification supports 120 subject categories and navigation includes 249 countries and territories. Data Science has 12 degree/major options at 11 institutions. All 12 broad interests have real examples. Batch 2 added transport (pilot), teaching (physics), veterinary, tourism, sport and petroleum routes, plus an “If you are under 18” note on international routes. Batch 3 added music, sports coaching, psychology, cyber security and architecture, plus Central Asia (Kyrgyzstan, Uzbekistan), Estonia, Poland and the UAE. Search suggests matching institutions while you type. Coverage is still sparse in languages, services, Africa and Latin America. See the [latest research notes](docs/EXPANSION-MORE.md) and [expansion priorities](docs/ROADMAP.md).
 
 Source cycles stay independent of the student's planned entry year. Unknown eligibility, costs and tests remain explicit. A sourced listing does not guarantee admission, diploma recognition or funding.
 
@@ -92,7 +92,7 @@ After the first deployment, copy the assigned Vercel URL from the project overvi
 
 ## Quality and maintenance
 
-`npm run check` validates catalogue and photographs, runs 90 automated checks and builds `dist/`. `npm run links` produces a separate source-link report; `npm run coverage` reports programmes and institutions by subject and region. [GitHub Actions](https://github.com/abdurrr2011/divergents-explorer/actions/workflows/check.yml) repeats these checks for pull requests and pushes to main; its run page records the current result.
+`npm run check` validates catalogue and photographs, runs 91 automated checks and builds `dist/`. `npm run links` produces a separate source-link report; `npm run coverage` reports programmes and institutions by subject and region. [GitHub Actions](https://github.com/abdurrr2011/divergents-explorer/actions/workflows/check.yml) repeats these checks for pull requests and pushes to main; its run page records the current result.
 
 Browser visual QA is still pending because supported browser controls were unavailable during development. Editorial questions remain in the validation reports. New data must identify the official source, applicable intake, applicant category and date checked. Read [CONTRIBUTING.md](CONTRIBUTING.md) before editing.
 

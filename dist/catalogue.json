@@ -845,6 +845,94 @@
       ]
     },
     {
+      "id": "depth-i-waterloo",
+      "name": "University of Waterloo",
+      "city": "Waterloo",
+      "country": "Canada",
+      "region": "North America",
+      "aliases": [],
+      "sourceIds": [
+        "depth-s-waterloo"
+      ]
+    },
+    {
+      "id": "depth-i-auckland",
+      "name": "University of Auckland",
+      "city": "Auckland",
+      "country": "New Zealand",
+      "region": "Oceania",
+      "aliases": [],
+      "sourceIds": [
+        "depth-s-auckland"
+      ]
+    },
+    {
+      "id": "depth-i-cornell",
+      "name": "Cornell University",
+      "city": "Ithaca",
+      "country": "United States",
+      "region": "North America",
+      "aliases": [],
+      "sourceIds": [
+        "depth-s-cornell"
+      ]
+    },
+    {
+      "id": "depth-i-davis",
+      "name": "University of California, Davis",
+      "city": "Davis",
+      "country": "United States",
+      "region": "North America",
+      "aliases": [],
+      "sourceIds": [
+        "depth-s-davis"
+      ]
+    },
+    {
+      "id": "depth-i-purdue",
+      "name": "Purdue University",
+      "city": "West Lafayette",
+      "country": "United States",
+      "region": "North America",
+      "aliases": [],
+      "sourceIds": [
+        "depth-s-purdue"
+      ]
+    },
+    {
+      "id": "depth-i-surrey",
+      "name": "University of Surrey",
+      "city": "Guildford",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "aliases": [],
+      "sourceIds": [
+        "depth-s-surrey"
+      ]
+    },
+    {
+      "id": "depth-i-haaga",
+      "name": "Haaga-Helia University of Applied Sciences",
+      "city": "Helsinki",
+      "country": "Finland",
+      "region": "Europe",
+      "aliases": [],
+      "sourceIds": [
+        "depth-s-haaga"
+      ]
+    },
+    {
+      "id": "depth-i-warwick",
+      "name": "University of Warwick",
+      "city": "Coventry",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "aliases": [],
+      "sourceIds": [
+        "depth-s-warwick"
+      ]
+    },
+    {
       "id": "kz-aitu-college",
       "name": "Astana IT College",
       "country": "Kazakhstan",
@@ -3016,6 +3104,864 @@
       "sourceIds": [
         "km-sdu-multimedia",
         "km-sdu-admission"
+      ]
+    },
+    {
+      "id": "depth-p-waterloo-aviation",
+      "institutionId": "depth-i-waterloo",
+      "name": "Geography and Aviation",
+      "field": "Business & economics",
+      "subjectCodes": [
+        "1041"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Waterloo",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-waterloo-aviation",
+        "depth-s-waterloo"
+      ]
+    },
+    {
+      "id": "depth-p-waterloo-planning",
+      "institutionId": "depth-i-waterloo",
+      "name": "Planning",
+      "field": "Engineering",
+      "subjectCodes": [
+        "0731"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Waterloo",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-waterloo-planning",
+        "depth-s-waterloo"
+      ]
+    },
+    {
+      "id": "depth-p-waterloo-geospatial",
+      "institutionId": "depth-i-waterloo",
+      "name": "Geospatial Data Science",
+      "field": "Health & life sciences",
+      "subjectCodes": [
+        "0521"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Waterloo",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-waterloo"
+      ]
+    },
+    {
+      "id": "depth-p-waterloo-math",
+      "institutionId": "depth-i-waterloo",
+      "name": "Mathematics",
+      "field": "Health & life sciences",
+      "subjectCodes": [
+        "0541"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Waterloo",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-waterloo"
+      ]
+    },
+    {
+      "id": "depth-p-auckland-tesol",
+      "institutionId": "depth-i-auckland",
+      "name": "Teaching English to Speakers of Other Languages",
+      "field": "Social sciences",
+      "subjectCodes": [
+        "0114"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Auckland",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-auckland"
+      ]
+    },
+    {
+      "id": "depth-p-auckland-global",
+      "institutionId": "depth-i-auckland",
+      "name": "Global Studies",
+      "field": "Social sciences",
+      "subjectCodes": [
+        "0312"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Auckland",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-auckland"
+      ]
+    },
+    {
+      "id": "depth-p-auckland-health",
+      "institutionId": "depth-i-auckland",
+      "name": "Health Sciences",
+      "field": "Health & life sciences",
+      "subjectCodes": [
+        "09"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Auckland",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-auckland"
+      ]
+    },
+    {
+      "id": "depth-p-auckland-urban",
+      "institutionId": "depth-i-auckland",
+      "name": "Urban Planning",
+      "field": "Engineering",
+      "subjectCodes": [
+        "0731"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Auckland",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-auckland"
+      ]
+    },
+    {
+      "id": "depth-p-auckland-music",
+      "institutionId": "depth-i-auckland",
+      "name": "Music",
+      "field": "Arts & design",
+      "subjectCodes": [
+        "0215"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Auckland",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-auckland"
+      ]
+    },
+    {
+      "id": "depth-p-cornell-hotel",
+      "institutionId": "depth-i-cornell",
+      "name": "Hotel Administration",
+      "field": "Business & economics",
+      "subjectCodes": [
+        "1013"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Ithaca",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-cornell"
+      ]
+    },
+    {
+      "id": "depth-p-cornell-labour",
+      "institutionId": "depth-i-cornell",
+      "name": "Industrial and Labor Relations",
+      "field": "Social sciences",
+      "subjectCodes": [
+        "0314"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Ithaca",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-cornell"
+      ]
+    },
+    {
+      "id": "depth-p-cornell-landscape",
+      "institutionId": "depth-i-cornell",
+      "name": "Landscape Architecture",
+      "field": "Engineering",
+      "subjectCodes": [
+        "0731"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Ithaca",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-cornell"
+      ]
+    },
+    {
+      "id": "depth-p-cornell-animal",
+      "institutionId": "depth-i-cornell",
+      "name": "Animal Science",
+      "field": "Health & life sciences",
+      "subjectCodes": [
+        "0811"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Ithaca",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-cornell"
+      ]
+    },
+    {
+      "id": "depth-p-davis-animal",
+      "institutionId": "depth-i-davis",
+      "name": "Animal Science",
+      "field": "Health & life sciences",
+      "subjectCodes": [
+        "0811"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Davis",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-davis"
+      ]
+    },
+    {
+      "id": "depth-p-davis-environment",
+      "institutionId": "depth-i-davis",
+      "name": "Environmental Policy Analysis and Planning",
+      "field": "Health & life sciences",
+      "subjectCodes": [
+        "0521"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Davis",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-davis"
+      ]
+    },
+    {
+      "id": "depth-p-davis-design",
+      "institutionId": "depth-i-davis",
+      "name": "Design",
+      "field": "Arts & design",
+      "subjectCodes": [
+        "0212"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Davis",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-davis"
+      ]
+    },
+    {
+      "id": "depth-p-davis-food",
+      "institutionId": "depth-i-davis",
+      "name": "Food Science",
+      "field": "Engineering",
+      "subjectCodes": [
+        "0721"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Davis",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-davis"
+      ]
+    },
+    {
+      "id": "depth-p-davis-economics",
+      "institutionId": "depth-i-davis",
+      "name": "Economics",
+      "field": "Social sciences",
+      "subjectCodes": [
+        "0311"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Davis",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-davis"
+      ]
+    },
+    {
+      "id": "depth-p-purdue-avmgmt",
+      "institutionId": "depth-i-purdue",
+      "name": "Aviation Management",
+      "field": "Business & economics",
+      "subjectCodes": [
+        "1041"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "West Lafayette",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-purdue-avmgmt",
+        "depth-s-purdue"
+      ]
+    },
+    {
+      "id": "depth-p-purdue-hospitality",
+      "institutionId": "depth-i-purdue",
+      "name": "Hospitality and Tourism Management",
+      "field": "Business & economics",
+      "subjectCodes": [
+        "1013"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "West Lafayette",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-purdue"
+      ]
+    },
+    {
+      "id": "depth-p-purdue-supply",
+      "institutionId": "depth-i-purdue",
+      "name": "Supply Chain and Operations Management",
+      "field": "Business & economics",
+      "subjectCodes": [
+        "1041"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "West Lafayette",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-purdue"
+      ]
+    },
+    {
+      "id": "depth-p-surrey-air",
+      "institutionId": "depth-i-surrey",
+      "name": "International Airline and Airport Management",
+      "field": "Business & economics",
+      "subjectCodes": [
+        "1041"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Guildford",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-surrey-air",
+        "depth-s-surrey"
+      ]
+    },
+    {
+      "id": "depth-p-surrey-tourism",
+      "institutionId": "depth-i-surrey",
+      "name": "International Tourism Management with Transport",
+      "field": "Business & economics",
+      "subjectCodes": [
+        "1015"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Guildford",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-surrey-tourism",
+        "depth-s-surrey"
+      ]
+    },
+    {
+      "id": "depth-p-haaga-aviation",
+      "institutionId": "depth-i-haaga",
+      "name": "Aviation Business",
+      "field": "Business & economics",
+      "subjectCodes": [
+        "1041"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "210 ECTS",
+      "languages": [
+        "English"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Porvoo",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-haaga"
+      ]
+    },
+    {
+      "id": "depth-p-haaga-hospitality",
+      "institutionId": "depth-i-haaga",
+      "name": "Hospitality and Tourism Experience Management",
+      "field": "Business & economics",
+      "subjectCodes": [
+        "1013"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "English"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Helsinki",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-haaga"
+      ]
+    },
+    {
+      "id": "depth-p-warwick-education",
+      "institutionId": "depth-i-warwick",
+      "name": "Education Studies",
+      "field": "Social sciences",
+      "subjectCodes": [
+        "0111"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Coventry",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-warwick"
+      ]
+    },
+    {
+      "id": "depth-p-warwick-economics",
+      "institutionId": "depth-i-warwick",
+      "name": "Economics",
+      "field": "Social sciences",
+      "subjectCodes": [
+        "0311"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Coventry",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-warwick"
+      ]
+    },
+    {
+      "id": "depth-p-warwick-math",
+      "institutionId": "depth-i-warwick",
+      "name": "Mathematics",
+      "field": "Health & life sciences",
+      "subjectCodes": [
+        "0541"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Coventry",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-warwick"
+      ]
+    },
+    {
+      "id": "depth-p-warwick-engineering",
+      "institutionId": "depth-i-warwick",
+      "name": "Engineering",
+      "field": "Engineering",
+      "subjectCodes": [
+        "071"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Coventry",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-warwick"
+      ]
+    },
+    {
+      "id": "depth-p-warwick-law",
+      "institutionId": "depth-i-warwick",
+      "name": "Law",
+      "field": "Social sciences",
+      "subjectCodes": [
+        "0421"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Coventry",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-warwick"
+      ]
+    },
+    {
+      "id": "depth-p-warwick-cs",
+      "institutionId": "depth-i-warwick",
+      "name": "Computer Science",
+      "field": "Technology",
+      "subjectCodes": [
+        "0613"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Coventry",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-warwick"
+      ]
+    },
+    {
+      "id": "depth-p-ntu-maritime",
+      "institutionId": "exp-aw-i-ntu",
+      "name": "Maritime Studies",
+      "field": "Business & economics",
+      "subjectCodes": [
+        "1041"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Study shipping, ports and the business of maritime transport.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Singapore",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-ntu-maritime",
+        "wm-s-ntu-entry"
+      ]
+    },
+    {
+      "id": "depth-p-ntu-earth",
+      "institutionId": "exp-aw-i-ntu",
+      "name": "Environmental Earth Systems Science",
+      "field": "Health & life sciences",
+      "subjectCodes": [
+        "0521"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Study Earth systems and environmental change.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Singapore",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-ntu-earth",
+        "wm-s-ntu-entry"
+      ]
+    },
+    {
+      "id": "depth-p-melbourne-agriculture",
+      "institutionId": "aw-i-melb",
+      "name": "Agriculture",
+      "field": "Health & life sciences",
+      "subjectCodes": [
+        "0811"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Study agriculture through science, economics and technology, with laboratory and field work.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Melbourne",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-melbourne-agriculture"
+      ]
+    },
+    {
+      "id": "depth-p-uct-social",
+      "institutionId": "aw-i-uct",
+      "name": "Social Work",
+      "field": "Social sciences",
+      "subjectCodes": [
+        "0923"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "A professional undergraduate programme in social work.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Cape Town",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-uct-social"
+      ]
+    },
+    {
+      "id": "depth-p-uct-actuarial",
+      "institutionId": "aw-i-uct",
+      "name": "Actuarial Science",
+      "field": "Health & life sciences",
+      "subjectCodes": [
+        "0542"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Study mathematics and statistics for analysing financial risk.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Cape Town",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-uct-actuarial"
+      ]
+    },
+    {
+      "id": "depth-p-surrey-hospitality",
+      "institutionId": "depth-i-surrey",
+      "name": "International Hospitality and Tourism Management",
+      "field": "Business & economics",
+      "subjectCodes": [
+        "1013"
+      ],
+      "qualification": "Undergraduate programme",
+      "duration": "To be confirmed",
+      "credits": "To be confirmed",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Study how hospitality and tourism organisations operate and serve guests.",
+      "curriculum": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "practical": "To be confirmed",
+      "campus": "Guildford",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "depth-s-surrey-hospitality"
       ]
     },
     {
@@ -8280,6 +9226,1270 @@
       "sourceIds": [
         "km-sdu-multimedia",
         "km-sdu-admission"
+      ]
+    },
+    {
+      "id": "depth-r-waterloo-aviation",
+      "programmeId": "depth-p-waterloo-aviation",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "CAD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-waterloo-aviation",
+        "depth-s-waterloo"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-waterloo-planning",
+      "programmeId": "depth-p-waterloo-planning",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "CAD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-waterloo-planning",
+        "depth-s-waterloo"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-waterloo-geospatial",
+      "programmeId": "depth-p-waterloo-geospatial",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "CAD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-waterloo"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-waterloo-math",
+      "programmeId": "depth-p-waterloo-math",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "CAD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-waterloo"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-auckland-tesol",
+      "programmeId": "depth-p-auckland-tesol",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "NZD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-auckland"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-auckland-global",
+      "programmeId": "depth-p-auckland-global",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "NZD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-auckland"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-auckland-health",
+      "programmeId": "depth-p-auckland-health",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "NZD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-auckland"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-auckland-urban",
+      "programmeId": "depth-p-auckland-urban",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "NZD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-auckland"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-auckland-music",
+      "programmeId": "depth-p-auckland-music",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "NZD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-auckland"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-cornell-hotel",
+      "programmeId": "depth-p-cornell-hotel",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "SAT": {
+          "status": "alternative",
+          "detail": "Cornell requires one of SAT or ACT for first-year admission."
+        },
+        "ACT": {
+          "status": "alternative",
+          "detail": "Cornell requires one of SAT or ACT for first-year admission."
+        },
+        "ENGLISH": {
+          "status": "required",
+          "detail": "International applicants must demonstrate English proficiency. Check the published exemption and evidence rules."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "USD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-cornell",
+        "depth-s-cornell-entry"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-cornell-labour",
+      "programmeId": "depth-p-cornell-labour",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "SAT": {
+          "status": "alternative",
+          "detail": "Cornell requires one of SAT or ACT for first-year admission."
+        },
+        "ACT": {
+          "status": "alternative",
+          "detail": "Cornell requires one of SAT or ACT for first-year admission."
+        },
+        "ENGLISH": {
+          "status": "required",
+          "detail": "International applicants must demonstrate English proficiency. Check the published exemption and evidence rules."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "USD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-cornell",
+        "depth-s-cornell-entry"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-cornell-landscape",
+      "programmeId": "depth-p-cornell-landscape",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "SAT": {
+          "status": "alternative",
+          "detail": "Cornell requires one of SAT or ACT for first-year admission."
+        },
+        "ACT": {
+          "status": "alternative",
+          "detail": "Cornell requires one of SAT or ACT for first-year admission."
+        },
+        "ENGLISH": {
+          "status": "required",
+          "detail": "International applicants must demonstrate English proficiency. Check the published exemption and evidence rules."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "USD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-cornell",
+        "depth-s-cornell-entry"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-cornell-animal",
+      "programmeId": "depth-p-cornell-animal",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "SAT": {
+          "status": "alternative",
+          "detail": "Cornell requires one of SAT or ACT for first-year admission."
+        },
+        "ACT": {
+          "status": "alternative",
+          "detail": "Cornell requires one of SAT or ACT for first-year admission."
+        },
+        "ENGLISH": {
+          "status": "required",
+          "detail": "International applicants must demonstrate English proficiency. Check the published exemption and evidence rules."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "USD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-cornell",
+        "depth-s-cornell-entry"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-davis-animal",
+      "programmeId": "depth-p-davis-animal",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "USD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-davis"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-davis-environment",
+      "programmeId": "depth-p-davis-environment",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "USD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-davis"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-davis-design",
+      "programmeId": "depth-p-davis-design",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "USD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-davis"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-davis-food",
+      "programmeId": "depth-p-davis-food",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "USD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-davis"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-davis-economics",
+      "programmeId": "depth-p-davis-economics",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "USD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-davis"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-purdue-avmgmt",
+      "programmeId": "depth-p-purdue-avmgmt",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "USD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-purdue-avmgmt",
+        "depth-s-purdue"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-purdue-hospitality",
+      "programmeId": "depth-p-purdue-hospitality",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "USD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-purdue"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-purdue-supply",
+      "programmeId": "depth-p-purdue-supply",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "USD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-purdue"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-surrey-air",
+      "programmeId": "depth-p-surrey-air",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "GBP",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-surrey-air",
+        "depth-s-surrey"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-surrey-tourism",
+      "programmeId": "depth-p-surrey-tourism",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "GBP",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-surrey-tourism",
+        "depth-s-surrey"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-haaga-aviation",
+      "programmeId": "depth-p-haaga-aviation",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "EUR",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-haaga"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-haaga-hospitality",
+      "programmeId": "depth-p-haaga-hospitality",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "EUR",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-haaga"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-warwick-education",
+      "programmeId": "depth-p-warwick-education",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "GBP",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-warwick"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-warwick-economics",
+      "programmeId": "depth-p-warwick-economics",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "GBP",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-warwick"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-warwick-math",
+      "programmeId": "depth-p-warwick-math",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "GBP",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-warwick"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-warwick-engineering",
+      "programmeId": "depth-p-warwick-engineering",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "GBP",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-warwick"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-warwick-law",
+      "programmeId": "depth-p-warwick-law",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "GBP",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-warwick"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-warwick-cs",
+      "programmeId": "depth-p-warwick-cs",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "GBP",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-warwick"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-ntu-maritime",
+      "programmeId": "depth-p-ntu-maritime",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "The ordinary Kazakhstan school certificate alone does not qualify for direct entry. Check the additional qualifications accepted by NTU and the programme subject requirements.",
+      "recognition": "The ordinary Kazakhstan school certificate alone does not qualify for direct entry. Check the additional qualifications accepted by NTU and the programme subject requirements.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "SGD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-ntu-maritime",
+        "wm-s-ntu-entry"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-ntu-earth",
+      "programmeId": "depth-p-ntu-earth",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "The ordinary Kazakhstan school certificate alone does not qualify for direct entry. Check the additional qualifications accepted by NTU and the programme subject requirements.",
+      "recognition": "The ordinary Kazakhstan school certificate alone does not qualify for direct entry. Check the additional qualifications accepted by NTU and the programme subject requirements.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "SGD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-ntu-earth",
+        "wm-s-ntu-entry"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-melbourne-agriculture",
+      "programmeId": "depth-p-melbourne-agriculture",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "AUD",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-melbourne-agriculture"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-uct-social",
+      "programmeId": "depth-p-uct-social",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "ZAR",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-uct-social"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-uct-actuarial",
+      "programmeId": "depth-p-uct-actuarial",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "ZAR",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-uct-actuarial"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
+      ]
+    },
+    {
+      "id": "depth-r-surrey-hospitality",
+      "programmeId": "depth-p-surrey-hospitality",
+      "entryAfter": 11,
+      "pathway": "direct",
+      "name": "Undergraduate admission to confirm",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "eligibility": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "recognition": "Check the institution’s requirements for your diploma and planned intake before applying.",
+      "subjects": "Ask which school subjects and language evidence are needed for this programme.",
+      "tests": {
+        "ENGLISH": {
+          "status": "unknown",
+          "detail": "Ask which school subjects and language evidence are needed for this programme."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "GBP",
+        "period": "unknown",
+        "note": "To be confirmed"
+      },
+      "mandatoryFees": "To be confirmed",
+      "living": "To be confirmed",
+      "nextAction": "Open the official catalogue and check the programme page for entry requirements, fees and application dates.",
+      "sourceIds": [
+        "depth-s-surrey-hospitality"
+      ],
+      "questions": [
+        "Check the institution’s requirements for your diploma and planned intake before applying."
       ]
     },
     {
@@ -13727,6 +15937,199 @@
       "note": "Placement is optional for admission; no placement means beginner English courses, potentially adding time and cost."
     },
     {
+      "id": "depth-s-waterloo",
+      "url": "https://uwaterloo.ca/future-students/programs",
+      "title": "Official undergraduate catalogue",
+      "checked": "2026-12-02",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "status": "partial",
+      "note": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed."
+    },
+    {
+      "id": "depth-s-auckland",
+      "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option.html?_charset_=UTF-8&programmeType=bachelors",
+      "title": "Official undergraduate catalogue",
+      "checked": "2026-12-02",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "status": "partial",
+      "note": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed."
+    },
+    {
+      "id": "depth-s-cornell",
+      "url": "https://admissions.cornell.edu/academics/majors",
+      "title": "Official undergraduate catalogue",
+      "checked": "2026-12-02",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "status": "partial",
+      "note": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed."
+    },
+    {
+      "id": "depth-s-davis",
+      "url": "https://www.ucdavis.edu/academics/majors",
+      "title": "Official undergraduate catalogue",
+      "checked": "2026-12-02",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "status": "partial",
+      "note": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed."
+    },
+    {
+      "id": "depth-s-purdue",
+      "url": "https://admissions.purdue.edu/academics/majors/",
+      "title": "Official undergraduate catalogue",
+      "checked": "2026-12-02",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "status": "partial",
+      "note": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed."
+    },
+    {
+      "id": "depth-s-surrey",
+      "url": "https://www.surrey.ac.uk/business-school/study/undergraduate-courses",
+      "title": "Official undergraduate catalogue",
+      "checked": "2026-12-02",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "status": "partial",
+      "note": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed."
+    },
+    {
+      "id": "depth-s-haaga",
+      "url": "https://www.haaga-helia.fi/en/apply/joint-application",
+      "title": "Official undergraduate catalogue",
+      "checked": "2026-12-02",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "status": "partial",
+      "note": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed."
+    },
+    {
+      "id": "depth-s-warwick",
+      "url": "https://warwick.ac.uk/study/undergraduate/courses/",
+      "title": "Official undergraduate catalogue",
+      "checked": "2026-12-02",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "status": "partial",
+      "note": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed."
+    },
+    {
+      "id": "depth-s-waterloo-aviation",
+      "url": "https://uwaterloo.ca/future-students/programs/geography-and-aviation",
+      "title": "Official undergraduate catalogue",
+      "checked": "2026-12-02",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "status": "partial",
+      "note": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed."
+    },
+    {
+      "id": "depth-s-waterloo-planning",
+      "url": "https://uwaterloo.ca/future-students/programs/planning",
+      "title": "Official undergraduate catalogue",
+      "checked": "2026-12-02",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "status": "partial",
+      "note": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed."
+    },
+    {
+      "id": "depth-s-purdue-avmgmt",
+      "url": "https://admissions.purdue.edu/majors/aviation-management/",
+      "title": "Official undergraduate catalogue",
+      "checked": "2026-12-02",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "status": "partial",
+      "note": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed."
+    },
+    {
+      "id": "depth-s-surrey-air",
+      "url": "https://www.surrey.ac.uk/undergraduate/international-airline-and-airport-management",
+      "title": "Official undergraduate catalogue",
+      "checked": "2026-12-02",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "status": "partial",
+      "note": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed."
+    },
+    {
+      "id": "depth-s-surrey-tourism",
+      "url": "https://www.surrey.ac.uk/undergraduate/international-tourism-management-transport",
+      "title": "Official undergraduate catalogue",
+      "checked": "2026-12-02",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "status": "partial",
+      "note": "The official catalogue lists this programme. Applicant-specific entry conditions are to be confirmed."
+    },
+    {
+      "id": "depth-s-cornell-entry",
+      "url": "https://admissions.cornell.edu/how-to-apply/first-year-applicants",
+      "title": "First-year application requirements",
+      "checked": "2026-12-02",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "status": "verified"
+    },
+    {
+      "id": "depth-s-ntu-maritime",
+      "url": "https://www.ntu.edu.sg/admissions/undergraduate/undergraduate-programme/bachelor-of-science-in-maritime-studies",
+      "title": "Official programme page",
+      "checked": "2026-12-02",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "status": "partial"
+    },
+    {
+      "id": "depth-s-ntu-earth",
+      "url": "https://www.ntu.edu.sg/admissions/undergraduate/undergraduate-programme/bachelor-of-science-in-environmental-earth-systems-science",
+      "title": "Official programme page",
+      "checked": "2026-12-02",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "status": "partial"
+    },
+    {
+      "id": "depth-s-melbourne-agriculture",
+      "url": "https://study.unimelb.edu.au/find/courses/undergraduate/bachelor-of-agriculture",
+      "title": "Official programme page",
+      "checked": "2026-12-02",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "status": "partial"
+    },
+    {
+      "id": "depth-s-uct-social",
+      "url": "https://humanities.uct.ac.za/department-social-work/about-us",
+      "title": "Official programme page",
+      "checked": "2026-12-02",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "status": "partial"
+    },
+    {
+      "id": "depth-s-uct-actuarial",
+      "url": "https://commerce.uct.ac.za/actuarial-science/programmes",
+      "title": "Official programme page",
+      "checked": "2026-12-02",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "status": "partial"
+    },
+    {
+      "id": "depth-s-surrey-hospitality",
+      "url": "https://www.surrey.ac.uk/undergraduate/international-hospitality-and-tourism-management",
+      "title": "Official programme page",
+      "checked": "2026-12-02",
+      "cycle": "current catalogue",
+      "applicant": "International undergraduate applicant from Kazakhstan",
+      "status": "partial"
+    },
+    {
       "id": "wm-s-monash-data",
       "url": "https://www.monash.edu.my/study/undergraduate/science/bachelor-of-applied-data-science",
       "title": "Monash Malaysia: Bachelor of Applied Data Science",
@@ -14129,7 +16532,7 @@
   ],
   "meta": {
     "schemaVersion": 1,
-    "checked": "2026-12-01",
+    "checked": "2026-12-02",
     "description": "Official-source catalogue. Source checks do not establish every applicant’s eligibility."
   }
 }

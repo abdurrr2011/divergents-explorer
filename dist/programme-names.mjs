@@ -549,6 +549,191 @@ export const programmeNames = {
     "en": "Engineering and Science",
     "ru": "Инженерия и естественные науки",
     "kk": "Инженерия және жаратылыстану ғылымдары"
+  },
+  "depth-p-waterloo-aviation": {
+    "en": "Geography and Aviation",
+    "ru": "География и авиация",
+    "kk": "География және авиация"
+  },
+  "depth-p-waterloo-planning": {
+    "en": "Planning",
+    "ru": "Городское планирование",
+    "kk": "Қала жоспарлау"
+  },
+  "depth-p-waterloo-geospatial": {
+    "en": "Geospatial Data Science",
+    "ru": "Анализ геопространственных данных",
+    "kk": "Геокеңістіктік деректерді талдау"
+  },
+  "depth-p-waterloo-math": {
+    "en": "Mathematics",
+    "ru": "Математика",
+    "kk": "Математика"
+  },
+  "depth-p-auckland-tesol": {
+    "en": "Teaching English to Speakers of Other Languages",
+    "ru": "Преподавание английского как иностранного",
+    "kk": "Ағылшын тілін шет тілі ретінде оқыту"
+  },
+  "depth-p-auckland-global": {
+    "en": "Global Studies",
+    "ru": "Глобальные исследования",
+    "kk": "Жаһандық зерттеулер"
+  },
+  "depth-p-auckland-health": {
+    "en": "Health Sciences",
+    "ru": "Науки о здоровье",
+    "kk": "Денсаулық туралы ғылымдар"
+  },
+  "depth-p-auckland-urban": {
+    "en": "Urban Planning",
+    "ru": "Городское планирование",
+    "kk": "Қала жоспарлау"
+  },
+  "depth-p-auckland-music": {
+    "en": "Music",
+    "ru": "Музыка",
+    "kk": "Музыка"
+  },
+  "depth-p-cornell-hotel": {
+    "en": "Hotel Administration",
+    "ru": "Управление гостиницами",
+    "kk": "Қонақүй басқару"
+  },
+  "depth-p-cornell-labour": {
+    "en": "Industrial and Labor Relations",
+    "ru": "Трудовые отношения",
+    "kk": "Еңбек қатынастары"
+  },
+  "depth-p-cornell-landscape": {
+    "en": "Landscape Architecture",
+    "ru": "Ландшафтная архитектура",
+    "kk": "Ландшафт сәулеті"
+  },
+  "depth-p-cornell-animal": {
+    "en": "Animal Science",
+    "ru": "Наука о сельскохозяйственных животных",
+    "kk": "Ауыл шаруашылығы жануарлары туралы ғылым"
+  },
+  "depth-p-davis-animal": {
+    "en": "Animal Science",
+    "ru": "Наука о сельскохозяйственных животных",
+    "kk": "Ауыл шаруашылығы жануарлары туралы ғылым"
+  },
+  "depth-p-davis-environment": {
+    "en": "Environmental Policy Analysis and Planning",
+    "ru": "Экологическая политика и планирование",
+    "kk": "Экологиялық саясат және жоспарлау"
+  },
+  "depth-p-davis-design": {
+    "en": "Design",
+    "ru": "Дизайн",
+    "kk": "Дизайн"
+  },
+  "depth-p-davis-food": {
+    "en": "Food Science",
+    "ru": "Пищевая наука",
+    "kk": "Тағам туралы ғылым"
+  },
+  "depth-p-davis-economics": {
+    "en": "Economics",
+    "ru": "Экономика",
+    "kk": "Экономика"
+  },
+  "depth-p-purdue-avmgmt": {
+    "en": "Aviation Management",
+    "ru": "Управление в авиации",
+    "kk": "Авиацияны басқару"
+  },
+  "depth-p-purdue-hospitality": {
+    "en": "Hospitality and Tourism Management",
+    "ru": "Управление гостеприимством и туризмом",
+    "kk": "Қонақжайлық пен туризмді басқару"
+  },
+  "depth-p-purdue-supply": {
+    "en": "Supply Chain and Operations Management",
+    "ru": "Управление цепями поставок и операциями",
+    "kk": "Жеткізу тізбектері мен операцияларды басқару"
+  },
+  "depth-p-surrey-air": {
+    "en": "International Airline and Airport Management",
+    "ru": "Управление авиакомпаниями и аэропортами",
+    "kk": "Әуе компаниялары мен әуежайларды басқару"
+  },
+  "depth-p-surrey-tourism": {
+    "en": "International Tourism Management with Transport",
+    "ru": "Международный туризм и транспорт",
+    "kk": "Халықаралық туризм және көлік"
+  },
+  "depth-p-haaga-aviation": {
+    "en": "Aviation Business",
+    "ru": "Авиационный бизнес",
+    "kk": "Авиация бизнесі"
+  },
+  "depth-p-haaga-hospitality": {
+    "en": "Hospitality and Tourism Experience Management",
+    "ru": "Управление сервисом в гостеприимстве и туризме",
+    "kk": "Қонақжайлық пен туризмдегі сервисті басқару"
+  },
+  "depth-p-warwick-education": {
+    "en": "Education Studies",
+    "ru": "Исследования образования",
+    "kk": "Білім беруді зерттеу"
+  },
+  "depth-p-warwick-economics": {
+    "en": "Economics",
+    "ru": "Экономика",
+    "kk": "Экономика"
+  },
+  "depth-p-warwick-math": {
+    "en": "Mathematics",
+    "ru": "Математика",
+    "kk": "Математика"
+  },
+  "depth-p-warwick-engineering": {
+    "en": "Engineering",
+    "ru": "Инженерия",
+    "kk": "Инженерия"
+  },
+  "depth-p-warwick-law": {
+    "en": "Law",
+    "ru": "Право",
+    "kk": "Құқық"
+  },
+  "depth-p-warwick-cs": {
+    "en": "Computer Science",
+    "ru": "Информатика",
+    "kk": "Информатика"
+  },
+  "depth-p-ntu-maritime": {
+    "en": "Maritime Studies",
+    "ru": "Морской транспорт",
+    "kk": "Теңіз көлігі"
+  },
+  "depth-p-ntu-earth": {
+    "en": "Environmental Earth Systems Science",
+    "ru": "Науки об окружающей среде и Земле",
+    "kk": "Қоршаған орта және Жер туралы ғылымдар"
+  },
+  "depth-p-melbourne-agriculture": {
+    "en": "Agriculture",
+    "ru": "Сельское хозяйство",
+    "kk": "Ауыл шаруашылығы"
+  },
+  "depth-p-uct-social": {
+    "en": "Social Work",
+    "ru": "Социальная работа",
+    "kk": "Әлеуметтік жұмыс"
+  },
+  "depth-p-uct-actuarial": {
+    "en": "Actuarial Science",
+    "ru": "Актуарные науки",
+    "kk": "Актуарлық ғылым"
+  },
+  "depth-p-surrey-hospitality": {
+    "en": "International Hospitality and Tourism Management",
+    "ru": "Международное управление гостеприимством и туризмом",
+    "kk": "Халықаралық қонақжайлық пен туризмді басқару"
   }
 };
 export function programmeName(programme,lang='en'){return programmeNames[programme.id]?.[lang]||programme.name;}
