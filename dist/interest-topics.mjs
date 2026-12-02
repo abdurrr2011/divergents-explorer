@@ -16,7 +16,8 @@ export const interestTopics = [
       "b3-p-card-cs",
       "b3-p-wut-cs",
       "b3-p-inha-cse",
-      "b3-p-tal-cyber"
+      "b3-p-tal-cyber",
+      "depth-p-warwick-cs"
     ],
     "labels": {
       "en": "Computer Science",
@@ -242,7 +243,9 @@ export const interestTopics = [
     "programmeIds": [
       "prog-aalto-economics",
       "aw-p-hkust-maec",
-      "b1-p-yon-econ"
+      "b1-p-yon-econ",
+      "depth-p-davis-economics",
+      "depth-p-warwick-economics"
     ],
     "labels": {
       "en": "Economics",
@@ -371,7 +374,8 @@ export const interestTopics = [
     "parentId": "creative",
     "programmeIds": [
       "exp-aw-p-metu",
-      "km-p-sdu-multimedia"
+      "km-p-sdu-multimedia",
+      "depth-p-davis-design"
     ],
     "labels": {
       "en": "Industrial Design",
@@ -426,7 +430,10 @@ export const interestTopics = [
     "parentId": "creative",
     "programmeIds": [
       "aw-p-uct-bas",
-      "b3-p-pm-arch"
+      "b3-p-pm-arch",
+      "depth-p-waterloo-planning",
+      "depth-p-auckland-urban",
+      "depth-p-cornell-landscape"
     ],
     "labels": {
       "en": "Architecture",
@@ -462,7 +469,8 @@ export const interestTopics = [
     "id": "topic-law",
     "parentId": "society",
     "programmeIds": [
-      "xk-p-mnu"
+      "xk-p-mnu",
+      "depth-p-warwick-law"
     ],
     "labels": {
       "en": "Law",
@@ -480,7 +488,8 @@ export const interestTopics = [
     "parentId": "society",
     "programmeIds": [
       "exp-aw-p-unnc",
-      "ex-prog-sciencespo-reims"
+      "ex-prog-sciencespo-reims",
+      "depth-p-auckland-global"
     ],
     "labels": {
       "en": "International and Social Studies",
@@ -501,7 +510,8 @@ export const interestTopics = [
       "wm-p-waikato-primary",
       "km-p-sdu-primary",
       "b1-p-abai-languages",
-      "b2-p-buk-physics"
+      "b2-p-buk-physics",
+      "depth-p-auckland-tesol"
     ],
     "labels": {
       "en": "Teacher Education",
@@ -520,7 +530,9 @@ export const interestTopics = [
     "programmeIds": [
       "aw-p-hkust-maec",
       "more-prog-manitoba-statistics",
-      "more-prog-bologna-stats-maths"
+      "more-prog-bologna-stats-maths",
+      "depth-p-waterloo-math",
+      "depth-p-warwick-math"
     ],
     "labels": {
       "en": "Mathematics",
@@ -556,7 +568,10 @@ export const interestTopics = [
     "programmeIds": [
       "exp-aw-p-waikato",
       "b1-p-kaznaru-ecology",
-      "b1-p-wur-env"
+      "b1-p-wur-env",
+      "depth-p-waterloo-geospatial",
+      "depth-p-davis-environment",
+      "depth-p-ntu-earth"
     ],
     "labels": {
       "en": "Environmental Science",
@@ -594,7 +609,8 @@ export const interestTopics = [
       "km-p-kaznu-tour",
       "b1-p-iuth-tourism",
       "b1-p-bil-thm",
-      "b2-p-turan-tourism"
+      "b2-p-turan-tourism",
+      "depth-p-surrey-tourism"
     ],
     "labels": {
       "en": "Tourism",
@@ -613,7 +629,11 @@ export const interestTopics = [
     "programmeIds": [
       "extra-taylor-hospitality",
       "b1-p-bil-thm",
-      "b1-p-iuth-tourism"
+      "b1-p-iuth-tourism",
+      "depth-p-cornell-hotel",
+      "depth-p-purdue-hospitality",
+      "depth-p-haaga-hospitality",
+      "depth-p-surrey-hospitality"
     ],
     "labels": {
       "en": "Hospitality Management",
@@ -648,7 +668,8 @@ export const interestTopics = [
     "id": "topic-food-science",
     "parentId": "engineering",
     "programmeIds": [
-      "wm-p-monash-food"
+      "wm-p-monash-food",
+      "depth-p-davis-food"
     ],
     "labels": {
       "en": "Food Science and Technology",
@@ -667,7 +688,8 @@ export const interestTopics = [
     "programmeIds": [
       "km-p-kaznu-logistics",
       "b1-p-alt-logistics",
-      "b1-p-itu-maritime"
+      "b1-p-itu-maritime",
+      "depth-p-purdue-supply"
     ],
     "labels": {
       "en": "Logistics",
@@ -737,7 +759,8 @@ export const interestTopics = [
     "programmeIds": [
       "more-prog-manitoba-statistics",
       "more-prog-bologna-stats-maths",
-      "km-p-sdu-data"
+      "km-p-sdu-data",
+      "depth-p-uct-actuarial"
     ],
     "labels": {
       "en": "Statistics",
@@ -748,6 +771,46 @@ export const interestTopics = [
       "en": "Use mathematics to understand data and uncertainty.",
       "ru": "Математика для анализа данных и неопределённости.",
       "kk": "Деректер мен белгісіздікті түсінуге арналған математика."
+    }
+  },
+  {
+    "id": "topic-aviation",
+    "parentId": "transport",
+    "programmeIds": [
+      "depth-p-waterloo-aviation",
+      "depth-p-purdue-avmgmt",
+      "depth-p-surrey-air",
+      "depth-p-haaga-aviation",
+      "b2-p-ctu-pilot"
+    ],
+    "labels": {
+      "en": "Aviation",
+      "ru": "Авиация",
+      "kk": "Авиация"
+    },
+    "descriptions": {
+      "en": "Explore airport management, aviation business and pilot training.",
+      "ru": "Изучи управление аэропортами, авиационный бизнес и подготовку пилотов.",
+      "kk": "Әуежай басқару, авиация бизнесі және ұшқыш даярлау бағыттарын қара."
+    }
+  },
+  {
+    "id": "topic-agriculture",
+    "parentId": "nature",
+    "programmeIds": [
+      "depth-p-cornell-animal",
+      "depth-p-davis-animal",
+      "depth-p-melbourne-agriculture"
+    ],
+    "labels": {
+      "en": "Agriculture and Animal Science",
+      "ru": "Сельское хозяйство и животноводство",
+      "kk": "Ауыл шаруашылығы және мал шаруашылығы"
+    },
+    "descriptions": {
+      "en": "Explore farming, crops and animal science.",
+      "ru": "Изучи земледелие, растения и животноводство.",
+      "kk": "Егіншілік, өсімдіктер және мал шаруашылығы бағыттарын қара."
     }
   }
 ];

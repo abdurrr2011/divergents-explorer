@@ -1,37 +1,37 @@
 {
-  "checked": "2026-11-16",
+  "checked": "2026-12-02",
   "totals": {
-    "institutions": 33,
-    "programmes": 78,
-    "routes": 84,
-    "awards": 14,
-    "deadlines": 61,
-    "sources": 205
+    "institutions": 73,
+    "programmes": 147,
+    "routes": 153,
+    "awards": 18,
+    "deadlines": 75,
+    "sources": 297
   },
   "regions": [
     {
       "name": "Kazakhstan",
-      "programmes": 24,
-      "institutions": 10,
-      "routes": 30
+      "programmes": 40,
+      "institutions": 26,
+      "routes": 46
     },
     {
       "name": "North America",
-      "programmes": 14,
-      "institutions": 5,
-      "routes": 14
+      "programmes": 30,
+      "institutions": 9,
+      "routes": 30
     },
     {
       "name": "Europe",
-      "programmes": 13,
-      "institutions": 6,
-      "routes": 13
+      "programmes": 32,
+      "institutions": 17,
+      "routes": 32
     },
     {
       "name": "Asia",
-      "programmes": 18,
-      "institutions": 8,
-      "routes": 18
+      "programmes": 28,
+      "institutions": 16,
+      "routes": 28
     },
     {
       "name": "Latin America",
@@ -41,117 +41,117 @@
     },
     {
       "name": "Africa",
-      "programmes": 2,
+      "programmes": 4,
       "institutions": 1,
-      "routes": 2
+      "routes": 4
     },
     {
       "name": "Oceania",
-      "programmes": 6,
-      "institutions": 2,
-      "routes": 6
+      "programmes": 12,
+      "institutions": 3,
+      "routes": 12
     }
   ],
   "interests": [
     {
       "id": "it",
       "name": "Computer Science and IT",
-      "programmes": 26,
-      "institutions": 20,
-      "routes": 30
+      "programmes": 33,
+      "institutions": 27,
+      "routes": 37
     },
     {
       "id": "engineering",
       "name": "Engineering",
-      "programmes": 10,
-      "institutions": 8,
-      "routes": 12
+      "programmes": 15,
+      "institutions": 13,
+      "routes": 17
     },
     {
       "id": "business",
       "name": "Business and Economics",
-      "programmes": 11,
-      "institutions": 8,
-      "routes": 11
+      "programmes": 14,
+      "institutions": 11,
+      "routes": 14
     },
     {
       "id": "health",
       "name": "Medicine and Biology",
-      "programmes": 6,
-      "institutions": 6,
-      "routes": 6
-    },
-    {
-      "id": "creative",
-      "name": "Arts and Design",
       "programmes": 11,
       "institutions": 11,
       "routes": 11
     },
     {
+      "id": "creative",
+      "name": "Arts and Design",
+      "programmes": 19,
+      "institutions": 18,
+      "routes": 19
+    },
+    {
       "id": "society",
       "name": "Society and Law",
-      "programmes": 7,
-      "institutions": 7,
-      "routes": 7
+      "programmes": 12,
+      "institutions": 11,
+      "routes": 12
     },
     {
       "id": "education",
       "name": "Teaching and Languages",
-      "programmes": 3,
-      "institutions": 2,
-      "routes": 3
+      "programmes": 8,
+      "institutions": 7,
+      "routes": 8
     },
     {
       "id": "science",
       "name": "Natural Sciences and Mathematics",
-      "programmes": 17,
-      "institutions": 13,
-      "routes": 17
+      "programmes": 21,
+      "institutions": 17,
+      "routes": 21
     },
     {
       "id": "nature",
       "name": "Environment and Nature",
-      "programmes": 3,
-      "institutions": 3,
-      "routes": 3
+      "programmes": 12,
+      "institutions": 11,
+      "routes": 12
     },
     {
       "id": "services",
       "name": "Tourism and Hospitality",
-      "programmes": 3,
-      "institutions": 3,
-      "routes": 3
+      "programmes": 13,
+      "institutions": 12,
+      "routes": 13
     },
     {
       "id": "transport",
       "name": "Transport and Logistics",
-      "programmes": 1,
-      "institutions": 1,
-      "routes": 1
+      "programmes": 10,
+      "institutions": 9,
+      "routes": 10
     },
     {
       "id": "preparation",
       "name": "University Preparation",
-      "programmes": 3,
-      "institutions": 2,
-      "routes": 3
+      "programmes": 4,
+      "institutions": 3,
+      "routes": 4
     }
   ],
   "topics": [
     {
       "id": "topic-cs",
       "name": "Computer Science",
-      "programmes": 8,
-      "institutions": 8,
-      "routes": 10
+      "programmes": 14,
+      "institutions": 14,
+      "routes": 16
     },
     {
       "id": "topic-software",
       "name": "Software Engineering",
-      "programmes": 3,
-      "institutions": 3,
-      "routes": 5
+      "programmes": 5,
+      "institutions": 5,
+      "routes": 7
     },
     {
       "id": "topic-data",
@@ -170,9 +170,9 @@
     {
       "id": "topic-mechanical",
       "name": "Mechanical Engineering",
-      "programmes": 1,
-      "institutions": 1,
-      "routes": 1
+      "programmes": 3,
+      "institutions": 3,
+      "routes": 3
     },
     {
       "id": "topic-civil",
@@ -226,9 +226,9 @@
     {
       "id": "topic-economics",
       "name": "Economics",
-      "programmes": 2,
-      "institutions": 2,
-      "routes": 2
+      "programmes": 5,
+      "institutions": 5,
+      "routes": 5
     },
     {
       "id": "topic-commerce",
@@ -240,9 +240,9 @@
     {
       "id": "topic-medicine",
       "name": "Medicine",
-      "programmes": 1,
-      "institutions": 1,
-      "routes": 1
+      "programmes": 4,
+      "institutions": 4,
+      "routes": 4
     },
     {
       "id": "topic-biology",
@@ -268,16 +268,16 @@
     {
       "id": "topic-graphic",
       "name": "Graphic Design",
-      "programmes": 3,
-      "institutions": 3,
-      "routes": 3
+      "programmes": 4,
+      "institutions": 4,
+      "routes": 4
     },
     {
       "id": "topic-product",
       "name": "Industrial Design",
-      "programmes": 2,
-      "institutions": 2,
-      "routes": 2
+      "programmes": 3,
+      "institutions": 3,
+      "routes": 3
     },
     {
       "id": "topic-media",
@@ -289,51 +289,51 @@
     {
       "id": "topic-art",
       "name": "Fine Arts",
-      "programmes": 1,
-      "institutions": 1,
-      "routes": 1
+      "programmes": 2,
+      "institutions": 2,
+      "routes": 2
     },
     {
       "id": "topic-architecture",
       "name": "Architecture",
-      "programmes": 1,
-      "institutions": 1,
-      "routes": 1
+      "programmes": 5,
+      "institutions": 5,
+      "routes": 5
     },
     {
       "id": "topic-psychology",
       "name": "Psychology",
-      "programmes": 2,
-      "institutions": 2,
-      "routes": 2
+      "programmes": 3,
+      "institutions": 3,
+      "routes": 3
     },
     {
       "id": "topic-law",
       "name": "Law",
-      "programmes": 1,
-      "institutions": 1,
-      "routes": 1
-    },
-    {
-      "id": "topic-international",
-      "name": "International and Social Studies",
       "programmes": 2,
       "institutions": 2,
       "routes": 2
     },
     {
+      "id": "topic-international",
+      "name": "International and Social Studies",
+      "programmes": 3,
+      "institutions": 3,
+      "routes": 3
+    },
+    {
       "id": "topic-teaching",
       "name": "Teacher Education",
-      "programmes": 3,
-      "institutions": 2,
-      "routes": 3
+      "programmes": 6,
+      "institutions": 5,
+      "routes": 6
     },
     {
       "id": "topic-maths",
       "name": "Mathematics",
-      "programmes": 3,
-      "institutions": 3,
-      "routes": 3
+      "programmes": 5,
+      "institutions": 5,
+      "routes": 5
     },
     {
       "id": "topic-science",
@@ -345,9 +345,9 @@
     {
       "id": "topic-environment",
       "name": "Environmental Science",
-      "programmes": 1,
-      "institutions": 1,
-      "routes": 1
+      "programmes": 6,
+      "institutions": 6,
+      "routes": 6
     },
     {
       "id": "topic-conservation",
@@ -359,16 +359,16 @@
     {
       "id": "topic-tourism",
       "name": "Tourism",
-      "programmes": 2,
-      "institutions": 2,
-      "routes": 2
+      "programmes": 6,
+      "institutions": 6,
+      "routes": 6
     },
     {
       "id": "topic-hospitality",
       "name": "Hospitality Management",
-      "programmes": 1,
-      "institutions": 1,
-      "routes": 1
+      "programmes": 7,
+      "institutions": 7,
+      "routes": 7
     },
     {
       "id": "topic-communication",
@@ -380,16 +380,16 @@
     {
       "id": "topic-food-science",
       "name": "Food Science and Technology",
-      "programmes": 1,
-      "institutions": 1,
-      "routes": 1
+      "programmes": 2,
+      "institutions": 2,
+      "routes": 2
     },
     {
       "id": "topic-logistics",
       "name": "Logistics",
-      "programmes": 1,
-      "institutions": 1,
-      "routes": 1
+      "programmes": 4,
+      "institutions": 4,
+      "routes": 4
     },
     {
       "id": "topic-journalism",
@@ -415,6 +415,20 @@
     {
       "id": "topic-statistics",
       "name": "Statistics",
+      "programmes": 4,
+      "institutions": 4,
+      "routes": 4
+    },
+    {
+      "id": "topic-aviation",
+      "name": "Aviation",
+      "programmes": 5,
+      "institutions": 5,
+      "routes": 5
+    },
+    {
+      "id": "topic-agriculture",
+      "name": "Agriculture and Animal Science",
       "programmes": 3,
       "institutions": 3,
       "routes": 3

@@ -1844,6 +1844,214 @@ export const photoRecords = [
     "needsContextCaption": true,
     "visuallyInspected": true,
     "notes": "Historical photograph of the former building, dated 2005. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "depth-i-waterloo",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:University_of_Waterloo_campus_-a.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/University_of_Waterloo_campus_-a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Maria Ly from San Francisco, USA / Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/depth-i-waterloo.jpg",
+    "width": 960,
+    "height": 636,
+    "bytes": 124287,
+    "caption": {
+      "en": "Waterloo campus",
+      "ru": "Кампус в Ватерлоо",
+      "kk": "Ватерлоо кампусы"
+    },
+    "alt": {
+      "en": "Waterloo campus",
+      "ru": "Кампус в Ватерлоо",
+      "kk": "Ватерлоо кампусы"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG."
+  },
+  {
+    "institutionId": "depth-i-auckland",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:University_of_Auckland_Clock_Tower.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/University_of_Auckland_Clock_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Colin Rose from Montreal, Canada / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/depth-i-auckland.jpg",
+    "width": 691,
+    "height": 960,
+    "bytes": 151026,
+    "caption": {
+      "en": "Clock Tower building",
+      "ru": "Корпус с часовой башней",
+      "kk": "Сағат мұнарасы бар ғимарат"
+    },
+    "alt": {
+      "en": "Clock Tower building",
+      "ru": "Корпус с часовой башней",
+      "kk": "Сағат мұнарасы бар ғимарат"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG."
+  },
+  {
+    "institutionId": "depth-i-cornell",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Cornell_University_-_Martha_Van_Rensselaer_Hall.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Cornell_University_-_Martha_Van_Rensselaer_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "William Jubb Co., Syracuse (publisher) / Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "checked": "2026-12-02",
+    "src": "media/campuses/depth-i-cornell.jpg",
+    "width": 960,
+    "height": 607,
+    "bytes": 249389,
+    "caption": {
+      "en": "Historic postcard of Martha Van Rensselaer Hall",
+      "ru": "Историческая открытка с корпусом Марты ван Ренсселер",
+      "kk": "Марта ван Ренсселер ғимараты бейнеленген тарихи ашықхат"
+    },
+    "alt": {
+      "en": "Historic postcard of Martha Van Rensselaer Hall",
+      "ru": "Историческая открытка с корпусом Марты ван Ренсселер",
+      "kk": "Марта ван Ренсселер ғимараты бейнеленген тарихи ашықхат"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG."
+  },
+  {
+    "institutionId": "depth-i-davis",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Mrak_Hall_(UC_Davis)_Across_Lake_Spafford.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Mrak_Hall_%28UC_Davis%29_Across_Lake_Spafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "KMashian / Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/depth-i-davis.jpg",
+    "width": 960,
+    "height": 723,
+    "bytes": 240215,
+    "caption": {
+      "en": "Mrak Hall across Lake Spafford",
+      "ru": "Корпус Мрак-холл за озером Спэффорд",
+      "kk": "Спаффорд көлінің арғы бетіндегі Мрак-холл"
+    },
+    "alt": {
+      "en": "Mrak Hall across Lake Spafford",
+      "ru": "Корпус Мрак-холл за озером Спэффорд",
+      "kk": "Спаффорд көлінің арғы бетіндегі Мрак-холл"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG."
+  },
+  {
+    "institutionId": "depth-i-purdue",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Frederick_L_Hovde_Hall_of_Administration_Purdue_University_2016_01.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Frederick_L_Hovde_Hall_of_Administration_Purdue_University_2016_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Julian Herzog ( Website ) / Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/depth-i-purdue.jpg",
+    "width": 960,
+    "height": 641,
+    "bytes": 250529,
+    "caption": {
+      "en": "Hovde Hall",
+      "ru": "Корпус Ховде-холл",
+      "kk": "Ховде-холл ғимараты"
+    },
+    "alt": {
+      "en": "Hovde Hall",
+      "ru": "Корпус Ховде-холл",
+      "kk": "Ховде-холл ғимараты"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG."
+  },
+  {
+    "institutionId": "depth-i-surrey",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Austin_Pearce_Building_on_Stag_Hill_Campus_at_The_University_of_Surrey_-_geograph.org.uk_-_3933643.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Austin_Pearce_Building_on_Stag_Hill_Campus_at_The_University_of_Surrey_-_geograph.org.uk_-_3933643.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Geographer / Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/depth-i-surrey.jpg",
+    "width": 960,
+    "height": 720,
+    "bytes": 194345,
+    "caption": {
+      "en": "Stag Hill campus",
+      "ru": "Кампус Стэг-Хилл",
+      "kk": "Стэг-Хилл кампусы"
+    },
+    "alt": {
+      "en": "Stag Hill campus",
+      "ru": "Кампус Стэг-Хилл",
+      "kk": "Стэг-Хилл кампусы"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG."
+  },
+  {
+    "institutionId": "depth-i-haaga",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Haaga-Helia_Pasila.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Haaga-Helia_Pasila.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Oona Räisänen ( Mysid ) / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/depth-i-haaga.jpg",
+    "width": 960,
+    "height": 640,
+    "bytes": 147103,
+    "caption": {
+      "en": "Pasila campus, Helsinki",
+      "ru": "Кампус Пасила, Хельсинки",
+      "kk": "Пасила кампусы, Хельсинки"
+    },
+    "alt": {
+      "en": "Pasila campus, Helsinki",
+      "ru": "Кампус Пасила, Хельсинки",
+      "kk": "Пасила кампусы, Хельсинки"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG."
+  },
+  {
+    "institutionId": "depth-i-warwick",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:University_of_Warwick_Campus_-_geograph.org.uk_-_3281772.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/University_of_Warwick_Campus_-_geograph.org.uk_-_3281772.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "David P Howard / Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/depth-i-warwick.jpg",
+    "width": 960,
+    "height": 720,
+    "bytes": 181836,
+    "caption": {
+      "en": "University campus",
+      "ru": "Кампус университета",
+      "kk": "Университет кампусы"
+    },
+    "alt": {
+      "en": "University campus",
+      "ru": "Кампус университета",
+      "kk": "Университет кампусы"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG."
   }
 ];
 export const campusPhotos = Object.fromEntries(photoRecords.map(photo => [photo.institutionId, photo]));

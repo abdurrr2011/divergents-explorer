@@ -93,7 +93,8 @@ export const interests = [
     "prefixes": [
       "03",
       "022",
-      "042"
+      "042",
+      "0923"
     ],
     "exclude": [
       "0311",
