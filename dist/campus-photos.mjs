@@ -1610,6 +1610,240 @@ export const photoRecords = [
       "ru": "Главный корпус университета АЛТ, Алматы",
       "kk": "АЛТ университетінің бас ғимараты, Алматы"
     }
+  },
+  {
+    "institutionId": "b1-i-ablai",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Almaty,_Kazakhstan.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Almaty%2C_Kazakhstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "PLBechly / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/almaty-city.jpg",
+    "width": 960,
+    "height": 630,
+    "bytes": 123333,
+    "caption": {
+      "en": "Almaty city view",
+      "ru": "Вид на Алматы",
+      "kk": "Алматы қаласының көрінісі"
+    },
+    "alt": {
+      "en": "Almaty city view",
+      "ru": "Вид на Алматы",
+      "kk": "Алматы қаласының көрінісі"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b2-i-turan",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Almaty,_Kazakhstan.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Almaty%2C_Kazakhstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "PLBechly / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/almaty-city.jpg",
+    "width": 960,
+    "height": 630,
+    "bytes": 123333,
+    "caption": {
+      "en": "Almaty city view",
+      "ru": "Вид на Алматы",
+      "kk": "Алматы қаласының көрінісі"
+    },
+    "alt": {
+      "en": "Almaty city view",
+      "ru": "Вид на Алматы",
+      "kk": "Алматы қаласының көрінісі"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b3-i-almau",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Almaty,_Kazakhstan.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Almaty%2C_Kazakhstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "PLBechly / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/almaty-city.jpg",
+    "width": 960,
+    "height": 630,
+    "bytes": 123333,
+    "caption": {
+      "en": "Almaty city view",
+      "ru": "Вид на Алматы",
+      "kk": "Алматы қаласының көрінісі"
+    },
+    "alt": {
+      "en": "Almaty city view",
+      "ru": "Вид на Алматы",
+      "kk": "Алматы қаласының көрінісі"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b3-i-knus",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Almaty,_Kazakhstan.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Almaty%2C_Kazakhstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "PLBechly / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/almaty-city.jpg",
+    "width": 960,
+    "height": 630,
+    "bytes": 123333,
+    "caption": {
+      "en": "Almaty city view",
+      "ru": "Вид на Алматы",
+      "kk": "Алматы қаласының көрінісі"
+    },
+    "alt": {
+      "en": "Almaty city view",
+      "ru": "Вид на Алматы",
+      "kk": "Алматы қаласының көрінісі"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b2-i-amu",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Astana_Esil_view.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Astana_Esil_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Dauren Nabijan / Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-02",
+    "src": "media/campuses/astana-city.jpg",
+    "width": 960,
+    "height": 640,
+    "bytes": 142264,
+    "caption": {
+      "en": "Astana city view",
+      "ru": "Вид на Астану",
+      "kk": "Астана қаласының көрінісі"
+    },
+    "alt": {
+      "en": "Astana city view",
+      "ru": "Вид на Астану",
+      "kk": "Астана қаласының көрінісі"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b2-i-seifullin",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Astana_Esil_view.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Astana_Esil_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Dauren Nabijan / Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-02",
+    "src": "media/campuses/astana-city.jpg",
+    "width": 960,
+    "height": 640,
+    "bytes": 142264,
+    "caption": {
+      "en": "Astana city view",
+      "ru": "Вид на Астану",
+      "kk": "Астана қаласының көрінісі"
+    },
+    "alt": {
+      "en": "Astana city view",
+      "ru": "Вид на Астану",
+      "kk": "Астана қаласының көрінісі"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b3-i-cardiffkz",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Astana_Esil_view.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Astana_Esil_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Dauren Nabijan / Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-02",
+    "src": "media/campuses/astana-city.jpg",
+    "width": 960,
+    "height": 640,
+    "bytes": 142264,
+    "caption": {
+      "en": "Astana city view",
+      "ru": "Вид на Астану",
+      "kk": "Астана қаласының көрінісі"
+    },
+    "alt": {
+      "en": "Astana city view",
+      "ru": "Вид на Астану",
+      "kk": "Астана қаласының көрінісі"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b3-i-khalifa",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Abu_Dhabi_Skyline.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Abu_Dhabi_Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "comedian44 / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/abu-dhabi-city.jpg",
+    "width": 960,
+    "height": 720,
+    "bytes": 92725,
+    "caption": {
+      "en": "Abu Dhabi city view",
+      "ru": "Вид на Абу-Даби",
+      "kk": "Әбу-Даби қаласының көрінісі"
+    },
+    "alt": {
+      "en": "Abu Dhabi city view",
+      "ru": "Вид на Абу-Даби",
+      "kk": "Әбу-Даби қаласының көрінісі"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b3-i-auca",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:American_University_of_Central_Asia,_Bishkek_(2005).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/American_University_of_Central_Asia%2C_Bishkek_%282005%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Zimka ( talk ) ( Uploads ) / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b3-i-auca.jpg",
+    "width": 875,
+    "height": 240,
+    "bytes": 47463,
+    "caption": {
+      "en": "Former AUCA building, Bishkek, 2005",
+      "ru": "Бывший корпус АУЦА, Бишкек, 2005",
+      "kk": "ОААУ-дың бұрынғы ғимараты, Бішкек, 2005"
+    },
+    "alt": {
+      "en": "Former AUCA building, Bishkek, 2005",
+      "ru": "Бывший корпус АУЦА, Бишкек, 2005",
+      "kk": "ОААУ-дың бұрынғы ғимараты, Бішкек, 2005"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "Historical photograph of the former building, dated 2005. Resized and converted to JPEG for the catalogue."
   }
 ];
 export const campusPhotos = Object.fromEntries(photoRecords.map(photo => [photo.institutionId, photo]));
