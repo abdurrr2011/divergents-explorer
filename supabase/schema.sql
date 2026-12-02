@@ -71,8 +71,8 @@ begin
     new.role := old.role;
     new.blocked := old.blocked;
   end if;
-  if new.id = auth.uid() and new.role <> 'admin' and old.role = 'admin' then
-    raise exception 'Admins cannot remove their own admin role';
+  if new.id = auth.uid() and old.role = 'admin' and (new.role <> 'admin' or new.blocked) then
+    raise exception 'Admins cannot remove their own access';
   end if;
   new.created_at := old.created_at;
   return new;
@@ -98,13 +98,13 @@ create policy "profiles: admin delete" on public.profiles for delete using (publ
 
 drop policy if exists "shortlists: read own" on public.shortlists;
 create policy "shortlists: read own" on public.shortlists for select
-  using (user_id = auth.uid());
+  using (user_id = auth.uid() and public.is_active_user());
 drop policy if exists "shortlists: add own" on public.shortlists;
 create policy "shortlists: add own" on public.shortlists for insert
   with check (user_id = auth.uid() and public.is_active_user());
 drop policy if exists "shortlists: remove own" on public.shortlists;
 create policy "shortlists: remove own" on public.shortlists for delete
-  using (user_id = auth.uid());
+  using (user_id = auth.uid() and public.is_active_user());
 
 drop policy if exists "catalogue: read published or admin" on public.catalogue_records;
 create policy "catalogue: read published or admin" on public.catalogue_records for select

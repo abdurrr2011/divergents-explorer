@@ -12,19 +12,22 @@ The site stays static. Accounts use [Supabase](https://supabase.com) (Auth + Pos
 | `demo` | Accounts, lists and admin edits are stored only in this browser's localStorage. The first account created becomes an administrator. For review only — nothing is shared between devices or people. |
 | `supabase` | Real accounts shared by everyone who uses the deployed site. |
 
-## Set up Supabase (about 15 minutes)
+## Set up school accounts
 
-1. Create a free project at supabase.com. Choose a region close to Kazakhstan (for example Frankfurt).
-2. Open **SQL Editor**, paste all of `supabase/schema.sql` and run it.
-3. **Authentication → URL Configuration**: set *Site URL* to the deployed address and add it to *Redirect URLs* (email confirmation and password-reset links return there).
-4. **Authentication → Providers → Email**: keep *Confirm email* on.
-5. **Project Settings → API**: copy the *Project URL* and the *anon public* key into `src/backend-config.mjs`, and set `mode: 'supabase'`. Never use the `service_role` key in the site.
-6. Deploy, create your own account on the site, then make it an administrator in the SQL Editor:
+1. Use a Supabase project managed by the school or its designated maintainer. Run `supabase/schema.sql` in the SQL Editor.
+2. In Authentication, disable public sign-ups and keep email confirmation enabled. Set the deployed Site URL as the Site URL and approved redirect. Verify invite and recovery email delivery in the school's project.
+3. Invite only the approved staff and students through Authentication → Users. Start with synthetic test accounts, including two students and an administrator. Send each real invitation individually through the approved school process.
+4. Promote the designated administrator from the SQL Editor after creating their account:
+
    ```sql
    update public.profiles set role = 'admin'
-   where id = (select id from auth.users where email = 'you@example.com');
+   where id = (select id from auth.users where email = 'admin@example.com');
    ```
-7. Reload the site: the **Admin** item appears in the navigation.
+
+5. Configure the project's URL and **publishable key** (or legacy public anon key) in `src/backend-config.mjs` and change the mode to `supabase` in the approved deployment. Never share or commit a secret key or a password.
+6. With the test accounts, verify invite/recovery, admin visibility and denied student access to admin operations. In one browser, save an item as student A, sign out, then sign in as student B. Confirm B sees only their own list and that signing out restores the guest list. Also test from a second browser and confirm a blocked student has no list access.
+
+Account mode stays off in the public build until the project is configured and this check passes. The catalogue can remain public while accounts are invite-only.
 
 ## What is stored
 
@@ -45,7 +48,7 @@ Students are minors. Before turning accounts on for the school, the school shoul
 
 ## Admin panel
 
-**Institutions and programmes** — add a programme (institution, programme, how to apply, tuition, official source link, optional deadline) or pick any programme already in the catalogue and edit it. Every text field is entered in English, Russian and Kazakh so all three interface languages stay complete. Save as a draft or publish; published records are merged over `catalogue.json` on the next page load. Records added this way are marked `partial` and should be checked by the school's reviewer like any other data.
+**Institutions and programmes** — add a programme (institution, programme, how to apply, tuition, official source link, optional deadline) or pick any programme already in the catalogue and edit it. Every text field is entered in English, Russian and Kazakh so all three interface languages stay complete. Save as a draft or publish; published records are merged over the bundled catalogue on the next page load. Records added this way are marked `partial` and should be checked by the school's reviewer like any other data.
 
 **Users** — list accounts with grade, role and sign-up date; make someone an administrator or a student; block or unblock.
 

@@ -21,19 +21,21 @@ const redirectUrl = () => (globalThis.location ? location.origin + location.path
 const fail = error => { if (error) throw error; };
 
 function supabaseBackend(sb) {
-  let user = null, cache = new Set();
+  let user = null, cache = new Set(), listWrites = Promise.resolve();
+  function setSession(session) {
+    const next = asUser(session);
+    if (next?.id !== user?.id) cache = new Set();
+    user = next;
+    return user;
+  }
   const asUser = session => (session?.user ? {id: session.user.id, email: session.user.email} : null);
   return {
     mode: 'supabase',
     auth: {
-      async session() { const {data} = await sb.auth.getSession(); user = asUser(data.session); return user; },
-      onChange(callback) { sb.auth.onAuthStateChange((event, session) => { user = asUser(session); callback(event, user); }); },
-      async signUp({email, password, displayName, grade}) {
-        const {data, error} = await sb.auth.signUp({email, password, options: {data: {display_name: displayName || null, grade: grade || null}, emailRedirectTo: redirectUrl()}});
-        fail(error); user = asUser(data.session); return {needsConfirmation: !data.session};
-      },
-      async signIn({email, password}) { const {data, error} = await sb.auth.signInWithPassword({email, password}); fail(error); user = asUser(data.session); return user; },
-      async signOut() { await sb.auth.signOut(); user = null; cache = new Set(); },
+      async session() { const {data} = await sb.auth.getSession(); return setSession(data.session); },
+      onChange(callback) { sb.auth.onAuthStateChange((event, session) => { setSession(session); const current = user; setTimeout(() => { if (current?.id === user?.id) callback(event, current); }, 0); }); },
+      async signIn({email, password}) { const {data, error} = await sb.auth.signInWithPassword({email, password}); fail(error); return setSession(data.session); },
+      async signOut() { const {error} = await sb.auth.signOut(); fail(error); setSession(null); },
       async resetPassword(email) { const {error} = await sb.auth.resetPasswordForEmail(email, {redirectTo: redirectUrl()}); fail(error); },
       async updatePassword(password) { const {error} = await sb.auth.updateUser({password}); fail(error); }
     },
@@ -43,17 +45,37 @@ function supabaseBackend(sb) {
     },
     lists: {
       async load() {
-        const {data, error} = await sb.from('shortlists').select('route_id,kind'); fail(error);
+        const owner = user?.id;
+        if (!owner) throw new Error('No session');
+        const {data, error} = await sb.from('shortlists').select('route_id,kind').eq('user_id', owner); fail(error);
+        if (user?.id !== owner) throw new Error('Session changed');
         cache = new Set(data.map(row => listKey(row.kind, row.route_id)));
         return {saved: data.filter(r => r.kind === 'saved').map(r => r.route_id), compare: data.filter(r => r.kind === 'compare').map(r => r.route_id)};
       },
-      async save(saved, compare) {
-        const want = new Set([...saved.map(id => listKey('saved', id)), ...compare.map(id => listKey('compare', id))]);
-        const add = [...want].filter(k => !cache.has(k)).map(k => { const [kind, route_id] = k.split('\u0000'); return {kind, route_id}; });
-        const drop = [...cache].filter(k => !want.has(k));
-        if (add.length) { const {error} = await sb.from('shortlists').insert(add); fail(error); }
-        for (const k of drop) { const [kind, route_id] = k.split('\u0000'); const {error} = await sb.from('shortlists').delete().match({kind, route_id, user_id: user.id}); fail(error); }
-        cache = want;
+      save(saved, compare) {
+        const owner = user?.id;
+        const sync = listWrites.then(async () => {
+          if (!owner || user?.id !== owner) return;
+          const want = new Set([...saved.map(id => listKey('saved', id)), ...compare.map(id => listKey('compare', id))]);
+          const add = [...want].filter(key => !cache.has(key)).map(key => {
+            const [kind, route_id] = key.split('\u0000');
+            return {user_id: owner, kind, route_id};
+          });
+          const drop = [...cache].filter(key => !want.has(key));
+          if (add.length) {
+            const {error} = await sb.from('shortlists').upsert(add, {onConflict:'user_id,route_id,kind', ignoreDuplicates:true});
+            fail(error);
+          }
+          for (const key of drop) {
+            if (user?.id !== owner) return;
+            const [kind, route_id] = key.split('\u0000');
+            const {error} = await sb.from('shortlists').delete().match({kind, route_id, user_id: owner});
+            fail(error);
+          }
+          if (user?.id === owner) cache = want;
+        });
+        listWrites = sync.catch(() => {});
+        return sync;
       }
     },
     admin: {
