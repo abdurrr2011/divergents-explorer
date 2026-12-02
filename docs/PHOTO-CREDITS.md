@@ -68,3 +68,17 @@ The original downloaded image bytes are retained; CSS crops display frames. Exac
 Remaining institutions use the standard placeholder until a suitable photograph with a verified reuse licence is found.
 
 - ALT University · Думан Имангалиев / Wikimedia Commons · CC BY-SA 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D1%8F_%D0%90%D0%9B%D0%A2.jpg)
+
+## Context images for nine remaining cards
+
+City views are labelled on the cards. The AUCA image shows its former building in 2005.
+
+- b1-i-ablai · Almaty city view · PLBechly / Wikimedia Commons · CC BY-SA 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:Almaty,_Kazakhstan.jpg)
+- b2-i-turan · Almaty city view · PLBechly / Wikimedia Commons · CC BY-SA 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:Almaty,_Kazakhstan.jpg)
+- b3-i-almau · Almaty city view · PLBechly / Wikimedia Commons · CC BY-SA 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:Almaty,_Kazakhstan.jpg)
+- b3-i-knus · Almaty city view · PLBechly / Wikimedia Commons · CC BY-SA 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:Almaty,_Kazakhstan.jpg)
+- b2-i-amu · Astana city view · Dauren Nabijan / Wikimedia Commons · CC0 · [Commons file](https://commons.wikimedia.org/wiki/File:Astana_Esil_view.jpg)
+- b2-i-seifullin · Astana city view · Dauren Nabijan / Wikimedia Commons · CC0 · [Commons file](https://commons.wikimedia.org/wiki/File:Astana_Esil_view.jpg)
+- b3-i-cardiffkz · Astana city view · Dauren Nabijan / Wikimedia Commons · CC0 · [Commons file](https://commons.wikimedia.org/wiki/File:Astana_Esil_view.jpg)
+- b3-i-khalifa · Abu Dhabi city view · comedian44 / Wikimedia Commons · CC BY-SA 4.0 · [Commons file](https://commons.wikimedia.org/wiki/File:Abu_Dhabi_Skyline.jpg)
+- b3-i-auca · Former AUCA building, Bishkek, 2005 · Zimka ( talk ) ( Uploads ) / Wikimedia Commons · CC BY-SA 3.0 · [Commons file](https://commons.wikimedia.org/wiki/File:American_University_of_Central_Asia,_Bishkek_(2005).jpg)
