@@ -1584,6 +1584,32 @@ export const photoRecords = [
     "needsContextCaption": false,
     "visuallyInspected": true,
     "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b1-i-alt",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D1%8F_%D0%90%D0%9B%D0%A2.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D1%8F_%D0%90%D0%9B%D0%A2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Думан Имангалиев / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b1-i-alt.jpg",
+    "width": 960,
+    "height": 640,
+    "bytes": 214744,
+    "caption": {
+      "en": "ALT University main building, Almaty",
+      "ru": "Главный корпус университета АЛТ, Алматы",
+      "kk": "АЛТ университетінің бас ғимараты, Алматы"
+    },
+    "position": "50% 40%",
+    "visuallyInspected": true,
+    "notes": "The Commons description identifies the main academic building of the Academy of Logistics and Transport, now ALT University. Resized JPEG for the catalogue.",
+    "alt": {
+      "en": "ALT University main building, Almaty",
+      "ru": "Главный корпус университета АЛТ, Алматы",
+      "kk": "АЛТ университетінің бас ғимараты, Алматы"
+    }
   }
 ];
 export const campusPhotos = Object.fromEntries(photoRecords.map(photo => [photo.institutionId, photo]));
