@@ -57,6 +57,8 @@ export function createAccounts(ctx) {
     sessionId = nextId;
     user = next;
     profile = null;
+    editing = null;
+    adminTab = 'catalogue';
     listsReady = false;
     if (!next) {
       ctx.setLists(guestLists.saved, guestLists.compare);
@@ -68,7 +70,7 @@ export function createAccounts(ctx) {
     await refreshProfile();
     if (revision !== sessionRevision) return;
     if (profile?.blocked) {
-      await backend.auth.signOut();
+      try { await backend.auth.signOut(); await switchSession(null); } catch { /* Keep lists and admin controls unavailable. */ }
       toast('Your account is blocked. Contact the school administrator.');
       return;
     }
@@ -162,12 +164,17 @@ export function createAccounts(ctx) {
   }
 
   async function fillAdmin() {
-    const panel = $('#admin-panel'); if (!panel) return;
+    const panel = $('#admin-panel');
+    if (!panel || !isAdmin()) return;
+    const revision = sessionRevision;
+    let html;
     try {
-      if (adminTab === 'catalogue') panel.innerHTML = await catalogueTab();
-      else if (adminTab === 'users') panel.innerHTML = await usersTab();
-      else panel.innerHTML = await statsTab();
-    } catch (error) { panel.innerHTML = `<div class="empty"><h3>${tr(errorText(error))}</h3></div>`; }
+      html = await (adminTab === 'catalogue' ? catalogueTab() : adminTab === 'users' ? usersTab() : statsTab());
+    } catch (error) {
+      html = `<div class="empty"><h3>${esc(tr(errorText(error)))}</h3></div>`;
+    }
+    if (revision !== sessionRevision || panel !== $('#admin-panel') || !isAdmin()) return;
+    panel.innerHTML = html;
     localize(panel);
   }
 
@@ -340,17 +347,28 @@ export function createAccounts(ctx) {
   document.addEventListener('click', async e => {
     const el = e.target.closest('[data-action]'); if (!el) return;
     const a = el.dataset.action;
+    if (a.startsWith('adm-') && !isAdmin()) return;
     if (a === 'acct-open') openDialog(user ? null : 'signin');
     else if (a === 'acct-close') dialog.close();
     else if (a === 'acct-mode') { if(el.dataset.mode === 'signup' && backend.mode !== 'demo') return; authMode = el.dataset.mode; paintDialog(); dialog.querySelector('input')?.focus(); }
-    else if (a === 'acct-signout') { await backend.auth.signOut(); dialog.close(); toast('Signed out.'); }
+    else if (a === 'acct-signout') {
+      try {
+        await backend.auth.signOut();
+        recovery = false;
+        await switchSession(null);
+        dialog.close();
+        toast('Signed out.');
+      } catch (error) { toast(errorText(error)); }
+    }
     else if (a === 'page' && el.closest('#account')) dialog.close();
     else if (a === 'adm-tab') { adminTab = el.dataset.tab; ctx.render(); }
     else if (a === 'adm-new') { editing = blankBundle(); await fillAdmin(); $('#admin-form input')?.focus(); }
     else if (a === 'adm-load') { const id = $('#adm-existing')?.value; const r = ctx.routes().find(x => x.id === id); if (!r) return; editing = bundleFromRoute(r); await fillAdmin(); $('#admin-form')?.scrollIntoView({block: 'start'}); }
     else if (a === 'adm-cancel') { editing = null; await fillAdmin(); }
     else if (a === 'adm-edit' || a === 'adm-publish' || a === 'adm-delete') {
-      const rec = (await backend.admin.records()).find(x => x.id === el.dataset.id); if (!rec) return;
+      const revision = sessionRevision;
+      const rec = (await backend.admin.records()).find(x => x.id === el.dataset.id);
+      if (!rec || revision !== sessionRevision || !isAdmin()) return;
       if (a === 'adm-edit') { const d = rec.data; editing = {isNew: false, published: rec.published, institution: d.institution, programme: d.programme, route: d.route, sourceUrl: d.source?.url || ctx.sourceUrl(d.route.sourceIds?.[0]) || '', deadlineDate: d.deadline?.date || '', phrases: d.phrases || []}; await fillAdmin(); $('#admin-form')?.scrollIntoView({block: 'start'}); }
       else if (a === 'adm-publish') { await backend.admin.saveRecord({...rec, published: !rec.published}).catch(err => toast(errorText(err))); toast(rec.published ? 'Unpublished.' : 'Published. Reload the page to see it in the catalogue.'); await fillAdmin(); }
       else { el.closest('td').innerHTML = `${btn('adm-delete-yes', 'Delete for good', 'text-btn danger', `data-id="${esc(rec.id)}"`)}${btn('adm-cancel', 'Cancel', 'text-btn')}`; localize(el.closest('table') || document.body); }
@@ -365,7 +383,7 @@ export function createAccounts(ctx) {
       e.preventDefault(); const f = new FormData(e.target);
       await backend.profile.update({display_name: String(f.get('display_name') || '').trim().slice(0, 60), grade: f.get('grade') ? Number(f.get('grade')) : null}).catch(err => toast(errorText(err)));
       await refreshProfile(); paintDialog(); toast('Changes saved.');
-    } else if (e.target.id === 'admin-form') { e.preventDefault(); await submitAdminForm(e.target); }
+    } else if (e.target.id === 'admin-form' && isAdmin()) { e.preventDefault(); await submitAdminForm(e.target); }
   });
 
   return {

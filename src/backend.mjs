@@ -33,9 +33,9 @@ function supabaseBackend(sb) {
     mode: 'supabase',
     auth: {
       async session() { const {data} = await sb.auth.getSession(); return setSession(data.session); },
-      onChange(callback) { sb.auth.onAuthStateChange((event, session) => { setSession(session); const current = user; setTimeout(() => callback(event, current), 0); }); },
+      onChange(callback) { sb.auth.onAuthStateChange((event, session) => { setSession(session); const current = user; setTimeout(() => { if (current?.id === user?.id) callback(event, current); }, 0); }); },
       async signIn({email, password}) { const {data, error} = await sb.auth.signInWithPassword({email, password}); fail(error); return setSession(data.session); },
-      async signOut() { await sb.auth.signOut(); user = null; cache = new Set(); },
+      async signOut() { const {error} = await sb.auth.signOut(); fail(error); setSession(null); },
       async resetPassword(email) { const {error} = await sb.auth.resetPasswordForEmail(email, {redirectTo: redirectUrl()}); fail(error); },
       async updatePassword(password) { const {error} = await sb.auth.updateUser({password}); fail(error); }
     },
@@ -46,7 +46,8 @@ function supabaseBackend(sb) {
     lists: {
       async load() {
         const owner = user?.id;
-        const {data, error} = await sb.from('shortlists').select('route_id,kind'); fail(error);
+        if (!owner) throw new Error('No session');
+        const {data, error} = await sb.from('shortlists').select('route_id,kind').eq('user_id', owner); fail(error);
         if (user?.id !== owner) throw new Error('Session changed');
         cache = new Set(data.map(row => listKey(row.kind, row.route_id)));
         return {saved: data.filter(r => r.kind === 'saved').map(r => r.route_id), compare: data.filter(r => r.kind === 'compare').map(r => r.route_id)};

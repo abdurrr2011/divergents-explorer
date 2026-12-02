@@ -1,5 +1,6 @@
 // Interface phrases: English, Russian, Kazakh.
 export const uiPhrases = [
+  ["Project source code", "Код проекта", "Жобаның бастапқы коды"],
   [
     "Skip to content",
     "Перейти к содержимому",
@@ -172,8 +173,8 @@ export const uiPhrases = [
   ],
   [
     "Full tuition only",
-    "Только полная оплата обучения",
-    "Тек толық оқу ақысы"
+    "Покрывает только обучение, полностью",
+    "Тек оқу ақысын толық жабады"
   ],
   [
     "Partial award",

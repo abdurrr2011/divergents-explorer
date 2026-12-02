@@ -1012,6 +1012,578 @@ export const photoRecords = [
     "width": 1280,
     "height": 853,
     "bytes": 389132
+  },
+  {
+    "institutionId": "b1-i-abai",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:KazNPU_imeni_Abaya.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/KazNPU_imeni_Abaya.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Mheidegger / Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "checked": "2026-12-02",
+    "src": "media/campuses/b1-i-abai.jpg",
+    "width": 960,
+    "height": 720,
+    "bytes": 213333,
+    "caption": {
+      "en": "Abai Kazakh National Pedagogical University · campus view",
+      "ru": "Казахский национальный педагогический университет имени Абая · вид кампуса",
+      "kk": "Абай атындағы Қазақ ұлттық педагогикалық университеті · кампус көрінісі"
+    },
+    "alt": {
+      "en": "Abai Kazakh National Pedagogical University · campus view",
+      "ru": "Казахский национальный педагогический университет имени Абая · вид кампуса",
+      "kk": "Абай атындағы Қазақ ұлттық педагогикалық университеті · кампус көрінісі"
+    },
+    "needsContextCaption": false,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b1-i-bilkent",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Bilkent-University.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Bilkent-University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Bilkent University / Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b1-i-bilkent.jpg",
+    "width": 960,
+    "height": 606,
+    "bytes": 276435,
+    "caption": {
+      "en": "Bilkent University · campus view",
+      "ru": "Университет Билкент · вид кампуса",
+      "kk": "Билкент университеті · кампус көрінісі"
+    },
+    "alt": {
+      "en": "Bilkent University · campus view",
+      "ru": "Университет Билкент · вид кампуса",
+      "kk": "Билкент университеті · кампус көрінісі"
+    },
+    "needsContextCaption": false,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b1-i-debrecen",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:DebrecenDSCN3583.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/DebrecenDSCN3583.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Yoav Dothan / Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "checked": "2026-12-02",
+    "src": "media/campuses/b1-i-debrecen.jpg",
+    "width": 960,
+    "height": 720,
+    "bytes": 209343,
+    "caption": {
+      "en": "University of Debrecen · campus view",
+      "ru": "Дебреценский университет · вид кампуса",
+      "kk": "Дебрецен университеті · кампус көрінісі"
+    },
+    "alt": {
+      "en": "University of Debrecen · campus view",
+      "ru": "Дебреценский университет · вид кампуса",
+      "kk": "Дебрецен университеті · кампус көрінісі"
+    },
+    "needsContextCaption": false,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b1-i-itu",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:ITU_Pond6.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/ITU_Pond6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Dikkülah / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b1-i-itu.jpg",
+    "width": 960,
+    "height": 720,
+    "bytes": 343185,
+    "caption": {
+      "en": "Istanbul Technical University · campus pond",
+      "ru": "Стамбульский технический университет · пруд на территории университета",
+      "kk": "Ыстамбұл техникалық университеті · кампус тоғаны"
+    },
+    "alt": {
+      "en": "Istanbul Technical University · campus pond",
+      "ru": "Стамбульский технический университет · пруд на территории университета",
+      "kk": "Ыстамбұл техникалық университеті · кампус тоғаны"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b1-i-iuth",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%83%D1%80%D0%BA%D0%B5%D1%81%D1%82%D0%B0%D0%BD._%D0%9C%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82_%D1%82%D1%83%D1%80%D0%B8%D0%B7%D0%BC%D0%B0.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/%D0%A2%D1%83%D1%80%D0%BA%D0%B5%D1%81%D1%82%D0%B0%D0%BD._%D0%9C%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82_%D1%82%D1%83%D1%80%D0%B8%D0%B7%D0%BC%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Мағыпар / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b1-i-iuth.jpg",
+    "width": 960,
+    "height": 677,
+    "bytes": 155892,
+    "caption": {
+      "en": "International University of Tourism and Hospitality · campus view",
+      "ru": "Международный университет туризма и гостеприимства · вид кампуса",
+      "kk": "Халықаралық туризм және меймандостық университеті · кампус көрінісі"
+    },
+    "alt": {
+      "en": "International University of Tourism and Hospitality · campus view",
+      "ru": "Международный университет туризма и гостеприимства · вид кампуса",
+      "kk": "Халықаралық туризм және меймандостық университеті · кампус көрінісі"
+    },
+    "needsContextCaption": false,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b1-i-kaznaru",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D0%BA%D0%B8%D0%B9_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B0%D0%B3%D1%80%D0%B0%D1%80%D0%BD%D1%8B%D0%B9_%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82_(%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B)_-_panoramio.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D0%BA%D0%B8%D0%B9_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B0%D0%B3%D1%80%D0%B0%D1%80%D0%BD%D1%8B%D0%B9_%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82_%28%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%29_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Николай Максимович / Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b1-i-kaznaru.jpg",
+    "width": 960,
+    "height": 960,
+    "bytes": 264159,
+    "caption": {
+      "en": "Kazakh National Agrarian Research University · campus view",
+      "ru": "Казахский национальный аграрный исследовательский университет · вид кампуса",
+      "kk": "Қазақ ұлттық аграрлық зерттеу университеті · кампус көрінісі"
+    },
+    "alt": {
+      "en": "Kazakh National Agrarian Research University · campus view",
+      "ru": "Казахский национальный аграрный исследовательский университет · вид кампуса",
+      "kk": "Қазақ ұлттық аграрлық зерттеу университеті · кампус көрінісі"
+    },
+    "needsContextCaption": false,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b1-i-wur",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Wageningen_Campus_augustus2017.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Wageningen_Campus_augustus2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Van Gooien / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b1-i-wur.jpg",
+    "width": 960,
+    "height": 640,
+    "bytes": 176491,
+    "caption": {
+      "en": "Wageningen University & Research · campus view",
+      "ru": "Вагенингенский университет и исследовательский центр · вид кампуса",
+      "kk": "Вагенинген университеті және зерттеу орталығы · кампус көрінісі"
+    },
+    "alt": {
+      "en": "Wageningen University & Research · campus view",
+      "ru": "Вагенингенский университет и исследовательский центр · вид кампуса",
+      "kk": "Вагенинген университеті және зерттеу орталығы · кампус көрінісі"
+    },
+    "needsContextCaption": false,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b1-i-yonsei",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:20230624_%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90_%EC%96%B8%EB%8D%94%EC%9A%B0%EB%93%9C%ED%99%80.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/20230624_%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90_%EC%96%B8%EB%8D%94%EC%9A%B0%EB%93%9C%ED%99%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Striker9498 / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b1-i-yonsei.jpg",
+    "width": 960,
+    "height": 720,
+    "bytes": 206703,
+    "caption": {
+      "en": "Yonsei University · campus view",
+      "ru": "Университет Йонсе · вид кампуса",
+      "kk": "Йонсе университеті · кампус көрінісі"
+    },
+    "alt": {
+      "en": "Yonsei University · campus view",
+      "ru": "Университет Йонсе · вид кампуса",
+      "kk": "Йонсе университеті · кампус көрінісі"
+    },
+    "needsContextCaption": false,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b1-i-zju",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Yuquan_campus_10.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Yuquan_campus_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "This illustration was made by Peter Potrowl . Please credit this with : © Peter Potrowl in the immediate vicinity of the image. A link to my website sitemai.eu would be much appreciated but isn't mandatory. An email to Peter Potrowl would be appreciated too. Do not copy this image illegally by ignoring the terms of the license below, as it is not in the public domain. If you would like special permission to use, license, or purchase the image please contact me Peter Potrowl to negotiate terms. More free pictures in my website . Donations are accepted here and here . ( talk ) / Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b1-i-zju.jpg",
+    "width": 960,
+    "height": 720,
+    "bytes": 222435,
+    "caption": {
+      "en": "Zhejiang University · Yuquan campus",
+      "ru": "Чжэцзянский университет · кампус Юйцюань",
+      "kk": "Чжэцзян университеті · Юйцюань кампусы"
+    },
+    "alt": {
+      "en": "Zhejiang University · Yuquan campus",
+      "ru": "Чжэцзянский университет · кампус Юйцюань",
+      "kk": "Чжэцзян университеті · Юйцюань кампусы"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b2-i-bme",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:BME_K_building.png",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/BME_K_building.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Bonpethu / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b2-i-bme.jpg",
+    "width": 960,
+    "height": 461,
+    "bytes": 68830,
+    "caption": {
+      "en": "Budapest University of Technology and Economics · campus view",
+      "ru": "Будапештский университет технологии и экономики · вид кампуса",
+      "kk": "Будапешт технология және экономика университеті · кампус көрінісі"
+    },
+    "alt": {
+      "en": "Budapest University of Technology and Economics · campus view",
+      "ru": "Будапештский университет технологии и экономики · вид кампуса",
+      "kk": "Будапешт технология және экономика университеті · кампус көрінісі"
+    },
+    "needsContextCaption": false,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b2-i-buketov",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Karaganda_State_University.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Karaganda_State_University.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Nikolay Olkhovoy / Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b2-i-buketov.jpg",
+    "width": 800,
+    "height": 533,
+    "bytes": 91877,
+    "caption": {
+      "en": "Karaganda Buketov University · campus view",
+      "ru": "Карагандинский университет имени Букетова · вид кампуса",
+      "kk": "Бөкетов атындағы Қарағанды университеті · кампус көрінісі"
+    },
+    "alt": {
+      "en": "Karaganda Buketov University · campus view",
+      "ru": "Карагандинский университет имени Букетова · вид кампуса",
+      "kk": "Бөкетов атындағы Қарағанды университеті · кампус көрінісі"
+    },
+    "needsContextCaption": false,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b2-i-ctu",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:CVUT_Karlovo_namesti.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/CVUT_Karlovo_namesti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Petr Kadlec / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b2-i-ctu.jpg",
+    "width": 960,
+    "height": 720,
+    "bytes": 185219,
+    "caption": {
+      "en": "Czech Technical University in Prague · building on Charles Square",
+      "ru": "Чешский технический университет в Праге · корпус на Карловой площади",
+      "kk": "Прагадағы Чех техникалық университеті · Карл алаңындағы ғимарат"
+    },
+    "alt": {
+      "en": "Czech Technical University in Prague · building on Charles Square",
+      "ru": "Чешский технический университет в Праге · корпус на Карловой площади",
+      "kk": "Прагадағы Чех техникалық университеті · Карл алаңындағы ғимарат"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b2-i-fu",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Freie_Universitaet_Berlin_-_Gebaeudekomplex_Rost-_und_Silberlaube.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Freie_Universitaet_Berlin_-_Gebaeudekomplex_Rost-_und_Silberlaube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "torinberl / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b2-i-fu.jpg",
+    "width": 960,
+    "height": 417,
+    "bytes": 148715,
+    "caption": {
+      "en": "Freie Universität Berlin · campus view",
+      "ru": "Свободный университет Берлина · вид кампуса",
+      "kk": "Берлин еркін университеті · кампус көрінісі"
+    },
+    "alt": {
+      "en": "Freie Universität Berlin · campus view",
+      "ru": "Свободный университет Берлина · вид кампуса",
+      "kk": "Берлин еркін университеті · кампус көрінісі"
+    },
+    "needsContextCaption": false,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b2-i-kaznai",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%A1%D0%BE%D0%B2%D0%BD%D0%B0%D1%80%D0%BA%D0%BE%D0%BC%D0%B0_%D0%9A%D0%B0%D0%B7%D0%90%D0%A1%D0%A1%D0%A0_(%D0%90%D0%BB%D0%BC%D0%B0-%D0%90%D1%82%D0%B0)-3.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%A1%D0%BE%D0%B2%D0%BD%D0%B0%D1%80%D0%BA%D0%BE%D0%BC%D0%B0_%D0%9A%D0%B0%D0%B7%D0%90%D0%A1%D0%A1%D0%A0_%28%D0%90%D0%BB%D0%BC%D0%B0-%D0%90%D1%82%D0%B0%29-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "AloisNazarov / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b2-i-kaznai.jpg",
+    "width": 960,
+    "height": 643,
+    "bytes": 119284,
+    "caption": {
+      "en": "Temirbek Zhurgenov Kazakh National Academy of Arts · campus view",
+      "ru": "Казахская национальная академия искусств имени Темирбека Жургенова · вид кампуса",
+      "kk": "Темірбек Жүргенов атындағы Қазақ ұлттық өнер академиясы · кампус көрінісі"
+    },
+    "alt": {
+      "en": "Temirbek Zhurgenov Kazakh National Academy of Arts · campus view",
+      "ru": "Казахская национальная академия искусств имени Темирбека Жургенова · вид кампуса",
+      "kk": "Темірбек Жүргенов атындағы Қазақ ұлттық өнер академиясы · кампус көрінісі"
+    },
+    "needsContextCaption": false,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b2-i-kbtu",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Kbtu1.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Kbtu1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "КБТУ / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b2-i-kbtu.jpg",
+    "width": 600,
+    "height": 450,
+    "bytes": 43178,
+    "caption": {
+      "en": "Kazakh-British Technical University · campus view",
+      "ru": "Казахстанско-Британский технический университет · вид кампуса",
+      "kk": "Қазақстан-Британ техникалық университеті · кампус көрінісі"
+    },
+    "alt": {
+      "en": "Kazakh-British Technical University · campus view",
+      "ru": "Казахстанско-Британский технический университет · вид кампуса",
+      "kk": "Қазақстан-Британ техникалық университеті · кампус көрінісі"
+    },
+    "needsContextCaption": false,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b2-i-skku",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Sungkyunkwan_University_Suwon_Engineering_Building_2_Trees_1.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Sungkyunkwan_University_Suwon_Engineering_Building_2_Trees_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Jpbarrass / Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "checked": "2026-12-02",
+    "src": "media/campuses/b2-i-skku.jpg",
+    "width": 960,
+    "height": 720,
+    "bytes": 270553,
+    "caption": {
+      "en": "Sungkyunkwan University · Suwon campus, Engineering Building 2",
+      "ru": "Университет Сонгюнгван · кампус Сувон, инженерный корпус № 2",
+      "kk": "Сонгюнгван университеті · Сувон кампусы, № 2 инженерлік ғимарат"
+    },
+    "alt": {
+      "en": "Sungkyunkwan University · Suwon campus, Engineering Building 2",
+      "ru": "Университет Сонгюнгван · кампус Сувон, инженерный корпус № 2",
+      "kk": "Сонгюнгван университеті · Сувон кампусы, № 2 инженерлік ғимарат"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b3-i-iitu",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:International_Information_Technology_University_in_Almaty.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/International_Information_Technology_University_in_Almaty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "МаратД / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b3-i-iitu.jpg",
+    "width": 960,
+    "height": 720,
+    "bytes": 196411,
+    "caption": {
+      "en": "International Information Technology University · campus view",
+      "ru": "Международный университет информационных технологий · вид кампуса",
+      "kk": "Халықаралық ақпараттық технологиялар университеті · кампус көрінісі"
+    },
+    "alt": {
+      "en": "International Information Technology University · campus view",
+      "ru": "Международный университет информационных технологий · вид кампуса",
+      "kk": "Халықаралық ақпараттық технологиялар университеті · кампус көрінісі"
+    },
+    "needsContextCaption": false,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b3-i-inha",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:IUT1.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/IUT1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Yunuskhuja Tuygunkhujaev / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b3-i-inha.jpg",
+    "width": 540,
+    "height": 960,
+    "bytes": 68727,
+    "caption": {
+      "en": "Inha University in Tashkent · entrance hall",
+      "ru": "Университет Инха в Ташкенте · входной холл",
+      "kk": "Ташкенттегі Инха университеті · кіреберіс залы"
+    },
+    "alt": {
+      "en": "Inha University in Tashkent · entrance hall",
+      "ru": "Университет Инха в Ташкенте · входной холл",
+      "kk": "Ташкенттегі Инха университеті · кіреберіс залы"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b3-i-kcons",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Kazakh_National_Conservatory,_Almaty_(P1180245).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Kazakh_National_Conservatory%2C_Almaty_%28P1180245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Matti Blume / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b3-i-kcons.jpg",
+    "width": 960,
+    "height": 640,
+    "bytes": 281342,
+    "caption": {
+      "en": "Kurmangazy Kazakh National Conservatory · campus view",
+      "ru": "Казахская национальная консерватория имени Курмангазы · вид кампуса",
+      "kk": "Құрманғазы атындағы Қазақ ұлттық консерваториясы · кампус көрінісі"
+    },
+    "alt": {
+      "en": "Kurmangazy Kazakh National Conservatory · campus view",
+      "ru": "Казахская национальная консерватория имени Курмангазы · вид кампуса",
+      "kk": "Құрманғазы атындағы Қазақ ұлттық консерваториясы · кампус көрінісі"
+    },
+    "needsContextCaption": false,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b3-i-polimi",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Politecnico_di_MIlano.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Politecnico_di_MIlano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Luigi Brambilla / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b3-i-polimi.jpg",
+    "width": 960,
+    "height": 540,
+    "bytes": 143868,
+    "caption": {
+      "en": "Politecnico di Milano · Leonardo campus entrance",
+      "ru": "Миланский политехнический университет · вход в кампус Леонардо",
+      "kk": "Милан политехникалық университеті · Леонардо кампусының кіреберісі"
+    },
+    "alt": {
+      "en": "Politecnico di Milano · Leonardo campus entrance",
+      "ru": "Миланский политехнический университет · вход в кампус Леонардо",
+      "kk": "Милан политехникалық университеті · Леонардо кампусының кіреберісі"
+    },
+    "needsContextCaption": true,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b3-i-taltech",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:TLA_1465_1_7101_Tallinna_Tehnika%C3%BClikool_26_09_2008_fotogr_Enriko_Sala.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/TLA_1465_1_7101_Tallinna_Tehnika%C3%BClikool_26_09_2008_fotogr_Enriko_Sala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Enriko Sala / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b3-i-taltech.jpg",
+    "width": 960,
+    "height": 640,
+    "bytes": 135534,
+    "caption": {
+      "en": "Tallinn University of Technology · campus view",
+      "ru": "Таллинский технический университет · вид кампуса",
+      "kk": "Таллин технологиялық университеті · кампус көрінісі"
+    },
+    "alt": {
+      "en": "Tallinn University of Technology · campus view",
+      "ru": "Таллинский технический университет · вид кампуса",
+      "kk": "Таллин технологиялық университеті · кампус көрінісі"
+    },
+    "needsContextCaption": false,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+  },
+  {
+    "institutionId": "b3-i-wut",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Gmach_G%C5%82%C3%B3wny_Politechniki_Warszawskiej_2018.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Gmach_G%C5%82%C3%B3wny_Politechniki_Warszawskiej_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Adrian Grycuk / Wikimedia Commons",
+    "license": "CC BY-SA 3.0 pl",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+    "checked": "2026-12-02",
+    "src": "media/campuses/b3-i-wut.jpg",
+    "width": 960,
+    "height": 691,
+    "bytes": 187951,
+    "caption": {
+      "en": "Warsaw University of Technology · campus view",
+      "ru": "Варшавский политехнический университет · вид кампуса",
+      "kk": "Варшава политехникалық университеті · кампус көрінісі"
+    },
+    "alt": {
+      "en": "Warsaw University of Technology · campus view",
+      "ru": "Варшавский политехнический университет · вид кампуса",
+      "kk": "Варшава политехникалық университеті · кампус көрінісі"
+    },
+    "needsContextCaption": false,
+    "visuallyInspected": true,
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
   }
 ];
 export const campusPhotos = Object.fromEntries(photoRecords.map(photo => [photo.institutionId, photo]));
