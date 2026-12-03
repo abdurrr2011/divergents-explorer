@@ -1,3 +1,4 @@
+import {planPhrases} from './plan-i18n.mjs';
 import {researchPhrases as depthPhrases} from './research-depth-i18n.mjs';
 import {fitPhrases} from './fit-i18n.mjs';
 import {programmeNames,programmeNameAliases} from './programme-names.mjs';
@@ -22,7 +23,7 @@ const escapeRE=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 const maps={ru:new Map(),kk:new Map()};
 const core=Object.entries(translations.en).map(([key,en])=>[en,translations.ru[key],translations.kk[key]]);
 export const allCataloguePhrases=[...cataloguePhrases,...kazakhstanPhrases,...europeAmericasPhrases,...asiaWorldPhrases,...extraPhrases,...worldMorePhrases,...kzMorePhrases,...europeMorePhrases,...batch1Phrases,...batch2Phrases,...batch3Phrases,...depthPhrases];
-for(const [en,ru,kk]of [...allCataloguePhrases,...core,...uiPhrases,...fitPhrases]){maps.ru.set(en,ru);maps.kk.set(en,kk);}
+for(const [en,ru,kk]of [...allCataloguePhrases,...core,...uiPhrases,...fitPhrases,...planPhrases]){maps.ru.set(en,ru);maps.kk.set(en,kk);}
 const buildPattern=map=>new RegExp(`(?<![\\p{L}\\p{N}_])(?:${[...map.keys()].sort((a,b)=>b.length-a.length).map(escapeRE).join('|')})(?![\\p{L}\\p{N}_])`,'gu');
 const patterns=Object.fromEntries(Object.entries(maps).map(([lang,map])=>[lang,buildPattern(map)]));
 // Admin-published catalogue records bring their own [en, ru, kk] rows.
