@@ -907,7 +907,7 @@ nav button.active { transition: none; }
    Marigold stays only as the "you are here" marker on the school pathway.
    ========================================================================== */
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
   --ink: #1d1d1f;
   --muted: #6e6e73;
   --tertiary: rgba(60,60,67,.3);
@@ -933,30 +933,29 @@ nav button.active { transition: none; }
   --display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI Variable Display", "Segoe UI", Roboto, sans-serif;
   --text: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI Variable Text", "Segoe UI", Roboto, sans-serif;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --ink: #f5f5f7;
-    --muted: #a1a1a6;
-    --tertiary: rgba(235,235,245,.3);
-    --blue: #2997ff;
-    --blue-hover: #47a6ff;
-    --blue-soft: rgba(41,151,255,.18);
-    --paper: #1c1c1e;
-    --background: #000000;
-    --fill: rgba(118,118,128,.24);
-    --fill-strong: rgba(118,118,128,.36);
-    --line: #38383a;
-    --hairline: rgba(84,84,88,.6);
-    --bar: rgba(22,22,23,.72);
-    --lift: 0 10px 30px -12px rgba(0,0,0,.7);
-    --ok-fg: #30d158; --ok-bg: rgba(48,209,88,.16);
-    --warn-fg: #ffb340; --warn-bg: rgba(255,159,10,.16);
-    --bad-fg: #ff6961; --bad-bg: rgba(255,69,58,.18);
-    --info-bg: rgba(41,151,255,.12);
-    --marigold-soft: rgba(244,180,0,.18);
-  }
-  img { filter: brightness(.92); }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #f5f5f7;
+  --muted: #a1a1a6;
+  --tertiary: rgba(235,235,245,.3);
+  --blue: #2997ff;
+  --blue-hover: #47a6ff;
+  --blue-soft: rgba(41,151,255,.18);
+  --paper: #1c1c1e;
+  --background: #000000;
+  --fill: rgba(118,118,128,.24);
+  --fill-strong: rgba(118,118,128,.36);
+  --line: #38383a;
+  --hairline: rgba(84,84,88,.6);
+  --bar: rgba(22,22,23,.72);
+  --lift: 0 10px 30px -12px rgba(0,0,0,.7);
+  --ok-fg: #30d158; --ok-bg: rgba(48,209,88,.16);
+  --warn-fg: #ffb340; --warn-bg: rgba(255,159,10,.16);
+  --bad-fg: #ff6961; --bad-bg: rgba(255,69,58,.18);
+  --info-bg: rgba(41,151,255,.12);
+  --marigold-soft: rgba(244,180,0,.18);
 }
+:root[data-theme="dark"] img { filter: brightness(.92); }
 
 /* Type */
 body { font-family: var(--text); background: var(--background); color: var(--ink); -webkit-font-smoothing: antialiased; }
@@ -1097,4 +1096,17 @@ dialog[open] { animation: sheet-in .5s var(--spring) both; }
 .plan-section { margin-block: 12px; }
 .plan-timeline h2, .plan-section h2 { font-size: 1.35rem; }
 .plan-section summary { cursor: pointer; font-weight: 600; }
+.plan-timeline h3 { font-size: 1rem; margin-top: 16px; }
 .plan-page select { max-width: 100%; }
+
+
+.header-tools { display: flex; align-items: center; gap: 4px; }
+.theme-toggle { display: grid; place-items: center; flex: none; width: 44px; height: 44px; padding: 0; border-radius: 50%; background: transparent; color: var(--ink); }
+.theme-toggle:hover { background: var(--fill); }
+.theme-toggle svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }
+.theme-sun, :root[data-theme="dark"] .theme-moon { display: none; }
+:root[data-theme="dark"] .theme-sun { display: block; }
+@media (max-width: 700px) { .header-tools { margin-left: auto; } }
+@media (min-width: 701px) and (max-width: 900px) {
+  .header-inner { gap: 10px; padding-inline: 16px; }
+}

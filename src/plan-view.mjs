@@ -1,4 +1,4 @@
-import {planSteps,planStepReady,schoolFinishYear,buildAdmissionPlan} from './admission-plan.mjs';
+import {activityOptions,planSteps,planStepReady,schoolFinishYear,buildAdmissionPlan} from './admission-plan.mjs';
 import {programmeName} from './programme-names.mjs';
 import {money} from './logic.mjs';
 
@@ -19,9 +19,11 @@ export function planView(plan,{routes,lang,e,today,sourceList,testsHtml,awardsHt
       ${programme}
       <p><strong>Planned entry year:</strong> ${e(plan.intake)}</p>
       <p>Preparation steps are suggestions. Check the official sources before applying.</p>
+      <p>Check how this programme considers projects, competitions or other activities. Choose one activity you can do well and keep up with.</p>
       <button type="button" class="secondary" data-action="plan-edit">Edit answers</button>
       ${Number(plan.grade)>route.entryAfter?'<p>Confirm that the college accepts applicants who have already passed the listed entry grade.</p>':''}
-      <ol class="plan-timeline">${result.blocks.map(b=>`<li><h2>${b.grade?`Grade ${b.grade}`:'Before the planned intake'} <small>· ${b.grade?`${b.year-1}/${b.year}`:b.year}</small></h2><ul>${b.tasks.map(task=>`<li>${task}</li>`).join('')}</ul></li>`).join('')}</ol>
+      <ol class="plan-timeline">${result.blocks.map(b=>`<li><h2>${b.grade?`Grade ${b.grade}`:'Before the planned intake'} <small>· ${b.grade?`${b.year-1}/${b.year}`:b.year}</small></h2><ul>${b.tasks.map(task=>`<li>${task}</li>`).join('')}</ul>
+      ${b.activities.length?`<h3>Projects and activities</h3><ul>${b.activities.map(task=>`<li>${task}</li>`).join('')}</ul>`:''}</li>`).join('')}</ol>
       <section class="plan-section"><h2>Confirmed deadlines</h2>
       ${result.deadlines.length?`<ul>${result.deadlines.map(d=>`<li><time datetime="${e(d.date)}">${e(d.date)}</time> · ${e(d.label)}${d.time?` · ${e(d.time)}${d.timezone?' · '+e(d.timezone):''}`:''}${sourceList(d.sourceIds)}</li>`).join('')}</ul>
       <button type="button" class="primary" data-action="plan-calendar">Download calendar (.ics)</button><p>Open the downloaded file in your calendar. Dates import as all-day reminders. Check the official closing time.</p>`:'<p>No upcoming confirmed dates for this intake. Check the official sources for updates.</p>'}
@@ -38,7 +40,8 @@ export function planView(plan,{routes,lang,e,today,sourceList,testsHtml,awardsHt
   const fields=[
     ()=>choice('grade','What grade are you in now?',[7,8,9,10,11].map(n=>[n,`Grade ${n}`]))+
       choice('intake','Planned entry year',Array.from({length:Math.max(0,2051-min)},(_,i)=>[min+i,min+i])),
-    ()=>choice('english','English preparation',readiness)+choice('exams','Exam or portfolio preparation',readiness)+choice('documents','School documents',readiness),
+    ()=>choice('english','English preparation',readiness)+choice('exams','Exam or portfolio preparation',readiness)+choice('documents','School documents',readiness)+
+      choice('activities','What would you like to focus on?',activityOptions),
     ()=>choice('funding','How will you pay for your studies?',[['aid','I will look for scholarships'],['budget','I will plan a budget'],['unsure','Not sure yet']])
   ];
   return `<div class="page-body narrow plan-page"><form id="plan-form" class="fit-form">
