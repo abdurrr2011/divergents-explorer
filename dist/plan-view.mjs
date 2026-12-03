@@ -1,0 +1,46 @@
+import {planSteps,planStepReady,schoolFinishYear,buildAdmissionPlan} from './admission-plan.mjs';
+import {programmeName} from './programme-names.mjs';
+import {money} from './logic.mjs';
+
+export function planView(plan,{routes,lang,e,today,sourceList,testsHtml,awardsHtml}) {
+  const route=routes.find(r=>r.id===plan.routeId);
+  const choice=(name,label,options)=>`<label>${label}<select name="${name}"><option value="">Choose an answer</option>${options.map(([value,text])=>
+    `<option value="${e(value)}" ${String(plan[name])===String(value)?'selected':''}>${e(text)}</option>`).join('')}</select></label>`;
+  if(plan.step===planSteps.length && route){
+    const result=buildAdmissionPlan(route,plan,today);
+    return `<div class="page-body narrow plan-page">
+      <h1>My Admission Plan</h1>
+      <p><strong>${e(programmeName(route.p,lang))}</strong> · ${e(route.i.name)} · ${e(route.name)} · ${e(plan.intake)}</p>
+      <p>Preparation steps are suggestions. Check the official sources before applying.</p>
+      <button type="button" class="secondary" data-action="plan-edit">Edit answers</button>
+      ${Number(plan.grade)>route.entryAfter?'<p>Confirm that the college accepts applicants who have already passed the listed entry grade.</p>':''}
+      <ol class="plan-timeline">${result.blocks.map(b=>`<li><h2>${b.grade?`Grade ${b.grade}`:'Before the planned intake'} <small>· ${b.grade?`${b.year-1}/${b.year}`:b.year}</small></h2><ul>${b.tasks.map(task=>`<li>${task}</li>`).join('')}</ul></li>`).join('')}</ol>
+      <section class="plan-section"><h2>Confirmed deadlines</h2>
+      ${result.deadlines.length?`<ul>${result.deadlines.map(d=>`<li><time datetime="${e(d.date)}">${e(d.date)}</time> · ${e(d.label)}${d.time?` · ${e(d.time)}${d.timezone?' · '+e(d.timezone):''}`:''}${sourceList(d.sourceIds)}</li>`).join('')}</ul>
+      <button type="button" class="primary" data-action="plan-calendar">Download calendar (.ics)</button><p>Open the downloaded file in your calendar. Dates import as all-day reminders. Check the official closing time.</p>`:'<p>No upcoming confirmed dates for this intake. Check the official sources for updates.</p>'}
+      ${result.closed?'<p>Some confirmed deadlines for this intake have already passed.</p>':''}</section>
+      <details class="plan-section"><summary>Admission requirements and exams</summary><p>${e(route.eligibility)}</p><p>${e(route.recognition)}</p><p>${e(route.subjects)}</p>${testsHtml(route)}</details>
+      <details class="plan-section"><summary>Costs and scholarships</summary><p>${e(money(route.tuition,lang))} · ${e(route.tuition.note)}</p><p>${e(route.mandatoryFees)}</p><p>${e(route.living)}</p>${awardsHtml(route)}</details>
+      <section class="plan-section"><h2>Next action</h2><p>${e(route.nextAction)}</p>${sourceList([...new Set([...route.p.sourceIds,...route.sourceIds])])}</section>
+    </div>`;
+  }
+  const options=[...routes].sort((a,b)=>a.i.name.localeCompare(b.i.name));
+  const readiness=[['start','I need to start'],['progress','In progress'],['ready','Ready to verify'],['unsure','Not sure yet']];
+  const min=route&&plan.grade?schoolFinishYear(today,plan.grade,route.entryAfter):Number(today.slice(0,4));
+  const fields=[
+    ()=>choice('routeId','University and programme',options.map(r=>[r.id,`${r.i.name} · ${programmeName(r.p,lang)} · ${r.name}`])),
+    ()=>choice('grade','What grade are you in now?',[7,8,9,10,11].map(n=>[n,`Grade ${n}`]))+
+      choice('intake','Planned entry year',Array.from({length:Math.max(0,2051-min)},(_,i)=>[min+i,min+i])),
+    ()=>choice('english','English preparation',readiness)+choice('exams','Exam or portfolio preparation',readiness)+choice('documents','School documents',readiness),
+    ()=>choice('funding','How will you pay for your studies?',[['aid','I will look for scholarships'],['budget','I will plan a budget'],['unsure','Not sure yet']])
+  ];
+  return `<div class="page-body narrow plan-page"><form id="plan-form" class="fit-form">
+    <p>My Admission Plan · ${plan.step+1} / ${planSteps.length}</p>
+    <progress aria-label="Question progress" value="${plan.step+1}" max="${planSteps.length}"></progress>
+    <h1 id="plan-question" tabindex="-1">${planSteps[plan.step]}</h1>
+    <div class="fit-fields">${fields[plan.step]()}</div>
+    <p>Your answers stay in this browser.</p>
+    <div class="fit-actions">${plan.step?'<button type="button" class="secondary" data-action="plan-back">Back</button>':''}
+    <button type="submit" class="primary" ${planStepReady(plan,route,today)?'':'disabled'}>${plan.step===3?'Build my plan':'Continue'}</button></div>
+  </form></div>`;
+}

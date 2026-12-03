@@ -1091,3 +1091,10 @@ dialog[open] { animation: sheet-in .5s var(--spring) both; }
 .suggest-text strong { font-size: 15px; font-weight: 600; letter-spacing: -.01em; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .suggest-text small { font-size: 13px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 @media (prefers-reduced-motion: reduce) { .search-suggest { animation: none; } }
+
+.plan-timeline { list-style: none; padding-left: 0; display: grid; gap: 12px; margin: 24px 0; }
+.plan-timeline > li, .plan-section { padding: clamp(16px, 4vw, 26px); border-radius: 18px; background: var(--paper); border: 1px solid var(--line); }
+.plan-section { margin-block: 12px; }
+.plan-timeline h2, .plan-section h2 { font-size: 1.35rem; }
+.plan-section summary { cursor: pointer; font-weight: 600; }
+.plan-page select { max-width: 100%; }

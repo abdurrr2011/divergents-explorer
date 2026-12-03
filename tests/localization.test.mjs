@@ -171,3 +171,20 @@ for(const lang of ['en','ru','kk'])test(`${lang}: Fit Finder completes the quest
   app.click('[data-action="fit-back"]');
   assert.ok(app.query('[data-action="fit-next"]'));
 });
+
+for(const lang of ['en','ru','kk'])test(`${lang}: admission plan opens a route, requires answers and renders a saved timeline`,async()=>{
+  const app=await mount(lang);
+  const next=()=>app.query('#plan-form').dispatchEvent(new app.window.Event('submit',{bubbles:true,cancelable:true}));
+  app.click('[data-page="plan"]');
+  next();
+  assert.ok(app.query('[name="routeId"]'));
+  app.change('[name="routeId"]','nu-cs-nuet');next();
+  app.change('[name="grade"]','8');
+  app.change('[name="intake"]',app.query('[name="intake"] option:nth-child(2)').value);next();
+  for(const field of ['english','exams','documents'])app.change(`[name="${field}"]`,'start');
+  next();
+  app.change('[name="funding"]','aid');next();
+  assert.equal(app.query('.plan-timeline').children.length,4);
+  assert.equal(JSON.parse(app.stored.get('divergents.admissionPlan')).step,4);
+  if(lang!=='en')assertLocalized(app.window.document,`${lang} admission plan`);
+});

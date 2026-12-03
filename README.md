@@ -27,6 +27,8 @@ A multilingual college and university explorer for students in Kazakhstan, devel
 
 The code includes optional account sync and an admin panel. Account mode is disabled in the public build. A browser-only demo mode is available for local testing; see [docs/ACCOUNTS.md](docs/ACCOUNTS.md) to connect Supabase.
 
+- Open **My Admission Plan** from the navigation or a programme's details. The questionnaire uses your current grade, intended intake, preparation and funding preference to build a timeline. Plans stay in the current browser. The calendar download includes upcoming confirmed dates for the selected route and intake as all-day events.
+
 ## Current coverage
 
 | Catalogue | Records |
@@ -92,7 +94,7 @@ After the first deployment, copy the assigned Vercel URL from the project overvi
 
 ## Quality and maintenance
 
-`npm run check` validates catalogue and photographs, runs 91 automated checks and builds `dist/`. `npm run links` produces a separate source-link report; `npm run coverage` reports programmes and institutions by subject and region. [GitHub Actions](https://github.com/abdurrr2011/divergents-explorer/actions/workflows/check.yml) repeats these checks for pull requests and pushes to main; its run page records the current result.
+`npm run check` validates catalogue and photographs, runs 97 automated checks and builds `dist/`. `npm run links` produces a separate source-link report; `npm run coverage` reports programmes and institutions by subject and region. [GitHub Actions](https://github.com/abdurrr2011/divergents-explorer/actions/workflows/check.yml) repeats these checks for pull requests and pushes to main; its run page records the current result.
 
 Browser visual QA is still pending because supported browser controls were unavailable during development. Editorial questions remain in the validation reports. New data must identify the official source, applicable intake, applicant category and date checked. Read [CONTRIBUTING.md](CONTRIBUTING.md) before editing.
 

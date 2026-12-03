@@ -1,0 +1,43 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {buildAdmissionPlan,initialPlan,planCalendar,planStepReady,schoolFinishYear} from '../src/admission-plan.mjs';
+
+const today='2026-12-03';
+const route={entryAfter:11,tests:{ENGLISH:{status:'required'},UNT:{status:'required'}},
+  deadlines:[
+    {id:'real',cycle:'2030/31',status:'confirmed',date:'2029-11-15'},
+    {id:'old',cycle:'2029/30',status:'confirmed',date:'2028-11-15'},
+    {id:'past',cycle:'2030/31',status:'confirmed',date:'2026-11-01'},
+    {id:'historical',cycle:'2030/31',status:'historical',date:'2029-11-01'}
+  ]};
+
+test('plan spans actual school years and excludes historical, expired and different intake deadlines',()=>{
+  const answers={...initialPlan('8'),step:1,intake:'2030',english:'ready',exams:'start',funding:'aid'};
+  assert.equal(schoolFinishYear(today,'8',11),2030);
+  assert.equal(planStepReady({...answers,intake:'2029'},route,today),false);
+  assert.equal(planStepReady(answers,route,today),true);
+  const result=buildAdmissionPlan(route,answers,today);
+  assert.deepEqual(result.blocks.map(x=>[x.grade,x.year]),[[8,2027],[9,2028],[10,2029],[11,2030]]);
+  assert.match(result.blocks[0].tasks.join(' '),/English evidence/);
+  assert.match(result.blocks[2].tasks.join(' '),/scholarships/);
+  assert.deepEqual(result.deadlines.map(d=>d.id),['real']);
+  assert.equal(result.closed,1);
+});
+
+test('later intake keeps school preparation and adds a separate application period',()=>{
+  const result=buildAdmissionPlan(route,{...initialPlan('11'),intake:'2028'},today);
+  assert.equal(result.blocks[0].grade,11);
+  assert.match(result.blocks[0].tasks.join(' '),/diploma/);
+  assert.equal(result.blocks[1].grade,null);
+  assert.match(result.blocks[1].tasks.join(' '),/Submit/);
+  assert.equal(result.deadlines.length,0);
+});
+
+test('calendar uses date-only events and escapes and folds translated text',()=>{
+  const file=planCalendar([route.deadlines[0]],{stamp:'20261203T000000Z',
+    label:()=>('Поступление, программа; курс '.repeat(8)),description:()=> 'First\nSecond'});
+  assert.match(file,/DTSTART;VALUE=DATE:20291115/);
+  assert.match(file,/DESCRIPTION:First\\nSecond/);
+  assert.ok(file.split('\r\n').every(line=>Buffer.byteLength(line)<=75));
+  assert.match(file.replaceAll('\r\n ',''),/Поступление\\, программа\\;/);
+});
