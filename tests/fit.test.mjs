@@ -40,6 +40,30 @@ test('budget comparison keeps currencies and academic periods separate and does 
   assert.equal(findUniversityFits(rs,{...options,currency:'XTS'}).matches[0].cost,'uncompared');
 });
 
+test('a narrow Data Science search keeps exact matches and fills the list with distinct institutions elsewhere',()=>{
+  const {matches, institutionCount, alternatives}=fit({
+    subject:'topic-data',regions:['North America'],language:'English',stage:'11',pathway:'direct'
+  });
+  assert.equal(institutionCount,2);
+  assert.equal(matches.length,2);
+  assert.ok(matches.every(match=>match.region==='North America'));
+  assert.equal(alternatives.length,7);
+  assert.ok(alternatives.every(({route,region,reason})=>reason==='otherRegions'&&region!=='North America'&&
+    route.p.languages.includes('English')&&route.entryAfter===11&&route.pathway==='direct'&&subjectMatches(route.p,'topic-data')));
+  assert.equal(new Set([...matches,...alternatives].map(match=>match.route.i.id)).size,9);
+  assert.equal(fit({subject:'topic-data',language:'English',stage:'11',pathway:'direct'}).alternatives.length,0);
+});
+
+test('related subjects are labeled and keep the selected entry and language requirements',()=>{
+  const preferences={subject:'topic-databases',language:'English',stage:'11',pathway:'direct'};
+  const {matches,alternatives}=fit(preferences);
+  assert.equal(matches.length,0);
+  assert.equal(alternatives.length,9);
+  assert.ok(alternatives.every(({route,reason})=>reason==='relatedSubjects'&&
+    route.p.languages.includes('English')&&route.entryAfter===11&&route.pathway==='direct'&&subjectMatches(route.p,'it')));
+  assert.equal(fit({...preferences,stage:'9'}).alternatives.length,0);
+});
+
 test('ordered priorities stop at five and can be removed and re-added',async()=>{
   const {togglePriority}=await import('../src/fit-priorities.mjs');
   const first=['research','projects','placements','campus','cost'];

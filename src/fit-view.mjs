@@ -91,18 +91,20 @@ function questions(step, options) {
 }
 
 function results(state, {routes, routeCard, btn, escape: e}) {
-  const {matches, institutionCount} = findUniversityFits(routes, state.answers);
+  const {matches, institutionCount, alternatives} = findUniversityFits(routes, state.answers);
   const {subject, regions, language, priorities, campus, funding, budget} = state.answers;
   const groups = {};
   for (const match of matches) (groups[match.group] ??= []).push(match);
   const note = match => {
     const reasons = [
-      subject && 'Offers your chosen subject.',
+      match.reason === 'otherRegions' && 'Your subject in another region.',
+      match.reason === 'relatedSubjects' && 'A related subject.',
+      subject && !match.reason && 'Offers your chosen subject.',
       match.learningFits && 'Documents your preferred learning opportunity.',
       match.campusFits && 'Matches your preferred campus setting.',
       match.aidFits && 'Lists an award with the coverage you prefer.',
       language && 'Lists your preferred teaching language.',
-      regions.length && 'In a region you selected.'
+      regions.length && match.reason !== 'otherRegions' && 'In a region you selected.'
     ].filter(Boolean).slice(0,3);
     const budgetNote = {
       above: 'Estimated annual tuition alone exceeds your budget.',
@@ -120,17 +122,19 @@ function results(state, {routes, routeCard, btn, escape: e}) {
       ${match.learningFits ? `<p>${e(match.route.p.practical)}</p>` : ''}
       ${match.campusFact ? `<p>${e(match.campusFact.note)} <a href="${e(match.campusFact.url)}" target="_blank" rel="noopener noreferrer">Campus source ↗</a></p>` : campus && priorities.includes('campus') ? '<p>Campus setting to confirm.</p>' : ''}
       <p><strong>Check first:</strong> ${e(match.route.nextAction)}</p>
+      ${btn('plan-route','Plan for this programme','secondary',`data-id="${e(match.route.id)}"`)}
     </div>`;
   };
   return `<div class="page-body fit-results"><div class="fit-result-head"><div class="fit-head-copy"><h1>Your university fits</h1>
-    <p>Explore the programme, costs and admission conditions for each option.</p></div>
-    <aside class="fit-summary">${matches.length ? `<p class="fit-count"><strong>${matches.length} / ${institutionCount}</strong><span>Matching institutions</span></p>` : ''}
+    <p>Compare your options, then pick a programme to build your admission plan.</p></div>
+    <aside class="fit-summary"><p class="fit-count"><strong>${matches.length === institutionCount ? institutionCount : `${matches.length} / ${institutionCount}`}</strong><span>Matching institutions</span></p>
     ${priorities.some(key=>['size','climate','life'].includes(key)) ? `<p class="fit-check">Check separately: ${priorityCards.filter(([id])=>priorities.includes(id)&&['size','climate','life'].includes(id)).map(([, ,title])=>title).join(' · ')}</p>` : ''}
     <div class="fit-summary-actions">${btn('fit-edit','Edit answers','secondary')} ${btn('fit-reset','Start over','text-btn')}</div></aside>
     </div>${matches.length ? Object.keys(groupTitles).filter(key => groups[key]?.length).map(key =>
-      `<section class="fit-group"><h2>${groupTitles[key]}</h2><div class="results">${groups[key].map(match => routeCard(match.route, note(match))).join('')}</div></section>`).join('') +
-      '<p class="fit-result-tip">Save two or three options, then compare costs, tests and deadlines.</p>' :
-      '<div class="empty"><h2>No matches for these choices yet</h2><p>Try a broader subject, another region, or any teaching language. Check that the entry pathway and school stage go together.</p></div>'}</div>`;
+      `<section class="fit-group"><h2>${groupTitles[key]}</h2><div class="results">${groups[key].map(match => routeCard(match.route, note(match))).join('')}</div></section>`).join('') :
+      '<div class="empty"><h2>No matches for these choices yet</h2><p>Try a broader subject, another region, or any teaching language. Check that the entry pathway and school stage go together.</p></div>'}
+    ${alternatives.length ? `<section class="fit-group fit-alternatives"><h2>More options to consider</h2><div class="results">${alternatives.map(match => routeCard(match.route, note(match))).join('')}</div></section>` : ''}
+    ${matches.length || alternatives.length ? '<p class="fit-result-tip">Save two or three options, then compare costs, tests and deadlines.</p>' : ''}</div>`;
 }
 
 export function fitPage(state, options) {
@@ -141,7 +145,7 @@ export function fitPage(state, options) {
     <p class="hero-subtitle">Find programmes that fit your interests, budget and way of learning.</p>
     ${btn('fit-next','Start the fit finder','primary')}
     <p class="fit-privacy">Five quick steps. Your answers stay in this tab.</p><ol class="fit-steps">${titles.map(title => `<li>${title}</li>`).join('')}</ol>
-    <p class="fit-outcome">You get up to nine matching institutions, grouped by your answers.</p></div></section>`;
+    <p class="fit-outcome">See up to nine institutions based on your answers.</p></div></section>`;
   return `<div class="page-body narrow"><form id="fit-form" class="fit-form">
     <p class="fit-step">Step ${step + 1} / ${titles.length}</p>
     <progress aria-label="Question progress" value="${step + 1}" max="${titles.length}"></progress>

@@ -1,6 +1,7 @@
 import {convertBudget} from './fit-budget.mjs';
 import {fitCampuses} from './fit-campus.mjs';
 import {countryCode, countryInRegion, countryRegions} from './destinations.mjs';
+import {interestById} from './interests.mjs';
 import {subjectMatches} from './subjects.mjs';
 
 // Each tag is backed by the programme's existing practical-study evidence.
@@ -62,15 +63,22 @@ function evaluate(route, preferences) {
   };
 }
 
-export function findUniversityFits(routes, preferences) {
+const maxResults = 9;
+const minExactResults = 6;
+
+function rankInstitutions(routes, preferences, excluded = new Set()) {
   const ranked = routes.map(route => evaluate(route, preferences)).filter(Boolean)
     .sort((a,b) => b.score - a.score || a.route.id.localeCompare(b.route.id));
-  const seen = new Set();
-  const unique = ranked.filter(({route}) => {
+  const seen = new Set(excluded);
+  return ranked.filter(({route}) => {
     if (seen.has(route.i.id)) return false;
     seen.add(route.i.id);
     return true;
   });
+}
+
+export function findUniversityFits(routes, preferences) {
+  const unique = rankInstitutions(routes, preferences);
 
   const picks = [];
   const picked = new Set();
@@ -91,12 +99,31 @@ export function findUniversityFits(routes, preferences) {
     }
   }
   for (const item of unique) {
-    if (picks.length === 9) break;
+    if (picks.length === maxResults) break;
     if (!picked.has(item.route.i.id)) add(item);
   }
   picks.sort((a,b) => b.score - a.score || a.route.id.localeCompare(b.route.id));
+
+  const alternatives = [];
+  if (unique.length < minExactResults) {
+    const parentSubject = interestById(preferences.subject)?.parentId;
+    // Broaden one answer at a time. Keep teaching language, entry stage and pathway.
+    const broaderSearches = [
+      ...(preferences.regions.length ? [['otherRegions', {...preferences, regions: []}]] : []),
+      ...(parentSubject ? [['relatedSubjects', {...preferences, subject: parentSubject}]] : [])
+    ];
+    for (const [reason, broaderPreferences] of broaderSearches) {
+      const remaining = maxResults - picks.length - alternatives.length;
+      if (!remaining) break;
+      for (const item of rankInstitutions(routes, broaderPreferences, picked).slice(0, remaining)) {
+        picked.add(item.route.i.id);
+        alternatives.push({...item, reason});
+      }
+    }
+  }
   return {
     institutionCount: unique.length,
+    alternatives,
     matches: picks.map((item, index) => ({
       ...item,
       group: (item.cost === 'above' && !item.aidFits) ? 'explore' :

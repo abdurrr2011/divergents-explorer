@@ -15,7 +15,8 @@ A multilingual college and university explorer for students in Kazakhstan, devel
 
 ## What students can do
 
-- Open [Global University Fit Finder](https://divergents-university-college-explorer.surecarrot2.chatgpt.site/#fit) for a five-step questionnaire. Results group up to nine institutions by the student's answers and use the same admissions routes, sources, shortlist and comparison as Explore. Answers stay in the open tab. Budget cards use a dated exchange-rate snapshot and allow a custom amount. Students can rank up to five priorities, and results indicate preferences that still need research.
+- Open [Global University Fit Finder](https://dls-earlybird.vercel.app/#fit) for a five-step questionnaire. Results show up to nine institutions. If fewer than six match, a separate section can show the same subject in another region or a related subject. Teaching language, entry stage and admissions pathway still apply. Answers stay in the open tab. Budget cards use a dated exchange-rate snapshot and allow a custom amount.
+- Choose **Plan for this programme** on a Fit Finder result, or open **My Admission Plan** to start with Fit Finder. The planner carries over the selected route, current grade and any budget or funding preference. Confirm the intake and answer the remaining preparation questions to build a timeline. Plans stay in the current browser. The calendar download includes upcoming confirmed dates for the selected route and intake as all-day events.
 
 - Choose your current school grade (7–11) for a suggested next step. Browse college entry after Grade 9 and college or university entry after Grade 11 independently.
 - Use two main filters — Country (region, then country) and Study Subjects — and search by recognisable specialities such as Computer Science, Software Engineering and Data Science in English, Russian and Kazakh.
@@ -26,8 +27,6 @@ A multilingual college and university explorer for students in Kazakhstan, devel
 ## Accounts and admin panel
 
 The code includes optional account sync and an admin panel. Account mode is disabled in the public build. A browser-only demo mode is available for local testing; see [docs/ACCOUNTS.md](docs/ACCOUNTS.md) to connect Supabase.
-
-- Open **My Admission Plan** from the navigation or a programme's details. The questionnaire uses your current grade, intended intake, preparation and funding preference to build a timeline. Plans stay in the current browser. The calendar download includes upcoming confirmed dates for the selected route and intake as all-day events.
 
 ## Current coverage
 
