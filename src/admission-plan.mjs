@@ -1,10 +1,19 @@
 import {deadlineState} from './logic.mjs';
 
-export const planSteps = ['Choose an admission option', 'Your school timeline', 'Your preparation', 'Your funding plan'];
+export const planSteps = ['Your school timeline', 'Your preparation', 'Your funding plan'];
 export const localToday = () => new Intl.DateTimeFormat('en-CA', {timeZone:'Asia/Aqtobe',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 
 export function initialPlan(grade='', routeId='') {
   return {step:0, routeId, grade, schoolDate:'', intake:'', english:'', exams:'', documents:'', funding:''};
+}
+
+export function planFromFit(grade, routeId, {budget, currency, funding}) {
+  return {
+    ...initialPlan(grade, routeId),
+    step:1,
+    funding:funding ? 'aid' : budget !== '' ? 'budget' : funding === '' ? 'unsure' : '',
+    budget:budget === '' ? null : {amount:Number(budget), currency, period:'year'}
+  };
 }
 
 export function schoolFinishYear(today, grade, entryAfter) {
@@ -13,7 +22,6 @@ export function schoolFinishYear(today, grade, entryAfter) {
 
 export function planStepReady(plan, route, today) {
   switch(plan.step) {
-    case 0: return !!route;
     case 1: return !!route && /^[789]$|^1[01]$/.test(plan.grade) &&
       plan.intake !== '' && Number.isInteger(Number(plan.intake)) &&
       Number(plan.intake) >= schoolFinishYear(today, plan.grade, route.entryAfter) && Number(plan.intake) <= 2050;
