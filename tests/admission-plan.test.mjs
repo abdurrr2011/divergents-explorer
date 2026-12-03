@@ -33,6 +33,21 @@ test('later intake keeps school preparation and adds a separate application peri
   assert.equal(result.deadlines.length,0);
 });
 
+test('activities follow the subject, grade and preferences, with verified portfolio requirements handled separately',()=>{
+  const art={...route,p:{field:'Arts & design'},tests:{PORTFOLIO:{status:'required'}}};
+  const answers={...initialPlan('8'),intake:'2030'};
+  const [start,develop,,finish]=buildAdmissionPlan(art,answers,today).blocks;
+  assert.match(start.activities.join(' '),/lists a portfolio requirement/);
+  assert.match(start.activities.join(' '),/Keep sketches/);
+  assert.match(develop.activities.join(' '),/school or local Olympiad/);
+  assert.match(finish.activities.join(' '),/essay, interview or portfolio/);
+  assert.ok(!finish.tasks.some(task=>task.includes('exam route')));
+  const result=buildAdmissionPlan(route,{...initialPlan('11'),intake:'2028',activities:'competitions'},today);
+  assert.match(result.blocks[0].activities.join(' '),/eligibility and registration/);
+  assert.match(result.blocks[1].activities.join(' '),/two or three examples/);
+  assert.doesNotMatch(result.blocks.flatMap(block=>block.activities).join(' '),/portfolio requirement/);
+});
+
 test('calendar uses date-only events and escapes and folds translated text',()=>{
   const file=planCalendar([route.deadlines[0]],{stamp:'20261203T000000Z',
     label:()=>('Поступление, программа; курс '.repeat(8)),description:()=> 'First\nSecond'});

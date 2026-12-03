@@ -216,12 +216,32 @@ for(const lang of ['en','ru','kk'])test(`${lang}: admission plan starts with Fit
   if(lang!=='en')assertLocalized(app.window.document,`${lang} admission plan timeline question`);
   app.change('[name="intake"]',app.query('[name="intake"] option:nth-child(2)').value);next();
   for(const field of ['english','exams','documents'])app.change(`[name="${field}"]`,'start');
+  app.change('[name="activities"]','competitions');
+  if(lang!=='en')assertLocalized(app.window.document,`${lang} activity choices`);
   next();
   assert.equal(app.query('.plan-timeline').children.length,4);
   const storedPlan=JSON.parse(app.stored.get('divergents.admissionPlan'));
   assert.equal(storedPlan.step,4);
   assert.equal(storedPlan.funding,'aid');
   assert.equal(storedPlan.budget.currency,'KZT');
+  assert.equal(storedPlan.activities,'competitions');
+  assert.ok(app.query('.plan-timeline').textContent.includes(translateText('Ask a teacher about a school or local Olympiad. Try a few past problems before deciding whether to join.',lang)));
   assert.ok(app.query('.plan-timeline').textContent.includes(translateText('Check scholarships, eligibility and separate application dates.',lang)));
   if(lang!=='en')assertLocalized(app.window.document,`${lang} admission plan`);
+});
+
+test('theme override survives reload and language changes and switches back',async()=>{
+  let app=await mount('ru');
+  const selector='.theme-toggle';
+  assert.equal(app.window.document.documentElement.dataset.theme,'light');
+  app.click(selector);
+  assert.equal(app.window.document.documentElement.dataset.theme,'dark');
+  assert.equal(app.query(selector).getAttribute('aria-pressed'),'true');
+  app=await mount('ru',undefined,Object.fromEntries(app.stored));
+  assert.equal(app.window.document.documentElement.dataset.theme,'dark');
+  app.change('#lang','kk');
+  assert.equal(app.query(selector).getAttribute('aria-label'),'Қараңғы тақырып');
+  app.click(selector);
+  assert.equal(app.window.document.documentElement.dataset.theme,'light');
+  assert.equal(JSON.parse(app.stored.get('divergents.theme')),'light');
 });
