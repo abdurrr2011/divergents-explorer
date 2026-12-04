@@ -6,15 +6,15 @@
 | --- | --- |
 | Source repository | Public, authorised by the owner |
 | Hosted application | Public catalogue; account features disabled |
-| Catalogue | 65 institutions, 110 programmes, 116 admission routes |
-| Evidence | 277 source records; individual cycles and verification limits retained |
+| Catalogue | 79 institutions, 163 programmes, 169 admission routes (including 22 after-grade-9 routes) |
+| Evidence | 334 source records; individual cycles and verification limits retained |
 | Languages | English, Russian, Kazakh |
-| Subject navigation | 40 focused specialities in 12 broad groups |
+| Subject navigation | 42 focused specialities in 12 broad groups |
 | Destination navigation | Country panel: main regions, then their countries; Kazakhstan shortcut |
-| Photographs | 33 of 65 institutions covered; batch-1 to batch-3 institutions (Nov 2026) show a placeholder until cleared photos are added |
-| Automated verification | 90 logic/DOM checks, catalogue/photo validation and static build |
+| Photographs | 73 of 79 institutions covered (3.80 MB total, resized for web); 6 Kazakhstan colleges added in Dec 2026 show a neutral placeholder until cleared photos are added |
+| Automated verification | 107 logic/DOM checks, catalogue/photo validation and static build |
 | Remote CI | Runs on pull requests and main; see the current Actions result |
-| Browser visual verification | Pending: supported controls unavailable during development |
+| Browser visual verification | Passed in headless Chromium across 390, 768 and 1440 px, light/dark themes and all three languages (Dec 2026); school-side device/keyboard review still needed before rollout |
 | Data review | School-appointed teacher/counsellor still needed |
 
 ## Open work
