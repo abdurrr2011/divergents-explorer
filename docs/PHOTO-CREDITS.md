@@ -2,7 +2,7 @@
 
 33 institution photo records, stored locally under public/media/campuses. 29 records use verified Commons free licences/public-domain assets. Four institution records have unspecified reuse terms (NU, Astana IT University, Astana IT College, Oskemen college); review or replace them before an expanded audience/public rollout. No permission grant is implied by the catalogue request. AITU and its college intentionally share the verified EXPO campus photo. Sheffield is explicitly labelled a partner University campus view, not the International College building.
 
-The original downloaded image bytes are retained; CSS crops display frames. Exact source, image URL, check date, captions, alt, size and licence metadata are version controlled in src/campus-photos.mjs. Photographer names/licence identifiers stay canonical. These images illustrate campuses; they do not establish programme eligibility, facilities, current access or admission facts.
+Since 4 December 2026 the downloaded images are resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) to keep the site light (all photos together: 3.8 MB instead of 13.1 MB). Nothing else is changed; CSS crops display frames. Each record keeps its byte count and SHA-256 hash, and `npm run validate:photos` checks both. Exact source, image URL, check date, captions, alt, size and licence metadata are version controlled in src/campus-photos.mjs. Photographer names/licence identifiers stay canonical. These images illustrate campuses; they do not establish programme eligibility, facilities, current access or admission facts.
 
 | Institution | Photograph | Credit | Licence / status | Source |
 | --- | --- | --- | --- | --- |

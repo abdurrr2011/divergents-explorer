@@ -23,9 +23,11 @@ export const photoRecords = [
     "artistUrl": "https://www.flickr.com/people/110501613@N04/",
     "visuallyInspected": true,
     "src": "media/campuses/inst-berea.jpg",
-    "width": 960,
-    "height": 638,
-    "bytes": 215064
+    "width": 720,
+    "height": 479,
+    "bytes": 60024,
+    "sha256": "19d4f464b723dba75e6515fd642cfe6e515937f87fb8c0a23abdcb10a372a67b",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "inst-smc",
@@ -50,9 +52,11 @@ export const photoRecords = [
     "artistUrl": "https://commons.wikimedia.org/wiki/User:Mrgates",
     "visuallyInspected": true,
     "src": "media/campuses/inst-smc.jpg",
-    "width": 960,
-    "height": 720,
-    "bytes": 279042
+    "width": 720,
+    "height": 540,
+    "bytes": 82016,
+    "sha256": "2502691ea8d83fea0a696e93bd88209b86dd49029fa771084274addf52c2e086",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "inst-aalto",
@@ -77,9 +81,11 @@ export const photoRecords = [
     "artistUrl": "https://commons.wikimedia.org/wiki/User:JIP",
     "visuallyInspected": true,
     "src": "media/campuses/inst-aalto.jpg",
-    "width": 960,
-    "height": 720,
-    "bytes": 121842
+    "width": 720,
+    "height": 540,
+    "bytes": 31063,
+    "sha256": "0310ed26e3200cf29fccc0d1002c429a0ce62cfee8f072e5fb3610b7d90877b2",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "ex-inst-tum",
@@ -104,9 +110,11 @@ export const photoRecords = [
     "artistUrl": "https://commons.wikimedia.org/wiki/User:Renardo_la_vulpo",
     "visuallyInspected": true,
     "src": "media/campuses/ex-inst-tum.jpg",
-    "width": 960,
-    "height": 655,
-    "bytes": 150725
+    "width": 720,
+    "height": 491,
+    "bytes": 44612,
+    "sha256": "254f65088f2b6ebd42938d490946d827199224b1ef3a5c5e1e9ed4df5804fb0b",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "ex-inst-bologna",
@@ -131,9 +139,11 @@ export const photoRecords = [
     "artistUrl": "https://commons.wikimedia.org/wiki/User:Phyrexian",
     "visuallyInspected": true,
     "src": "media/campuses/ex-inst-bologna.jpg",
-    "width": 960,
-    "height": 684,
-    "bytes": 248568
+    "width": 720,
+    "height": 513,
+    "bytes": 71140,
+    "sha256": "ef91715d2187a7aa17e321890894869e5b6de44590ac220071b1e6dea7d5bc7e",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "ex-inst-sciencespo",
@@ -158,9 +168,11 @@ export const photoRecords = [
     "artistUrl": "https://commons.wikimedia.org/wiki/User:ChapsalImagina",
     "visuallyInspected": true,
     "src": "media/campuses/ex-inst-sciencespo.jpg",
-    "width": 960,
-    "height": 716,
-    "bytes": 139348
+    "width": 720,
+    "height": 537,
+    "bytes": 42294,
+    "sha256": "4b0aba73b2c75d327f7ebedaaabbf53a9b6bbac85a723ec13a766118dc722251",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "ex-inst-twente",
@@ -185,9 +197,11 @@ export const photoRecords = [
     "artistUrl": "https://commons.wikimedia.org/wiki/User:Jessicajoins",
     "visuallyInspected": true,
     "src": "media/campuses/ex-inst-twente.jpg",
-    "width": 960,
-    "height": 540,
-    "bytes": 209526
+    "width": 720,
+    "height": 405,
+    "bytes": 52404,
+    "sha256": "068de6263cdd20c0f287ed55eccc9e0370f45b01b47769b87438ee3b8a3dfd64",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "ex-inst-manitoba",
@@ -212,9 +226,11 @@ export const photoRecords = [
     "artistUrl": "https://commons.wikimedia.org/wiki/User:Ovahlordx",
     "visuallyInspected": true,
     "src": "media/campuses/ex-inst-manitoba.jpg",
-    "width": 960,
-    "height": 720,
-    "bytes": 200851
+    "width": 720,
+    "height": 540,
+    "bytes": 49620,
+    "sha256": "66f6f35bc26948c7c2133dfb3dac78b3af7d68872edf24ac48da199b8ec449d5",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "ex-inst-asu",
@@ -240,9 +256,11 @@ export const photoRecords = [
     "visuallyInspected": true,
     "needsContextCaption": true,
     "src": "media/campuses/ex-inst-asu.jpg",
-    "width": 960,
-    "height": 558,
-    "bytes": 188539
+    "width": 720,
+    "height": 419,
+    "bytes": 54074,
+    "sha256": "9fe6a034e389224c879ecc7534e4890a247582de299204f4ad9eb75447d0ecf0",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "extra-unbc",
@@ -267,9 +285,11 @@ export const photoRecords = [
     "artistUrl": "https://commons.wikimedia.org/wiki/User:Thegrammarguy",
     "visuallyInspected": true,
     "src": "media/campuses/extra-unbc.jpg",
-    "width": 960,
-    "height": 689,
-    "bytes": 202498
+    "width": 720,
+    "height": 517,
+    "bytes": 60868,
+    "sha256": "47e7b02f15c474a8fbef166b78922df222073f6d0fa437d5c302c29fed0b303b",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "inst-sheffield-ic",
@@ -295,9 +315,11 @@ export const photoRecords = [
     "artistUrl": "https://commons.wikimedia.org/wiki/User:Rossi101",
     "visuallyInspected": true,
     "src": "media/campuses/inst-sheffield-ic.jpg",
-    "width": 960,
-    "height": 640,
-    "bytes": 185380
+    "width": 720,
+    "height": 480,
+    "bytes": 51015,
+    "sha256": "3a6d0bb7db00e7fed8b837ef9bf0c53812febcb147a618d339963a23adf8d6fd",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "aw-i-kaist",
@@ -330,9 +352,11 @@ export const photoRecords = [
     "sourceOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/KAIST_Main_entrance.jpg",
     "photoDate": "2017-10-23 17:05:01",
     "src": "media/campuses/aw-i-kaist.jpg",
-    "width": 960,
-    "height": 720,
-    "bytes": 124647
+    "width": 720,
+    "height": 540,
+    "bytes": 29985,
+    "sha256": "34da1c91715ed97ffcfc27ecb8884afa69f9f9c9d4014182f8fa8d882f25d45b",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "aw-i-hkust",
@@ -365,9 +389,11 @@ export const photoRecords = [
     "sourceOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/HKUST_campus_view_looking_from_above.jpg",
     "photoDate": "2011-08-18",
     "src": "media/campuses/aw-i-hkust.jpg",
-    "width": 960,
-    "height": 640,
-    "bytes": 225374
+    "width": 720,
+    "height": 480,
+    "bytes": 60835,
+    "sha256": "e4dc17ad21a0722834149535198df27431f18f68b56c57df55c07fd81f8ccf89",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "aw-i-melb",
@@ -400,9 +426,11 @@ export const photoRecords = [
     "sourceOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Unimelb_main_entrance.jpg",
     "photoDate": "2019-09-23 06:37:35",
     "src": "media/campuses/aw-i-melb.jpg",
-    "width": 960,
-    "height": 720,
-    "bytes": 345116
+    "width": 720,
+    "height": 540,
+    "bytes": 97577,
+    "sha256": "24fa6867932f59f0ee964cc1c214933f816ba7ce87b44c668769b0ca6ec7c538",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "aw-i-uct",
@@ -435,9 +463,11 @@ export const photoRecords = [
     "sourceOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Aerial_view_of_the_University_of_Cape_Town_Upper_and_Middle_Campuses.jpg",
     "photoDate": "2010-08-23 06:16:49",
     "src": "media/campuses/aw-i-uct.jpg",
-    "width": 960,
-    "height": 638,
-    "bytes": 252521
+    "width": 720,
+    "height": 479,
+    "bytes": 67598,
+    "sha256": "8d18e3e37c263c3ae3c7471d308e0ad75c529e015f434f581d49b5bc01d67cdb",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "aw-i-uba",
@@ -470,9 +500,11 @@ export const photoRecords = [
     "sourceOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Facultad_de_Arquitectura%2C_Dise%C3%B1o_y_Urbanismo_%28fachada_y_escalinata%29.jpg",
     "photoDate": "2010-10-07",
     "src": "media/campuses/aw-i-uba.jpg",
-    "width": 960,
-    "height": 706,
-    "bytes": 309456
+    "width": 720,
+    "height": 530,
+    "bytes": 89574,
+    "sha256": "f008012049ea2841b45c17bd43bc71e48f254a8744ddf4c5fb6bdcceffc352a7",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "exp-aw-i-apu",
@@ -505,9 +537,11 @@ export const photoRecords = [
     "sourceOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Ritsumeikan_APU.jpg",
     "photoDate": "2017-03-12 16:19:48",
     "src": "media/campuses/exp-aw-i-apu.jpg",
-    "width": 960,
-    "height": 540,
-    "bytes": 148089
+    "width": 720,
+    "height": 405,
+    "bytes": 40639,
+    "sha256": "f728a32801d9060aed9fc42515ff582c362e02c7e99d8d28275f6f5e47392de3",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "exp-aw-i-unnc",
@@ -540,9 +574,11 @@ export const photoRecords = [
     "sourceOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/20230912_Ningbo_Nottingham_Daxue.jpg",
     "photoDate": "2023-09-12 12:38:18",
     "src": "media/campuses/exp-aw-i-unnc.jpg",
-    "width": 960,
-    "height": 720,
-    "bytes": 170964
+    "width": 720,
+    "height": 540,
+    "bytes": 47503,
+    "sha256": "7011b71127141cf36f74a9135e54d7c8a137303e4537ced295d3fddd705da1fd",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "exp-aw-i-ntu",
@@ -575,9 +611,11 @@ export const photoRecords = [
     "sourceOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Chinese_Heritage_Centre%2C_October_2025.jpg",
     "photoDate": "31 October 2025 (according to Exif data)",
     "src": "media/campuses/exp-aw-i-ntu.jpg",
-    "width": 960,
-    "height": 540,
-    "bytes": 163548
+    "width": 720,
+    "height": 405,
+    "bytes": 44469,
+    "sha256": "7b482b0255fd4e5055842e0019bfa29013f4505adceaae0d6f57fdfd2ec06757",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "exp-aw-i-metu",
@@ -610,9 +648,11 @@ export const photoRecords = [
     "sourceOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/MiddleEastTechnicalUniversityTreeOfScience800x512.jpg",
     "photoDate": "11 October 2005 (original upload date)",
     "src": "media/campuses/exp-aw-i-metu.jpg",
-    "width": 800,
-    "height": 512,
-    "bytes": 113354
+    "width": 720,
+    "height": 461,
+    "bytes": 39701,
+    "sha256": "dd695d5a8c3dcadbb83c21826bacaa3f6cb19a6f692429d2f3077ce052991399",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "exp-aw-i-monash",
@@ -645,9 +685,11 @@ export const photoRecords = [
     "sourceOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Monash_University_Malaysia_%28221208%29_01.jpg",
     "photoDate": "2022-12-08 14:14:24",
     "src": "media/campuses/exp-aw-i-monash.jpg",
-    "width": 960,
-    "height": 720,
-    "bytes": 189931
+    "width": 720,
+    "height": 540,
+    "bytes": 52232,
+    "sha256": "eb6fcc4617511ada904d17e0248655954fd44b6a9f7d225d5b807844cfb15fb0",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "exp-aw-i-waikato",
@@ -680,9 +722,11 @@ export const photoRecords = [
     "sourceOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/University_of_Waikato_village_green.jpg",
     "photoDate": "2009-05-01",
     "src": "media/campuses/exp-aw-i-waikato.jpg",
-    "width": 960,
-    "height": 628,
-    "bytes": 189804
+    "width": 720,
+    "height": 471,
+    "bytes": 45451,
+    "sha256": "5acb28a1043c60c45e00ae685b8744d8036e834ce1b4bbf025c01db5b1e90132",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "extra-taylor",
@@ -715,9 +759,11 @@ export const photoRecords = [
     "sourceOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Taylor%27s_Lakeside_Campus%2C_Subang_Jaya%2C_Malaysia.jpg",
     "photoDate": "2022-03-05",
     "src": "media/campuses/extra-taylor.jpg",
-    "width": 960,
-    "height": 541,
-    "bytes": 222732
+    "width": 720,
+    "height": 406,
+    "bytes": 69691,
+    "sha256": "d738afd55390db1219a17b16133022d9c7bb4d63f383f2e504f4ab3fbc734c99",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "xk-i-sat",
@@ -744,9 +790,11 @@ export const photoRecords = [
       "height": 720
     },
     "src": "media/campuses/xk-i-sat.jpg",
-    "width": 960,
-    "height": 720,
-    "bytes": 195997
+    "width": 720,
+    "height": 540,
+    "bytes": 54979,
+    "sha256": "990b6ef73a9087420e8120516c8491ed57fecf2ae5ba745c1e8d8dd025414967",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "xk-i-med",
@@ -773,9 +821,11 @@ export const photoRecords = [
       "height": 683
     },
     "src": "media/campuses/xk-i-med.jpg",
-    "width": 1024,
-    "height": 683,
-    "bytes": 167580
+    "width": 720,
+    "height": 480,
+    "bytes": 37466,
+    "sha256": "3de9cbe898d1017d52ec59799c31cf019608c33cd2ea3a249c9bd6d2e058521a",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "xk-i-mnu",
@@ -802,9 +852,11 @@ export const photoRecords = [
       "height": 721
     },
     "src": "media/campuses/xk-i-mnu.jpg",
-    "width": 960,
-    "height": 721,
-    "bytes": 231189
+    "width": 720,
+    "height": 541,
+    "bytes": 66621,
+    "sha256": "53a0acb0885df3bdcfba0be8a5aeb56c81705a9a8b903eddbca1ae3cf62749a0",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "xk-i-kimep",
@@ -833,7 +885,9 @@ export const photoRecords = [
     "src": "media/campuses/xk-i-kimep.jpg",
     "width": 600,
     "height": 400,
-    "bytes": 80706
+    "bytes": 39238,
+    "sha256": "48f95e08cd2d6f64799572a79ed6cd6e20d15097c8b05586285f23f706bc7afb",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "xk-i-kaznu",
@@ -860,9 +914,11 @@ export const photoRecords = [
       "height": 799
     },
     "src": "media/campuses/xk-i-kaznu.jpg",
-    "width": 1200,
-    "height": 799,
-    "bytes": 170076
+    "width": 720,
+    "height": 479,
+    "bytes": 53241,
+    "sha256": "b43cfbac7996c02ff439cac3b932b44b560ecb34c27c68a52cf08d3cb96ec2d7",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "xk-i-sdu",
@@ -889,9 +945,11 @@ export const photoRecords = [
       "height": 963
     },
     "src": "media/campuses/xk-i-sdu.jpg",
-    "width": 1280,
-    "height": 963,
-    "bytes": 97653
+    "width": 720,
+    "height": 542,
+    "bytes": 28925,
+    "sha256": "16daaeda37aeec9f62e06db6cfed56ca0cbacc14a4b05efca9c391c718e46aee",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "nu",
@@ -919,9 +977,11 @@ export const photoRecords = [
     },
     "creditRole": "source publisher; photographer not identified",
     "src": "media/campuses/nu.jpg",
-    "width": 1024,
-    "height": 680,
-    "bytes": 113204
+    "width": 720,
+    "height": 478,
+    "bytes": 37017,
+    "sha256": "b8f08ebdb765b5bf92845b470443f1e05e077222314c33a7b1dd168919d7ab86",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "kz-aitu-college",
@@ -949,9 +1009,11 @@ export const photoRecords = [
     },
     "creditRole": "source publisher; photographer not identified",
     "src": "media/campuses/kz-aitu-college.jpg",
-    "width": 800,
-    "height": 533,
-    "bytes": 126340
+    "width": 720,
+    "height": 480,
+    "bytes": 46724,
+    "sha256": "022330a5fbb8a26d23182d70eaaadd75f64595fe910015b490b96c5bb4bfc923",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "kz-aitu",
@@ -979,9 +1041,11 @@ export const photoRecords = [
     },
     "creditRole": "source publisher; photographer not identified",
     "src": "media/campuses/kz-aitu.jpg",
-    "width": 800,
-    "height": 533,
-    "bytes": 126340
+    "width": 720,
+    "height": 480,
+    "bytes": 46724,
+    "sha256": "022330a5fbb8a26d23182d70eaaadd75f64595fe910015b490b96c5bb4bfc923",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "kz-uk-college",
@@ -1009,9 +1073,11 @@ export const photoRecords = [
     },
     "creditRole": "source publisher; photographer not identified",
     "src": "media/campuses/kz-uk-college.jpg",
-    "width": 1280,
-    "height": 853,
-    "bytes": 389132
+    "width": 720,
+    "height": 480,
+    "bytes": 54205,
+    "sha256": "a8acbd64b27a98ccc4f25b2a55ed7f79cb94f084da49be29cd64ef4e9a018511",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b1-i-abai",
@@ -1022,9 +1088,6 @@ export const photoRecords = [
     "licenseUrl": null,
     "checked": "2026-12-02",
     "src": "media/campuses/b1-i-abai.jpg",
-    "width": 960,
-    "height": 720,
-    "bytes": 213333,
     "caption": {
       "en": "Abai Kazakh National Pedagogical University · campus view",
       "ru": "Казахский национальный педагогический университет имени Абая · вид кампуса",
@@ -1037,7 +1100,12 @@ export const photoRecords = [
     },
     "needsContextCaption": false,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 540,
+    "bytes": 64449,
+    "sha256": "ee2196bbcafa57a9b84d97e7f3c4fe1246fb1e97a7b4c4f5d1c2e9609022832a",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b1-i-bilkent",
@@ -1048,9 +1116,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
     "checked": "2026-12-02",
     "src": "media/campuses/b1-i-bilkent.jpg",
-    "width": 960,
-    "height": 606,
-    "bytes": 276435,
     "caption": {
       "en": "Bilkent University · campus view",
       "ru": "Университет Билкент · вид кампуса",
@@ -1063,7 +1128,12 @@ export const photoRecords = [
     },
     "needsContextCaption": false,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 455,
+    "bytes": 86263,
+    "sha256": "47d15c81b7fdd5b28d270a20c0da85cea7784a2e835a6a554c350c5b6533a8c2",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b1-i-debrecen",
@@ -1074,9 +1144,6 @@ export const photoRecords = [
     "licenseUrl": null,
     "checked": "2026-12-02",
     "src": "media/campuses/b1-i-debrecen.jpg",
-    "width": 960,
-    "height": 720,
-    "bytes": 209343,
     "caption": {
       "en": "University of Debrecen · campus view",
       "ru": "Дебреценский университет · вид кампуса",
@@ -1089,7 +1156,12 @@ export const photoRecords = [
     },
     "needsContextCaption": false,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 540,
+    "bytes": 66514,
+    "sha256": "7d8aded7022d532349ff6b52584cc8fc441f243ee1a1a8baefc6682f92ddcc4a",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b1-i-itu",
@@ -1100,9 +1172,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "checked": "2026-12-02",
     "src": "media/campuses/b1-i-itu.jpg",
-    "width": 960,
-    "height": 720,
-    "bytes": 343185,
     "caption": {
       "en": "Istanbul Technical University · campus pond",
       "ru": "Стамбульский технический университет · пруд на территории университета",
@@ -1115,7 +1184,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 540,
+    "bytes": 108087,
+    "sha256": "ed318eb925aa81f7564f6754b4aa5ae77704124f13fac98f5163fc4e317520b7",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b1-i-iuth",
@@ -1126,9 +1200,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "checked": "2026-12-02",
     "src": "media/campuses/b1-i-iuth.jpg",
-    "width": 960,
-    "height": 677,
-    "bytes": 155892,
     "caption": {
       "en": "International University of Tourism and Hospitality · campus view",
       "ru": "Международный университет туризма и гостеприимства · вид кампуса",
@@ -1141,7 +1212,12 @@ export const photoRecords = [
     },
     "needsContextCaption": false,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 508,
+    "bytes": 50646,
+    "sha256": "a2807538cc5c25240f374c555159ead73987a04445eeb481ce6d43b7e8c5d7e1",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b1-i-kaznaru",
@@ -1152,9 +1228,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "checked": "2026-12-02",
     "src": "media/campuses/b1-i-kaznaru.jpg",
-    "width": 960,
-    "height": 960,
-    "bytes": 264159,
     "caption": {
       "en": "Kazakh National Agrarian Research University · campus view",
       "ru": "Казахский национальный аграрный исследовательский университет · вид кампуса",
@@ -1167,7 +1240,12 @@ export const photoRecords = [
     },
     "needsContextCaption": false,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 720,
+    "bytes": 80481,
+    "sha256": "cd1ebcb2f5f469db1a3d618e363ef99db496032ecc5728bcb4511629b0edb835",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b1-i-wur",
@@ -1178,9 +1256,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "checked": "2026-12-02",
     "src": "media/campuses/b1-i-wur.jpg",
-    "width": 960,
-    "height": 640,
-    "bytes": 176491,
     "caption": {
       "en": "Wageningen University & Research · campus view",
       "ru": "Вагенингенский университет и исследовательский центр · вид кампуса",
@@ -1193,7 +1268,12 @@ export const photoRecords = [
     },
     "needsContextCaption": false,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 480,
+    "bytes": 54323,
+    "sha256": "4c860024658942d5f84607940870de111c52e2ce86866dd60ccd5e089f0bcdbe",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b1-i-yonsei",
@@ -1204,9 +1284,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "checked": "2026-12-02",
     "src": "media/campuses/b1-i-yonsei.jpg",
-    "width": 960,
-    "height": 720,
-    "bytes": 206703,
     "caption": {
       "en": "Yonsei University · campus view",
       "ru": "Университет Йонсе · вид кампуса",
@@ -1219,7 +1296,12 @@ export const photoRecords = [
     },
     "needsContextCaption": false,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 540,
+    "bytes": 60085,
+    "sha256": "dab86588daea535919bccd213ab4245bfa51233b1d1550f22eb5045a3f203385",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b1-i-zju",
@@ -1230,9 +1312,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "checked": "2026-12-02",
     "src": "media/campuses/b1-i-zju.jpg",
-    "width": 960,
-    "height": 720,
-    "bytes": 222435,
     "caption": {
       "en": "Zhejiang University · Yuquan campus",
       "ru": "Чжэцзянский университет · кампус Юйцюань",
@@ -1245,7 +1324,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 540,
+    "bytes": 65326,
+    "sha256": "097bb9f2fb2c4883effc1d55b926cb97afecc79ed68efec04f9e61ced62cb8f9",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b2-i-bme",
@@ -1256,9 +1340,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "checked": "2026-12-02",
     "src": "media/campuses/b2-i-bme.jpg",
-    "width": 960,
-    "height": 461,
-    "bytes": 68830,
     "caption": {
       "en": "Budapest University of Technology and Economics · campus view",
       "ru": "Будапештский университет технологии и экономики · вид кампуса",
@@ -1271,7 +1352,12 @@ export const photoRecords = [
     },
     "needsContextCaption": false,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 346,
+    "bytes": 25131,
+    "sha256": "7b7312c4dbeddb29967f1d6d1ee0632796ea3fcd8212124c53b5ec7cd51c1a04",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b2-i-buketov",
@@ -1282,9 +1368,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "checked": "2026-12-02",
     "src": "media/campuses/b2-i-buketov.jpg",
-    "width": 800,
-    "height": 533,
-    "bytes": 91877,
     "caption": {
       "en": "Karaganda Buketov University · campus view",
       "ru": "Карагандинский университет имени Букетова · вид кампуса",
@@ -1297,7 +1380,12 @@ export const photoRecords = [
     },
     "needsContextCaption": false,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 480,
+    "bytes": 41465,
+    "sha256": "10c05d81999a029a461392a37ca2ecc74da5c23cf6a7c50a1cb0c5b8c9edb45b",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b2-i-ctu",
@@ -1308,9 +1396,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "checked": "2026-12-02",
     "src": "media/campuses/b2-i-ctu.jpg",
-    "width": 960,
-    "height": 720,
-    "bytes": 185219,
     "caption": {
       "en": "Czech Technical University in Prague · building on Charles Square",
       "ru": "Чешский технический университет в Праге · корпус на Карловой площади",
@@ -1323,7 +1408,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 540,
+    "bytes": 58669,
+    "sha256": "6c897b1cb81883c496489733823e8c95469aa70b1ba8a4f9368fcd3044690e21",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b2-i-fu",
@@ -1334,9 +1424,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "checked": "2026-12-02",
     "src": "media/campuses/b2-i-fu.jpg",
-    "width": 960,
-    "height": 417,
-    "bytes": 148715,
     "caption": {
       "en": "Freie Universität Berlin · campus view",
       "ru": "Свободный университет Берлина · вид кампуса",
@@ -1349,7 +1436,12 @@ export const photoRecords = [
     },
     "needsContextCaption": false,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 313,
+    "bytes": 49238,
+    "sha256": "7e811c70103b040365150de8b78082a57ae1020cdf514fa6453b05f21e7d3290",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b2-i-kaznai",
@@ -1360,9 +1452,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "checked": "2026-12-02",
     "src": "media/campuses/b2-i-kaznai.jpg",
-    "width": 960,
-    "height": 643,
-    "bytes": 119284,
     "caption": {
       "en": "Temirbek Zhurgenov Kazakh National Academy of Arts · campus view",
       "ru": "Казахская национальная академия искусств имени Темирбека Жургенова · вид кампуса",
@@ -1375,7 +1464,12 @@ export const photoRecords = [
     },
     "needsContextCaption": false,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 482,
+    "bytes": 37274,
+    "sha256": "be6d8a014bf851ab58dc15fdf017c94511d08cede64d67950d8dcb434ee87da3",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b2-i-kbtu",
@@ -1386,9 +1480,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "checked": "2026-12-02",
     "src": "media/campuses/b2-i-kbtu.jpg",
-    "width": 600,
-    "height": 450,
-    "bytes": 43178,
     "caption": {
       "en": "Kazakh-British Technical University · campus view",
       "ru": "Казахстанско-Британский технический университет · вид кампуса",
@@ -1401,7 +1492,12 @@ export const photoRecords = [
     },
     "needsContextCaption": false,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 600,
+    "height": 450,
+    "bytes": 25825,
+    "sha256": "a0a510b7a9dded3dc4a0d7cce8cbf963d815bcc1ccc6d8f93e9ac7fe5c26793b",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b2-i-skku",
@@ -1412,9 +1508,6 @@ export const photoRecords = [
     "licenseUrl": null,
     "checked": "2026-12-02",
     "src": "media/campuses/b2-i-skku.jpg",
-    "width": 960,
-    "height": 720,
-    "bytes": 270553,
     "caption": {
       "en": "Sungkyunkwan University · Suwon campus, Engineering Building 2",
       "ru": "Университет Сонгюнгван · кампус Сувон, инженерный корпус № 2",
@@ -1427,7 +1520,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 540,
+    "bytes": 81532,
+    "sha256": "79bac3ba452c2b56febc146cef45260940b11f7e1bdcc48261bfec72972a92a6",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b3-i-iitu",
@@ -1438,9 +1536,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "checked": "2026-12-02",
     "src": "media/campuses/b3-i-iitu.jpg",
-    "width": 960,
-    "height": 720,
-    "bytes": 196411,
     "caption": {
       "en": "International Information Technology University · campus view",
       "ru": "Международный университет информационных технологий · вид кампуса",
@@ -1453,7 +1548,12 @@ export const photoRecords = [
     },
     "needsContextCaption": false,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 540,
+    "bytes": 61818,
+    "sha256": "8fede8bed95834d1f9d3dc3ea70fee7c7cfa31750f45f60a6c62a022433feaca",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b3-i-inha",
@@ -1464,9 +1564,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "checked": "2026-12-02",
     "src": "media/campuses/b3-i-inha.jpg",
-    "width": 540,
-    "height": 960,
-    "bytes": 68727,
     "caption": {
       "en": "Inha University in Tashkent · entrance hall",
       "ru": "Университет Инха в Ташкенте · входной холл",
@@ -1479,7 +1576,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 540,
+    "height": 960,
+    "bytes": 37282,
+    "sha256": "cd188bc166748ca1d85586278e59e39cd00f5b50da5ff82f7f5c733677ddb0b5",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b3-i-kcons",
@@ -1490,9 +1592,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
     "checked": "2026-12-02",
     "src": "media/campuses/b3-i-kcons.jpg",
-    "width": 960,
-    "height": 640,
-    "bytes": 281342,
     "caption": {
       "en": "Kurmangazy Kazakh National Conservatory · campus view",
       "ru": "Казахская национальная консерватория имени Курмангазы · вид кампуса",
@@ -1505,7 +1604,12 @@ export const photoRecords = [
     },
     "needsContextCaption": false,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 480,
+    "bytes": 87653,
+    "sha256": "2f3897621714e1541b7ea40ba091e241cd1c520a0d6ecf952ee1a61a738356c8",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b3-i-polimi",
@@ -1516,9 +1620,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "checked": "2026-12-02",
     "src": "media/campuses/b3-i-polimi.jpg",
-    "width": 960,
-    "height": 540,
-    "bytes": 143868,
     "caption": {
       "en": "Politecnico di Milano · Leonardo campus entrance",
       "ru": "Миланский политехнический университет · вход в кампус Леонардо",
@@ -1531,7 +1632,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 405,
+    "bytes": 42611,
+    "sha256": "b6d9ca5a0b2701cece513c49c891ece389dfdf389746fc299712e080339c6cb5",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b3-i-taltech",
@@ -1542,9 +1648,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "checked": "2026-12-02",
     "src": "media/campuses/b3-i-taltech.jpg",
-    "width": 960,
-    "height": 640,
-    "bytes": 135534,
     "caption": {
       "en": "Tallinn University of Technology · campus view",
       "ru": "Таллинский технический университет · вид кампуса",
@@ -1557,7 +1660,12 @@ export const photoRecords = [
     },
     "needsContextCaption": false,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 480,
+    "bytes": 42677,
+    "sha256": "c9007b2ba60023d3b4b5a00dff06ec0bb6325116dc72f152def3cbeaad993dcc",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b3-i-wut",
@@ -1568,9 +1676,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
     "checked": "2026-12-02",
     "src": "media/campuses/b3-i-wut.jpg",
-    "width": 960,
-    "height": 691,
-    "bytes": 187951,
     "caption": {
       "en": "Warsaw University of Technology · campus view",
       "ru": "Варшавский политехнический университет · вид кампуса",
@@ -1583,7 +1688,12 @@ export const photoRecords = [
     },
     "needsContextCaption": false,
     "visuallyInspected": true,
-    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue."
+    "notes": "The Commons file page identifies the institution or campus. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 518,
+    "bytes": 59302,
+    "sha256": "7663b0c226fd89f93e933eaa868ae041232dc57bd398e6d0ca11abeea7694933",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b1-i-alt",
@@ -1594,9 +1704,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "checked": "2026-12-02",
     "src": "media/campuses/b1-i-alt.jpg",
-    "width": 960,
-    "height": 640,
-    "bytes": 214744,
     "caption": {
       "en": "ALT University main building, Almaty",
       "ru": "Главный корпус университета АЛТ, Алматы",
@@ -1609,7 +1716,12 @@ export const photoRecords = [
       "en": "ALT University main building, Almaty",
       "ru": "Главный корпус университета АЛТ, Алматы",
       "kk": "АЛТ университетінің бас ғимараты, Алматы"
-    }
+    },
+    "width": 720,
+    "height": 480,
+    "bytes": 69368,
+    "sha256": "153093879295e59d68b1ae6113573189cee5c85621d61a182f725db37e64457f",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b1-i-ablai",
@@ -1620,9 +1732,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "checked": "2026-12-02",
     "src": "media/campuses/almaty-city.jpg",
-    "width": 960,
-    "height": 630,
-    "bytes": 123333,
     "caption": {
       "en": "Almaty city view",
       "ru": "Вид на Алматы",
@@ -1635,7 +1744,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue."
+    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 473,
+    "bytes": 55853,
+    "sha256": "74f497a4bd36327d637efdae13681976ef851cbd1ae98dae645ec5dc9174b3ce",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b2-i-turan",
@@ -1646,9 +1760,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "checked": "2026-12-02",
     "src": "media/campuses/almaty-city.jpg",
-    "width": 960,
-    "height": 630,
-    "bytes": 123333,
     "caption": {
       "en": "Almaty city view",
       "ru": "Вид на Алматы",
@@ -1661,7 +1772,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue."
+    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 473,
+    "bytes": 55853,
+    "sha256": "74f497a4bd36327d637efdae13681976ef851cbd1ae98dae645ec5dc9174b3ce",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b3-i-almau",
@@ -1672,9 +1788,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "checked": "2026-12-02",
     "src": "media/campuses/almaty-city.jpg",
-    "width": 960,
-    "height": 630,
-    "bytes": 123333,
     "caption": {
       "en": "Almaty city view",
       "ru": "Вид на Алматы",
@@ -1687,7 +1800,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue."
+    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 473,
+    "bytes": 55853,
+    "sha256": "74f497a4bd36327d637efdae13681976ef851cbd1ae98dae645ec5dc9174b3ce",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b3-i-knus",
@@ -1698,9 +1816,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "checked": "2026-12-02",
     "src": "media/campuses/almaty-city.jpg",
-    "width": 960,
-    "height": 630,
-    "bytes": 123333,
     "caption": {
       "en": "Almaty city view",
       "ru": "Вид на Алматы",
@@ -1713,7 +1828,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue."
+    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 473,
+    "bytes": 55853,
+    "sha256": "74f497a4bd36327d637efdae13681976ef851cbd1ae98dae645ec5dc9174b3ce",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b2-i-amu",
@@ -1724,9 +1844,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "checked": "2026-12-02",
     "src": "media/campuses/astana-city.jpg",
-    "width": 960,
-    "height": 640,
-    "bytes": 142264,
     "caption": {
       "en": "Astana city view",
       "ru": "Вид на Астану",
@@ -1739,7 +1856,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue."
+    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 480,
+    "bytes": 42867,
+    "sha256": "422d1896d2a8f9e4a0a0d34da79c8fff2abf6b62046096d73bf6d0140364f8ba",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b2-i-seifullin",
@@ -1750,9 +1872,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "checked": "2026-12-02",
     "src": "media/campuses/astana-city.jpg",
-    "width": 960,
-    "height": 640,
-    "bytes": 142264,
     "caption": {
       "en": "Astana city view",
       "ru": "Вид на Астану",
@@ -1765,7 +1884,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue."
+    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 480,
+    "bytes": 42867,
+    "sha256": "422d1896d2a8f9e4a0a0d34da79c8fff2abf6b62046096d73bf6d0140364f8ba",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b3-i-cardiffkz",
@@ -1776,9 +1900,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "checked": "2026-12-02",
     "src": "media/campuses/astana-city.jpg",
-    "width": 960,
-    "height": 640,
-    "bytes": 142264,
     "caption": {
       "en": "Astana city view",
       "ru": "Вид на Астану",
@@ -1791,7 +1912,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue."
+    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 480,
+    "bytes": 42867,
+    "sha256": "422d1896d2a8f9e4a0a0d34da79c8fff2abf6b62046096d73bf6d0140364f8ba",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b3-i-khalifa",
@@ -1802,9 +1928,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "checked": "2026-12-02",
     "src": "media/campuses/abu-dhabi-city.jpg",
-    "width": 960,
-    "height": 720,
-    "bytes": 92725,
     "caption": {
       "en": "Abu Dhabi city view",
       "ru": "Вид на Абу-Даби",
@@ -1817,7 +1940,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue."
+    "notes": "City view used when a licensed campus photo is unavailable. Resized and converted to JPEG for the catalogue.",
+    "width": 720,
+    "height": 540,
+    "bytes": 27866,
+    "sha256": "ed2ff795edb90d58ed0cce7cf1971b1ce44a47647569b151ced14e06593ce8b7",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "b3-i-auca",
@@ -1828,9 +1956,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "checked": "2026-12-02",
     "src": "media/campuses/b3-i-auca.jpg",
-    "width": 875,
-    "height": 240,
-    "bytes": 47463,
     "caption": {
       "en": "Former AUCA building, Bishkek, 2005",
       "ru": "Бывший корпус АУЦА, Бишкек, 2005",
@@ -1843,7 +1968,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "Historical photograph of the former building, dated 2005. Resized and converted to JPEG for the catalogue."
+    "notes": "Historical photograph of the former building, dated 2005. Resized and converted to JPEG for the catalogue.",
+    "width": 875,
+    "height": 240,
+    "bytes": 47463,
+    "sha256": "eff9caba02924db370d74f9c1ac4b5fe6bc7e6c682ede27e0cad2071f298c746",
+    "processing": "Kept as downloaded: the panorama is already small (875 × 240, under 50 KB)."
   },
   {
     "institutionId": "depth-i-waterloo",
@@ -1854,9 +1984,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "checked": "2026-12-02",
     "src": "media/campuses/depth-i-waterloo.jpg",
-    "width": 960,
-    "height": 636,
-    "bytes": 124287,
     "caption": {
       "en": "Waterloo campus",
       "ru": "Кампус в Ватерлоо",
@@ -1869,7 +1996,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG."
+    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG.",
+    "width": 720,
+    "height": 477,
+    "bytes": 39195,
+    "sha256": "6e93158a081e02107c8e833611cd5750bc04e5d5dbebfaecf88270495eaed5cb",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "depth-i-auckland",
@@ -1880,9 +2012,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "checked": "2026-12-02",
     "src": "media/campuses/depth-i-auckland.jpg",
-    "width": 691,
-    "height": 960,
-    "bytes": 151026,
     "caption": {
       "en": "Clock Tower building",
       "ru": "Корпус с часовой башней",
@@ -1895,7 +2024,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG."
+    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG.",
+    "width": 691,
+    "height": 960,
+    "bytes": 88523,
+    "sha256": "9c802c4bfd2de983b26d38b31e940f62d41da75a3060faceb56053e3ad0696d9",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "depth-i-cornell",
@@ -1906,9 +2040,6 @@ export const photoRecords = [
     "licenseUrl": null,
     "checked": "2026-12-02",
     "src": "media/campuses/depth-i-cornell.jpg",
-    "width": 960,
-    "height": 607,
-    "bytes": 249389,
     "caption": {
       "en": "Historic postcard of Martha Van Rensselaer Hall",
       "ru": "Историческая открытка с корпусом Марты ван Ренсселер",
@@ -1921,7 +2052,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG."
+    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG.",
+    "width": 720,
+    "height": 455,
+    "bytes": 71878,
+    "sha256": "877b091976040f684b3e379aae894cbe5f3bad81ae0241ce6a8ded61a6226011",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "depth-i-davis",
@@ -1932,9 +2068,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "checked": "2026-12-02",
     "src": "media/campuses/depth-i-davis.jpg",
-    "width": 960,
-    "height": 723,
-    "bytes": 240215,
     "caption": {
       "en": "Mrak Hall across Lake Spafford",
       "ru": "Корпус Мрак-холл за озером Спэффорд",
@@ -1947,7 +2080,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG."
+    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG.",
+    "width": 720,
+    "height": 542,
+    "bytes": 73055,
+    "sha256": "e8eecccc209ee0791c034739e76ba271009e80986f24c12bc149e21eb142455c",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "depth-i-purdue",
@@ -1958,9 +2096,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "checked": "2026-12-02",
     "src": "media/campuses/depth-i-purdue.jpg",
-    "width": 960,
-    "height": 641,
-    "bytes": 250529,
     "caption": {
       "en": "Hovde Hall",
       "ru": "Корпус Ховде-холл",
@@ -1973,7 +2108,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG."
+    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG.",
+    "width": 720,
+    "height": 481,
+    "bytes": 79547,
+    "sha256": "5fa4c3a6b2ac39206aacc1ba2a5299ccd889e604a05cff68ed0d816b1b36dbd7",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "depth-i-surrey",
@@ -1984,9 +2124,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "checked": "2026-12-02",
     "src": "media/campuses/depth-i-surrey.jpg",
-    "width": 960,
-    "height": 720,
-    "bytes": 194345,
     "caption": {
       "en": "Stag Hill campus",
       "ru": "Кампус Стэг-Хилл",
@@ -1999,7 +2136,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG."
+    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG.",
+    "width": 720,
+    "height": 540,
+    "bytes": 62390,
+    "sha256": "51cc6a786047553e652cf56a66b88b02e509c959dd12f3c2443e243d7af8911a",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "depth-i-haaga",
@@ -2010,9 +2152,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "checked": "2026-12-02",
     "src": "media/campuses/depth-i-haaga.jpg",
-    "width": 960,
-    "height": 640,
-    "bytes": 147103,
     "caption": {
       "en": "Pasila campus, Helsinki",
       "ru": "Кампус Пасила, Хельсинки",
@@ -2025,7 +2164,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG."
+    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG.",
+    "width": 720,
+    "height": 480,
+    "bytes": 49537,
+    "sha256": "909413bc91776fb282a035055a6c97b57ba3e1eaf61c54ba45c2d3ab04e4a546",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   },
   {
     "institutionId": "depth-i-warwick",
@@ -2036,9 +2180,6 @@ export const photoRecords = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "checked": "2026-12-02",
     "src": "media/campuses/depth-i-warwick.jpg",
-    "width": 960,
-    "height": 720,
-    "bytes": 181836,
     "caption": {
       "en": "University campus",
       "ru": "Кампус университета",
@@ -2051,7 +2192,12 @@ export const photoRecords = [
     },
     "needsContextCaption": true,
     "visuallyInspected": true,
-    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG."
+    "notes": "Checked the Commons file description and visually inspected the image. Resized and encoded as JPEG.",
+    "width": 720,
+    "height": 540,
+    "bytes": 53704,
+    "sha256": "ab36e07c774efba8226ee67850a75ce54bde6f49775cf6195fdab809f33db4cc",
+    "processing": "Resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) on 2026-12-04 to keep page weight low; no other edits."
   }
 ];
 export const campusPhotos = Object.fromEntries(photoRecords.map(photo => [photo.institutionId, photo]));
