@@ -629,7 +629,8 @@
       },
       "nextAction": "Read the Ecology programme document, then ask admissions about UNT subjects and grant places.",
       "sourceIds": [
-        "b1-s-kaznaru-eco"
+        "b1-s-kaznaru-eco",
+        "kz-fee-kaznaru-2026"
       ],
       "name": "School-leaver UNT route",
       "entryAfter": 11,
@@ -637,10 +638,10 @@
       "applicant": "Kazakhstan school leavers",
       "recognition": "Domestic school-leaver route; confirm diploma and original-document requirements.",
       "tuition": {
-        "amount": null,
+        "amount": 880000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "year",
+        "note": "2026–2027 fee for new students after school; the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Ask for the current mandatory-fee schedule.",
       "living": "No verified living-cost estimate.",
@@ -1411,6 +1412,16 @@
       "applicant": "International applicants with foreign citizenship",
       "status": "verified",
       "note": "Clinical Medicine (MBBS): 6 years, RMB 68,000/year, deadline 31 May 2027; IELTS 6.0 (5.0 each) or TOEFL iBT 75 (15 each); CSCA in English."
+    },
+    {
+      "id": "kz-fee-kaznaru-2026",
+      "url": "https://www.kaznaru.edu.kz/storage/files/23564449156a4c96b3e861a163585318_%D0%BF%D1%80%D0%B5%D0%B9%D1%81%D0%BA%D1%83%D1%80%D0%B0%D0%BD%D1%82%20%D1%86%D0%B5%D0%BD%202026-2027%20%D1%83%D1%87%D0%B3%D0%BE%D0%B4%20%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%20(1).pdf",
+      "title": "KazNARU price list for new students, 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Approved 26 May 2026. Ecology: 880,000 tenge a year, 15,560 tenge per credit."
     }
   ]
 }

@@ -246,10 +246,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 1200000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "year",
+        "note": "2026–2027 fee for new students after school; the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Ask for the current mandatory-fee schedule.",
       "living": "No verified living-cost estimate.",
@@ -259,7 +259,8 @@
       ],
       "sourceIds": [
         "xk-sat-programme",
-        "xk-sat-admissions"
+        "xk-sat-admissions",
+        "kz-fee-satbayev-2026"
       ]
     },
     {
@@ -360,10 +361,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 55000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "credit",
+        "note": "2026–2027 fee per credit; the 4-year programme has 240 credits. The 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Ask for the current mandatory-fee schedule.",
       "living": "No verified living-cost estimate.",
@@ -374,7 +375,8 @@
       ],
       "sourceIds": [
         "xk-mnu-programme",
-        "xk-mnu-admissions"
+        "xk-mnu-admissions",
+        "kz-fee-mnu-2026"
       ]
     },
     {
@@ -415,10 +417,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 163230,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "credit",
+        "note": "2026–2027 fee per credit; 30–36 credits a year comes to 4,896,900–5,876,280 tenge. The 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Ask for the current mandatory-fee schedule.",
       "living": "No verified living-cost estimate.",
@@ -429,7 +431,8 @@
       "sourceIds": [
         "xk-kimep-programme",
         "xk-kimep-admissions",
-        "xk-kimep-english"
+        "xk-kimep-english",
+        "kz-fee-kimep-2026"
       ]
     },
     {
@@ -470,10 +473,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 1600000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "year",
+        "note": "2026–2027 fee for new students after school; the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Ask for the current mandatory-fee schedule.",
       "living": "No verified living-cost estimate.",
@@ -483,7 +486,8 @@
       ],
       "sourceIds": [
         "xk-kaznu-programme",
-        "xk-kaznu-admissions"
+        "xk-kaznu-admissions",
+        "kz-fee-kaznu-2026"
       ]
     },
     {
@@ -725,6 +729,46 @@
       "applicant": "Kazakhstan school leavers",
       "status": "verified",
       "note": "Current admission steps and 2026 dates checked. Page also retains older grant counts; those counts are excluded."
+    },
+    {
+      "id": "kz-fee-satbayev-2026",
+      "url": "https://official.satbayev.university/download/document/56409/%D0%A1%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%20%D0%91%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0%D0%B2%D1%80%D0%B8%D0%B0%D1%82%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D0%BB%D0%B8%D1%86%20%D0%BD%D0%B0%202026-2027.pdf",
+      "title": "Satbayev University bachelor tuition for individuals, 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Approved 14 May 2026. Urban planning, construction and civil engineering group: 1,200,000 tenge a year, 20,000 tenge per credit."
+    },
+    {
+      "id": "kz-fee-mnu-2026",
+      "url": "https://mnu.kz/en/register-of-the-cost-of-services/",
+      "title": "MNU register of the cost of services, 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Approved 15 May 2026. Law bachelor programmes: 4 years, 240 credits, 55,000 tenge per credit."
+    },
+    {
+      "id": "kz-fee-kimep-2026",
+      "url": "https://www.kimep.kz/prospective-students/files/2026/05/tuition_fees_ugrad_kaz.pdf",
+      "title": "KIMEP undergraduate tuition for citizens of Kazakhstan, 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "163,230 tenge per credit; a 4-year degree of 146 credits comes to 23,831,580 tenge. Separate fees: student fee 9,130 tenge a semester, medical fee 6,560 tenge a year."
+    },
+    {
+      "id": "kz-fee-kaznu-2026",
+      "url": "https://welcome.kaznu.kz/media/admissions/bachelor/editor/stoimost-bak-2026-2027-_14072026094138.pdf",
+      "title": "KazNU bachelor tuition 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Approved 10 July 2026. Yearly fee after school: Higher School of Economics and Business 1,600,000 tenge; Faculty of Geography and Environmental Sciences 1,100,000 tenge."
     }
   ]
 }

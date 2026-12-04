@@ -365,10 +365,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 163230,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "credit",
+        "note": "2026–2027 fee per credit; 30–36 credits a year comes to 4,896,900–5,876,280 tenge. The 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Ask for the current mandatory-fee schedule.",
       "living": "No verified living-cost estimate.",
@@ -381,7 +381,8 @@
         "km-kimep-cs",
         "km-kimep-data-path",
         "km-kimep-admission",
-        "km-kimep-english"
+        "km-kimep-english",
+        "kz-fee-kimep-2026"
       ]
     },
     {
@@ -490,10 +491,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 1100000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "year",
+        "note": "2026–2027 fee for new students after school; the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Ask for the current mandatory-fee schedule.",
       "living": "No verified living-cost estimate.",
@@ -505,7 +506,8 @@
       "sourceIds": [
         "km-kaznu-tour",
         "km-kaznu-minima",
-        "km-kaznu-tour-length"
+        "km-kaznu-tour-length",
+        "kz-fee-kaznu-2026"
       ]
     },
     {
@@ -550,10 +552,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 1600000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "year",
+        "note": "2026–2027 fee for new students after school; the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Ask for the current mandatory-fee schedule.",
       "living": "No verified living-cost estimate.",
@@ -564,7 +566,8 @@
       ],
       "sourceIds": [
         "km-kaznu-logistics",
-        "km-kaznu-minima"
+        "km-kaznu-minima",
+        "kz-fee-kaznu-2026"
       ]
     },
     {
@@ -613,10 +616,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 163230,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "credit",
+        "note": "2026–2027 fee per credit; 30–36 credits a year comes to 4,896,900–5,876,280 tenge. The 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Ask for the current mandatory-fee schedule.",
       "living": "No verified living-cost estimate.",
@@ -628,7 +631,8 @@
       "sourceIds": [
         "km-kimep-journalism",
         "km-kimep-admission",
-        "km-kimep-english"
+        "km-kimep-english",
+        "kz-fee-kimep-2026"
       ]
     },
     {
