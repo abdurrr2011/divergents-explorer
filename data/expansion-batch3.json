@@ -201,16 +201,18 @@
         "0313"
       ],
       "qualification": "Bachelor’s degree",
-      "duration": "To be confirmed",
+      "duration": "3 years",
       "languages": [
-        "To be confirmed"
+        "Kazakh",
+        "Russian"
       ],
       "description": "Study how people think, feel and behave, and how to help them.",
       "curriculum": "Psychology bachelor programme at a private business university.",
       "practical": "Practice arrangements need confirmation.",
       "campus": "Almaty",
       "sourceIds": [
-        "b3-s-almau-fee"
+        "b3-s-almau-fee",
+        "kz-prog-almau-psy"
       ],
       "descriptionLanguage": "en",
       "credits": "Not yet verified"
@@ -224,16 +226,18 @@
         "0215"
       ],
       "qualification": "Bachelor’s degree",
-      "duration": "To be confirmed",
+      "duration": "4 years",
       "languages": [
-        "To be confirmed"
+        "Kazakh",
+        "Russian"
       ],
       "description": "Train as a professional performer on piano, strings, wind or percussion.",
       "curriculum": "Instrumental performance; the conservatory also teaches composition, vocal art, conducting and traditional music.",
       "practical": "Concert and ensemble practice; confirm details with the conservatory.",
       "campus": "Almaty",
       "sourceIds": [
-        "b3-s-kcons-fee"
+        "b3-s-kcons-fee",
+        "kz-op-kcons-instr"
       ],
       "descriptionLanguage": "en",
       "credits": "Not yet verified"
@@ -247,16 +251,18 @@
         "1014"
       ],
       "qualification": "Bachelor’s degree",
-      "duration": "To be confirmed",
+      "duration": "3 years",
       "languages": [
-        "To be confirmed"
+        "Kazakh",
+        "Russian"
       ],
       "description": "Become a coach in your sport and learn how to train athletes.",
       "curriculum": "Coaching in a chosen sport at a specialised sports university.",
       "practical": "Coaching practice details need confirmation.",
       "campus": "Almaty",
       "sourceIds": [
-        "b3-s-knus-fee"
+        "b3-s-knus-fee",
+        "kz-prog-knus-coach"
       ],
       "descriptionLanguage": "en",
       "credits": "Not yet verified"
@@ -1403,6 +1409,36 @@
       "applicant": "International undergraduate applicants",
       "status": "partial",
       "note": "16 bachelor’s degree programmes."
+    },
+    {
+      "id": "kz-prog-almau-psy",
+      "url": "https://almau.edu.kz/ru/podborshhik-programm/",
+      "title": "AlmaU: educational programme catalogue",
+      "checked": "2026-12-04",
+      "cycle": "current catalogue",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "6B03104 Psychology: full-time, 3 years, taught in Kazakh and Russian."
+    },
+    {
+      "id": "kz-op-kcons-instr",
+      "url": "https://www.conservatoire.edu.kz/assets/docs/%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B/%D1%81%D0%BA%D0%B0%D0%BD%20%D0%9E%D0%9F%202025/%D0%91%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0%D0%B2%D1%80%D0%B8%D0%B0%D1%82/%D0%98%D0%98/6%D0%9202119%20%D0%98%D0%98%20%D0%BF%D0%BE%20%D0%B2%D0%B8%D0%B4%D0%B0%D0%BC%20%20%D1%80%D1%83%D1%81.pdf",
+      "title": "Kurmangazy Conservatory: 6B02119 Instrumental Performance programme",
+      "checked": "2026-12-04",
+      "cycle": "current catalogue",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Approved 30 April 2025 (Protocol No. 10). Full-time bachelor, 4 years, taught in Kazakh and Russian."
+    },
+    {
+      "id": "kz-prog-knus-coach",
+      "url": "https://knus.edu.kz/en/education/bachelor",
+      "title": "Kazakh National University of Sports: bachelor programmes",
+      "checked": "2026-12-04",
+      "cycle": "current catalogue",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "6B11501 Coaching Activities (by sports): full-time, 3 years, taught in Kazakh and Russian."
     }
   ]
 }

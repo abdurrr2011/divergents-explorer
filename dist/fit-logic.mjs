@@ -63,12 +63,22 @@ function evaluate(route, preferences) {
   };
 }
 
+// Tie-break for equal fit: a verified price and an upcoming confirmed deadline make a route easier to act on.
+const localDay = () => new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Aqtobe', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date());
+export function evidenceScore(route, today = localDay()) {
+  const price = Number.isFinite(route.tuition?.amount) ? 1 : 0;
+  const deadline = (route.deadlines || []).some(d => d.status === 'confirmed' && d.date && d.date >= today) ? 1 : 0;
+  return price + deadline;
+}
+const byFit = today => (a, b) => b.score - a.score || evidenceScore(b.route, today) - evidenceScore(a.route, today) ||
+  a.route.id.localeCompare(b.route.id);
+
 const maxResults = 9;
 const minExactResults = 6;
 
 function rankInstitutions(routes, preferences, excluded = new Set()) {
   const ranked = routes.map(route => evaluate(route, preferences)).filter(Boolean)
-    .sort((a,b) => b.score - a.score || a.route.id.localeCompare(b.route.id));
+    .sort(byFit(preferences.today));
   const seen = new Set(excluded);
   return ranked.filter(({route}) => {
     if (seen.has(route.i.id)) return false;
@@ -102,7 +112,7 @@ export function findUniversityFits(routes, preferences) {
     if (picks.length === maxResults) break;
     if (!picked.has(item.route.i.id)) add(item);
   }
-  picks.sort((a,b) => b.score - a.score || a.route.id.localeCompare(b.route.id));
+  picks.sort(byFit(preferences.today));
 
   const alternatives = [];
   if (unique.length < minExactResults) {

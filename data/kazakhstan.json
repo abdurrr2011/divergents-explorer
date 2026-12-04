@@ -418,10 +418,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 463000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current fee unknown. Official page gives an indicative historical 2025/26 full-time fee of KZT 430,000/year; do not treat as current."
+        "period": "year",
+        "note": "2026–2027 full-time fee; state-funded places are also offered. The 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
@@ -432,7 +432,8 @@
       ],
       "sourceIds": [
         "kz-uk-college-source",
-        "kz-uk-admission-source"
+        "kz-uk-admission-source",
+        "kz-fee-ukptk-2026"
       ]
     },
     {
@@ -473,10 +474,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 463000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current fee unknown. Official page gives an indicative historical 2025/26 full-time fee of KZT 430,000/year; do not treat as current."
+        "period": "year",
+        "note": "2026–2027 full-time fee; state-funded places are also offered. The 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
@@ -487,7 +488,8 @@
       ],
       "sourceIds": [
         "kz-uk-college-source",
-        "kz-uk-admission-source"
+        "kz-uk-admission-source",
+        "kz-fee-ukptk-2026"
       ]
     },
     {
@@ -528,10 +530,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 463000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current fee unknown. Official page gives an indicative historical 2025/26 full-time fee of KZT 430,000/year; do not treat as current."
+        "period": "year",
+        "note": "2026–2027 full-time fee; state-funded places are also offered. The 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
@@ -542,7 +544,8 @@
       ],
       "sourceIds": [
         "kz-uk-college-source",
-        "kz-uk-admission-source"
+        "kz-uk-admission-source",
+        "kz-fee-ukptk-2026"
       ]
     },
     {
@@ -583,10 +586,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 463000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current fee unknown. Official page gives an indicative historical 2025/26 full-time fee of KZT 430,000/year; do not treat as current."
+        "period": "year",
+        "note": "2026–2027 full-time fee; state-funded places are also offered. The 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
@@ -597,7 +600,8 @@
       ],
       "sourceIds": [
         "kz-uk-college-source",
-        "kz-uk-admission-source"
+        "kz-uk-admission-source",
+        "kz-fee-ukptk-2026"
       ]
     },
     {
@@ -638,10 +642,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 463000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current fee unknown. Official page gives an indicative historical 2025/26 full-time fee of KZT 430,000/year; do not treat as current."
+        "period": "year",
+        "note": "2026–2027 full-time fee; state-funded places are also offered. The 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
@@ -652,7 +656,8 @@
       ],
       "sourceIds": [
         "kz-uk-college-source",
-        "kz-uk-admission-source"
+        "kz-uk-admission-source",
+        "kz-fee-ukptk-2026"
       ]
     },
     {
@@ -693,10 +698,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 463000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current fee unknown. Official page gives an indicative historical 2025/26 full-time fee of KZT 430,000/year; do not treat as current."
+        "period": "year",
+        "note": "2026–2027 full-time fee; state-funded places are also offered. The 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
@@ -707,7 +712,8 @@
       ],
       "sourceIds": [
         "kz-uk-college-source",
-        "kz-uk-admission-source"
+        "kz-uk-admission-source",
+        "kz-fee-ukptk-2026"
       ]
     },
     {
@@ -752,10 +758,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 2500000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "2026/27 price table lists KZT 2,500,000. Annual/programme billing basis not explicit; confirm before budgeting."
+        "period": "year",
+        "note": "2026–2027 fee (7,500,000 tenge for 3 years); the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
@@ -767,6 +773,7 @@
       "sourceIds": [
         "kz-aitu-admission-source",
         "kz-aitu-fees-source",
+        "kz-fee-aitu-2026",
         "kz-aitu-aet-source",
         "kz-aitu-support-source"
       ]
@@ -813,10 +820,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 2500000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "2026/27 price table lists KZT 2,500,000. Annual/programme billing basis not explicit; confirm before budgeting."
+        "period": "year",
+        "note": "2026–2027 fee (7,500,000 tenge for 3 years); the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
@@ -828,6 +835,7 @@
       "sourceIds": [
         "kz-aitu-admission-source",
         "kz-aitu-fees-source",
+        "kz-fee-aitu-2026",
         "kz-aitu-aet-source",
         "kz-aitu-support-source"
       ]
@@ -874,10 +882,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 2500000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "2026/27 price table lists KZT 2,500,000. Annual/programme billing basis not explicit; confirm before budgeting."
+        "period": "year",
+        "note": "2026–2027 fee (7,500,000 tenge for 3 years); the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
@@ -889,6 +897,7 @@
       "sourceIds": [
         "kz-aitu-admission-source",
         "kz-aitu-fees-source",
+        "kz-fee-aitu-2026",
         "kz-aitu-aet-source",
         "kz-aitu-support-source"
       ]
@@ -1196,6 +1205,26 @@
       "applicant": "Kazakhstan school leavers",
       "status": "verified",
       "note": "Only claims stated in the linked page are verified."
+    },
+    {
+      "id": "kz-fee-aitu-2026",
+      "url": "https://docs.google.com/document/d/1SPJW7YdOq_ap3jSiAnGEnVOKa531nBxQ/edit?usp=sharing",
+      "title": "AITU standard paid educational services agreement",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Linked from AITU’s bachelor page. Clause 3.1 sets bachelor tuition at 2,500,000 tenge per academic year (7,500,000 tenge for 3 years)."
+    },
+    {
+      "id": "kz-fee-ukptk-2026",
+      "url": "https://ukptk.edu.kz/news/document-submission?lang=en",
+      "title": "UKVPK: 2026–2027 admission and tuition announcement",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Published 19 August 2026. 2026–2027 tuition: 463,000 tenge a year full-time, 285,500 tenge a year part-time."
     }
   ]
 }

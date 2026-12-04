@@ -33,14 +33,14 @@ The code includes optional account sync and an admin panel. Account mode is disa
 
 | Catalogue | Records |
 | --- | ---: |
-| Institutions | 73 |
-| Programmes and major options | 147 |
-| Admissions routes | 153 |
-| Official source records | 297 |
-| Campus photo records | 73 (including labelled context images) |
+| Institutions | 79 |
+| Programmes and major options | 163 |
+| Admissions routes | 169 |
+| Official source records | 334 |
+| Campus photo records | 73 of 79 (3.80 MB total, including labelled context images; 6 new colleges show a neutral placeholder) |
 | Interface languages | 3 |
 
-The subject menu has 42 specific specialities inside 12 broader groups. Each specific topic links to actual researched programmes. These are browsing choices, not additional degree records. The Country control opens the region menu, then the countries inside the selected region; Kazakhstan also has a shortcut. Internal classification supports 120 subject categories and navigation includes 249 countries and territories. Data Science has 12 degree/major options at 11 institutions. All 12 broad interests have real examples. Batch 2 added transport (pilot), teaching (physics), veterinary, tourism, sport and petroleum routes, plus an “If you are under 18” note on international routes. Batch 3 added music, sports coaching, psychology, cyber security and architecture, plus Central Asia (Kyrgyzstan, Uzbekistan), Estonia, Poland and the UAE. Search suggests matching institutions while you type. Coverage is still sparse in languages, services, Africa and Latin America. See the [latest research notes](docs/EXPANSION-MORE.md) and [expansion priorities](docs/ROADMAP.md).
+The subject menu has 42 specific specialities inside 12 broader groups. Each specific topic links to actual researched programmes. These are browsing choices, not additional degree records. The Country control opens the region menu, then the countries inside the selected region; Kazakhstan also has a shortcut. Internal classification supports 120 subject categories and navigation includes 249 countries and territories. Data Science has 12 degree/major options at 11 institutions. All 12 broad interests have real examples. Batch 2 added transport (pilot), teaching (physics), veterinary, tourism, sport and petroleum routes, plus an “If you are under 18” note on international routes. Batch 3 added music, sports coaching, psychology, cyber security and architecture, plus Central Asia (Kyrgyzstan, Uzbekistan), Estonia, Poland and the UAE. The Kazakhstan data update expanded after-grade-9 college coverage from 6 to 22 routes across Almaty, Astana, Shymkent, Karaganda and Oskemen and verified 2026–2027 domestic fees from official price lists (45 of 62 Kazakhstan routes now have a verified numeric fee). Search suggests matching institutions while you type. Coverage is still sparse in languages, services, Africa and Latin America. See the [latest research notes](docs/EXPANSION-MORE.md) and [expansion priorities](docs/ROADMAP.md).
 
 Source cycles stay independent of the student's planned entry year. Unknown eligibility, costs and tests remain explicit. A sourced listing does not guarantee admission, diploma recognition or funding.
 
@@ -94,9 +94,9 @@ After the first deployment, copy the assigned Vercel URL from the project overvi
 
 ## Quality and maintenance
 
-`npm run check` validates catalogue and photographs, runs 97 automated checks and builds `dist/`. `npm run links` produces a separate source-link report; `npm run coverage` reports programmes and institutions by subject and region. [GitHub Actions](https://github.com/abdurrr2011/divergents-explorer/actions/workflows/check.yml) repeats these checks for pull requests and pushes to main; its run page records the current result.
+`npm run check` validates catalogue and photographs, runs 107 automated checks and builds `dist/`. `npm run links` produces a separate source-link report; `npm run coverage` reports programmes and institutions by subject and region. [GitHub Actions](https://github.com/abdurrr2011/divergents-explorer/actions/workflows/check.yml) repeats these checks for pull requests and pushes to main; its run page records the current result.
 
-Browser visual QA is still pending because supported browser controls were unavailable during development. Editorial questions remain in the validation reports. New data must identify the official source, applicable intake, applicant category and date checked. Read [CONTRIBUTING.md](CONTRIBUTING.md) before editing.
+Automated headless browser QA (390, 768 and 1440 px; light and dark themes; `en`, `ru`, `kk`) passed across all views with zero console or network errors; school-side review remains open before rollout. Editorial questions remain in the validation reports. New data must identify the official source, applicable intake, applicant category and date checked. Read [CONTRIBUTING.md](CONTRIBUTING.md) before editing.
 
 ## Privacy, access and media
 

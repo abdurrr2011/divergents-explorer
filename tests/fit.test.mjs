@@ -78,3 +78,26 @@ test('funding levels distinguish limited living support from a full scholarship'
   assert.equal(findUniversityFits([route],{...options,funding:'living'}).matches[0].aidFits,true);
   assert.equal(findUniversityFits([route],{...options,funding:'full'}).matches[0].aidFits,false);
 });
+
+test('at equal fit, routes with a verified price and an upcoming confirmed deadline rank first',async()=>{
+  const {evidenceScore}=await import('../src/fit-logic.mjs');
+  const today='2026-12-04';
+  const base=routes.find(route=>route.i.country==='Kazakhstan'&&route.entryAfter===11);
+  const make=(id,institution,amount,date)=>({...base,id,i:{...base.i,id:institution},
+    tuition:{amount,currency:'KZT',period:'year',note:''},
+    deadlines:date?[{id:`${id}-d`,routeIds:[id],status:'confirmed',date,cycle:'2027 intake'}]:[]});
+  const bare=make('a-bare','inst-a',null,null);
+  const priced=make('b-priced','inst-b',1000000,null);
+  const both=make('c-both','inst-c',1000000,'2027-01-15');
+  const passed=make('d-passed','inst-d',null,'2026-07-31');
+  assert.equal(evidenceScore(both,today),2);
+  assert.equal(evidenceScore(priced,today),1);
+  assert.equal(evidenceScore(passed,today),0);
+  const {matches}=findUniversityFits([bare,passed,priced,both],{...newFit().answers,regions:['Kazakhstan'],today});
+  assert.deepEqual(matches.map(match=>match.route.id),['c-both','b-priced','a-bare','d-passed']);
+  // A better fit still wins over evidence.
+  const direct={...bare,id:'e-direct',i:{...base.i,id:'inst-e'},pathway:'direct'};
+  const foundation={...both,pathway:'foundation'};
+  const ranked=findUniversityFits([foundation,direct],{...newFit().answers,regions:['Kazakhstan'],today}).matches;
+  assert.equal(ranked[0].route.id,'e-direct');
+});
