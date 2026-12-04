@@ -142,3 +142,21 @@ fitPhrases.push(
   ['Choose an answer','Выбери ответ','Жауапты таңда'],
   ['Choose regions or a teaching language. Leave regions blank to search worldwide.','Выбери регионы или язык обучения. Если не выбрать регион, поиск пойдёт по всему миру.','Аймақтарды немесе оқу тілін таңда. Аймақ таңдалмаса, іздеу бүкіл әлемді қамтиды.']
 );
+
+// Fit Finder summary: how many institutions match, and how many of them are shown.
+const ruPlural=(n,one,few,many)=>{const a=n%10,b=n%100;return a===1&&b!==11?one:a>=2&&a<=4&&(b<12||b>14)?few:many;};
+const countLabels={
+  en:n=>n===1?'institution matches your answers':'institutions match your answers',
+  ru:n=>ruPlural(n,'учебное заведение подходит тебе','учебных заведения подходят тебе','учебных заведений подходят тебе'),
+  kk:()=>'оқу орны саған сәйкес келеді'
+};
+const shownLabels={
+  en:n=>`Showing the ${n} closest below.`,
+  ru:n=>`Ниже — ${n} ${ruPlural(n,'самое подходящее','самых подходящих','самых подходящих')}.`,
+  kk:n=>`Төменде ең сәйкес ${n} оқу орны көрсетілген.`
+};
+export const fitCountLabel=(n,lang)=>(countLabels[lang]||countLabels.en)(n);
+export const fitShownLabel=(n,lang)=>(shownLabels[lang]||shownLabels.en)(n);
+fitPhrases.push(
+  ['Why it fits and what to check','Почему подходит и что проверить','Неге сәйкес және нені тексеру керек']
+);

@@ -2,7 +2,7 @@ import {activityOptions,planSteps,planStepReady,schoolFinishYear,buildAdmissionP
 import {programmeName} from './programme-names.mjs';
 import {money,testLabels} from './logic.mjs';
 
-export function planView(plan,{routes,lang,e,today,sourceList,testsHtml,awardsHtml}) {
+export function planView(plan,{routes,lang,e,today,sourceList,testsHtml,awardsHtml,dateText=date=>date}) {
   const route=routes.find(r=>r.id===plan.routeId);
   if(!plan.step || !route) return `<div class="page-body narrow plan-page"><section class="fit-form">
     <h1>My Admission Plan</h1>
@@ -27,7 +27,7 @@ export function planView(plan,{routes,lang,e,today,sourceList,testsHtml,awardsHt
       ${b.exams.length?`<h3>Published requirements to verify</h3><ul class="plan-requirements">${b.exams.map(exam=>`<li><strong>${e(exam.label)}</strong> <span class="status ${exam.status}">${testLabels[exam.status]}</span>${exam.detail?` <span>${e(exam.detail)}</span>`:''}</li>`).join('')}</ul>`:''}
       ${b.activities.length?`<h3>Projects and activities</h3><ul>${b.activities.map(task=>`<li>${task}</li>`).join('')}</ul>`:''}</li>`).join('')}</ol>
       <section class="plan-section"><h2>Confirmed deadlines</h2>
-      ${result.deadlines.length?`<ul>${result.deadlines.map(d=>`<li><time datetime="${e(d.date)}">${e(d.date)}</time> · ${e(d.label)}${d.time?` · ${e(d.time)}${d.timezone?' · '+e(d.timezone):''}`:''}${sourceList(d.sourceIds)}</li>`).join('')}</ul>
+      ${result.deadlines.length?`<ul>${result.deadlines.map(d=>`<li><time datetime="${e(d.date)}" data-no-i18n>${e(dateText(d.date))}</time> · ${e(d.label)}${d.time?` · ${e(d.time)}${d.timezone?' · '+e(d.timezone):''}`:''}${sourceList(d.sourceIds)}</li>`).join('')}</ul>
       <button type="button" class="primary" data-action="plan-calendar">Download calendar (.ics)</button><p>Open the downloaded file in your calendar. Dates import as all-day reminders. Check the official closing time.</p>`:'<p>No upcoming confirmed dates for this intake. Check the official sources for updates.</p>'}
       ${result.closed?'<p>Some confirmed deadlines for this intake have already passed.</p>':''}</section>
       <details class="plan-section"><summary>Admission requirements and exams</summary><p>${e(route.eligibility)}</p><p>${e(route.recognition)}</p><p>${e(route.subjects)}</p>${testsHtml(route)}</details>
@@ -52,7 +52,7 @@ export function planView(plan,{routes,lang,e,today,sourceList,testsHtml,awardsHt
     <h1 id="plan-question" tabindex="-1">${planSteps[plan.step-1]}</h1>
     ${programme}
     <div class="fit-fields">${fields[plan.step-1]()}</div>
-    <p>Your answers stay in this browser.</p>
+    <p class="plan-storage-note">Your answers stay in this browser.</p>
     <div class="fit-actions"><button type="button" class="secondary" data-action="plan-back">${plan.step===1?'Back to Fit Finder':'Back'}</button>
     <button type="submit" class="primary" ${planStepReady(plan,route,today)?'':'disabled'}>${last?'Build my plan':'Continue'}</button></div>
   </form></div>`;

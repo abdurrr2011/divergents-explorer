@@ -188,8 +188,8 @@ export const uiPhrases = [
   ],
   [
     "Select a currency first",
-    "Сначала выберите валюту",
-    "Алдымен валютаны таңдаңыз"
+    "Сначала выбери валюту",
+    "Алдымен валютаны таңда"
   ],
   [
     "Compares published annual tuition only. Living costs and awards are separate.",
@@ -418,8 +418,8 @@ export const uiPhrases = [
   ],
   [
     "Scroll sideways on a phone. Awards and requirements apply only to the named route and applicant category.",
-    "На телефоне прокручивайте таблицу вбок. Помощь и требования относятся только к указанному пути и категории абитуриента.",
-    "Телефонда кестені көлденең жылжытыңыз. Көмек пен талаптар тек көрсетілген жол мен талапкер санатына қатысты."
+    "На телефоне прокручивай таблицу вбок. Помощь и требования относятся только к указанному пути и категории абитуриента.",
+    "Телефонда кестені көлденең жылжыт. Көмек пен талаптар тек көрсетілген жол мен талапкер санатына қатысты."
   ],
   [
     "Find two or three possibilities.",
@@ -623,8 +623,8 @@ export const uiPhrases = [
   ],
   [
     "A teacher or counsellor should own annual data review. Open a route to copy a correction. The school has not supplied an authorised submission address.",
-    "Ежегодную проверку должен вести учитель или консультант. Откройте путь, чтобы скопировать исправление. Школа не предоставила разрешённый адрес отправки.",
-    "Жыл сайынғы тексеруге мұғалім не кеңесші жауапты болуы керек. Түзетуді көшіру үшін жолды ашыңыз. Мектеп рұқсат етілген жіберу мекенжайын бермеген."
+    "Ежегодную проверку должен вести учитель или консультант. Открой путь, чтобы скопировать исправление. Школа не предоставила разрешённый адрес отправки.",
+    "Жыл сайынғы тексеруге мұғалім не кеңесші жауапты болуы керек. Түзетуді көшіру үшін жолды аш. Мектеп рұқсат етілген жіберу мекенжайын бермеген."
   ],
   [
     "Copy catalogue review note",
@@ -733,8 +733,8 @@ export const uiPhrases = [
   ],
   [
     "Copy this note for the school’s designated reviewer. No submission destination has been configured.",
-    "Скопируйте заметку для назначенного школой проверяющего. Адрес отправки не настроен.",
-    "Жазбаны мектеп тағайындаған тексерушіге көшіріңіз. Жіберу мекенжайы бапталмаған."
+    "Скопируй заметку для назначенного школой проверяющего. Адрес отправки не настроен.",
+    "Жазбаны мектеп тағайындаған тексерушіге көшір. Жіберу мекенжайы бапталмаған."
   ],
   [
     "Correction or question",
@@ -743,8 +743,8 @@ export const uiPhrases = [
   ],
   [
     "Which fact should a reviewer check? Add an official source if you have one.",
-    "Какой факт нужно проверить? Если есть, добавьте официальный источник.",
-    "Қай деректі тексеру керек? Бар болса, ресми дереккөзді қосыңыз."
+    "Какой факт нужно проверить? Если есть, добавь официальный источник.",
+    "Қай деректі тексеру керек? Бар болса, ресми дереккөзді қос."
   ],
   [
     ". Funding is unknown, rather than assumed unavailable or guaranteed.",
@@ -798,13 +798,13 @@ export const uiPhrases = [
   ],
   [
     "No sourced deadline record. Confirm the selected intake directly.",
-    "Нет срока с подтверждённым источником. Уточните выбранный набор напрямую.",
-    "Дереккөзбен расталған мерзім жоқ. Таңдалған қабылдауды тікелей нақтылаңыз."
+    "Нет срока с подтверждённым источником. Уточни выбранный набор напрямую.",
+    "Дереккөзбен расталған мерзім жоқ. Таңдалған қабылдауды тікелей нақтыла."
   ],
   [
     "No sourced deadline records for this selection. Check each official admissions page.",
-    "Для выбора нет сроков с источниками. Проверьте официальные страницы приёма.",
-    "Бұл таңдау үшін дереккөзді мерзімдер жоқ. Ресми қабылдау беттерін тексеріңіз."
+    "Для выбора нет сроков с источниками. Проверь официальные страницы приёма.",
+    "Бұл таңдау үшін дереккөзді мерзімдер жоқ. Ресми қабылдау беттерін тексер."
   ],
   [
     "Verified coverage is still growing here",
@@ -833,8 +833,8 @@ export const uiPhrases = [
   ],
   [
     "Copied. Share it with the designated school reviewer.",
-    "Скопировано. Передайте назначенному школой проверяющему.",
-    "Көшірілді. Мектеп тағайындаған тексерушіге беріңіз."
+    "Скопировано. Передай назначенному школой проверяющему.",
+    "Көшірілді. Мектеп тағайындаған тексерушіге бер."
   ],
   [
     "Copied.",
@@ -843,8 +843,8 @@ export const uiPhrases = [
   ],
   [
     "Copy is unavailable in this browser. Select the note from the source details.",
-    "Копирование в браузере недоступно. Выделите заметку в данных источника.",
-    "Браузерде көшіру қолжетімсіз. Дереккөз мәліметіндегі жазбаны белгілеңіз."
+    "Копирование в браузере недоступно. Выдели заметку в данных источника.",
+    "Браузерде көшіру қолжетімсіз. Дереккөз мәліметіндегі жазбаны белгіле."
   ],
   [
     "Local choices cleared.",
@@ -853,8 +853,8 @@ export const uiPhrases = [
   ],
   [
     "The catalogue could not load. Please reload this page.",
-    "Не удалось загрузить каталог. Обновите страницу.",
-    "Каталог жүктелмеді. Бетті қайта жүктеңіз."
+    "Не удалось загрузить каталог. Обнови страницу.",
+    "Каталог жүктелмеді. Бетті қайта жүкте."
   ],
   [
     "Divergents · Find your next direction",
@@ -983,8 +983,8 @@ export const uiPhrases = [
   ],
   [
     "[add correction]",
-    "[добавьте исправление]",
-    "[түзетуді қосыңыз]"
+    "[добавь исправление]",
+    "[түзетуді қос]"
   ],
   [
     "Sources:",
@@ -998,8 +998,8 @@ export const uiPhrases = [
   ],
   [
     "Please review outstanding questions, current cycles and official source links before school rollout.",
-    "Перед запуском для школы проверьте открытые вопросы, текущие наборы и официальные ссылки.",
-    "Мектепке ұсынбас бұрын ашық сұрақтарды, қазіргі қабылдау кезеңдерін және ресми сілтемелерді тексеріңіз."
+    "Перед запуском для школы проверь открытые вопросы, текущие наборы и официальные ссылки.",
+    "Мектепке ұсынбас бұрын ашық сұрақтарды, қазіргі қабылдау кезеңдерін және ресми сілтемелерді тексер."
   ],
   [
     "official source records",
@@ -1014,7 +1014,7 @@ export const uiPhrases = [
   [
     "Explore college and university pathways with Divergents Leadership School. Grade-aware search, official sources and browser-local shortlists.",
     "Пути в колледжи и университеты со школой лидерства Divergents. Поиск по классу, официальные источники и избранное в браузере.",
-    "Divergents көшбасшылық мектебімен колледж бен университет жолдарын зерттеңіз. Сыныпқа сай іздеу, ресми дереккөздер және браузердегі таңдаулылар."
+    "Divergents көшбасшылық мектебімен колледж бен университет жолдарын зертте. Сыныпқа сай іздеу, ресми дереккөздер және браузердегі таңдаулылар."
   ],
   [
     "Where would you like to study?",
@@ -1028,8 +1028,8 @@ export const uiPhrases = [
   ],
   [
     "Choose an entry pathway",
-    "Выберите путь поступления",
-    "Түсу жолын таңдаңыз"
+    "Выбери путь поступления",
+    "Түсу жолын таңда"
   ],
   [
     "Still deciding",
@@ -1421,7 +1421,7 @@ export const uiPhrases = [
   ["Evidence", "Источник", "Дереккөз"],
   ["Fill every language: students see the text in English, Russian or Kazakh. Write only facts you checked on the official website.", "Заполни все языки: ученики видят текст на английском, русском или казахском. Пиши только то, что проверил на официальном сайте.", "Барлық тілді толтыр: оқушылар мәтінді ағылшын, орыс немесе қазақ тілінде көреді. Тек ресми сайттан тексерген деректерді жаз."],
   ["Fill in all three languages for every text field.", "Заполни все три языка в каждом текстовом поле.", "Әр мәтін өрісінде үш тілді де толтыр."],
-  ["Forgot password?", "Забыли пароль?", "Құпиясөзді ұмыттыңыз ба?"],
+  ["Forgot password?", "Забыли пароль?", "Құпиясөзді ұмыттың ба?"],
   ["Institution", "Учебное заведение", "Оқу орны"],
   ["Institution name", "Название учебного заведения", "Оқу орнының атауы"],
   ["Institutions and programmes", "Вузы и программы", "ЖОО және бағдарламалар"],
@@ -1472,8 +1472,8 @@ export const uiPhrases = [
   ["Short description for students", "Короткое описание для учеников", "Оқушыларға арналған қысқа сипаттама"],
   ["Sign in", "Войти", "Кіру"],
   ["Sign out", "Выйти", "Шығу"],
-  ["Signed in. Your saved options now sync to your account.", "Вы вошли. Избранное теперь сохраняется в аккаунте.", "Сіз кірдіңіз. Таңдаулылар енді аккаунтта сақталады."],
-  ["Signed out.", "Вы вышли.", "Сіз шықтыңыз."],
+  ["Signed in. Your saved options now sync to your account.", "Вход выполнен. Избранное теперь сохраняется в аккаунте.", "Аккаунтқа кірдің. Таңдаулылар енді аккаунтта сақталады."],
+  ["Signed out.", "Выход выполнен.", "Аккаунттан шықтың."],
   ["Something went wrong. Please try again.", "Что-то пошло не так. Попробуй ещё раз.", "Бірдеңе дұрыс болмады. Қайталап көр."],
   ["Statistics", "Статистика", "Статистика"],
   ["Status", "Статус", "Мәртебе"],
@@ -1490,11 +1490,43 @@ export const uiPhrases = [
   ["Users", "Пользователи", "Пайдаланушылар"],
   ["We keep only your email, the optional name and grade, and your saved options.", "Мы храним только почту, имя и класс (если указаны) и избранное.", "Біз тек поштаңды, атың мен сыныбыңды (көрсетілсе) және таңдаулыларыңды сақтаймыз."],
   ["Wrong email or password.", "Неверная почта или пароль.", "Пошта немесе құпиясөз қате."],
-  ["This is you", "Это вы", "Бұл сіз"],
-  ["You do not have permission for this action.", "У вас нет прав на это действие.", "Бұл әрекетке рұқсатыңыз жоқ."],
-  ["Your account is blocked. Contact the school administrator.", "Ваш аккаунт заблокирован. Обратитесь к администратору школы.", "Аккаунтыңыз бұғатталған. Мектеп әкімшісіне хабарласыңыз."],
+  ["This is you", "Это ты", "Бұл сенсің"],
+  ["You do not have permission for this action.", "У тебя нет прав на это действие.", "Бұл әрекетке рұқсатың жоқ."],
+  ["Your account is blocked. Contact the school administrator.", "Твой аккаунт заблокирован. Обратись к администратору школы.", "Аккаунтың бұғатталған. Мектеп әкімшісіне хабарлас."],
   ["Your grade", "Твой класс", "Сыныбың"],
   ["Your saved and compared options are kept in your account and appear on any device where you sign in.", "Избранное и сравнение хранятся в аккаунте и доступны на любом устройстве после входа.", "Таңдаулылар мен салыстыру аккаунтта сақталады және кірген кез келген құрылғыда көрінеді."],
   ["UNT is required for this programme; check the current minimum score.", "Для этой программы нужен ЕНТ; уточни текущий минимальный балл.", "Бұл бағдарлама үшін ҰБТ қажет; қазіргі ең төменгі балды нақтыла."],
-  ["UNT is not required for this applicant route.", "Для этого варианта поступления ЕНТ не требуется.", "Бұл түсу жолы үшін ҰБТ талап етілмейді."]
+  ["UNT is not required for this applicant route.", "Для этого варианта поступления ЕНТ не требуется.", "Бұл түсу жолы үшін ҰБТ талап етілмейді."],
+  ["Already passed", "Уже прошли", "Өтіп кеткен күндер"],
+  ["Dates awaiting publication", "Даты ещё не опубликованы", "Әлі жарияланбаған күндер"],
+  ["No upcoming confirmed dates yet", "Пока нет подтверждённых предстоящих дат", "Әзірге расталған алдағы күндер жоқ"],
+  ["Check the dates awaiting publication below.", "Посмотри даты, которые ещё не опубликованы, ниже.", "Әлі жарияланбаған күндерді төменнен қара."]
 ];
+
+// Calendar words built in code: month names, written dates and day counts.
+// Kazakh dates are assembled by hand ("22 қаңтар 2027"), like shortDate in app.mjs.
+const ruPlural=(n,one,few,many)=>{const a=n%10,b=n%100;return a===1&&b!==11?one:a>=2&&a<=4&&(b<12||b>14)?few:many;};
+export const calendarWords={
+  en:{
+    months:['January','February','March','April','May','June','July','August','September','October','November','December'],
+    date:(day,month,year)=>`${day} ${calendarMonths.en[month]} ${year}`,
+    monthTitle:(month,year)=>`${calendarMonths.en[month]} ${year}`,
+    days:n=>n===0?'today':n===1?'tomorrow':`in ${n} days`,
+    ago:n=>n===1?'yesterday':`${n} days ago`
+  },
+  ru:{
+    months:['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь','Октябрь','Ноябрь','Декабрь'],
+    date:(day,month,year)=>`${day} ${['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'][month]} ${year}`,
+    monthTitle:(month,year)=>`${calendarMonths.ru[month]} ${year}`,
+    days:n=>n===0?'сегодня':n===1?'завтра':`через ${n} ${ruPlural(n,'день','дня','дней')}`,
+    ago:n=>n===1?'вчера':`${n} ${ruPlural(n,'день','дня','дней')} назад`
+  },
+  kk:{
+    months:['қаңтар','ақпан','наурыз','сәуір','мамыр','маусым','шілде','тамыз','қыркүйек','қазан','қараша','желтоқсан'],
+    date:(day,month,year)=>`${day} ${calendarMonths.kk[month]} ${year}`,
+    monthTitle:(month,year)=>`${calendarMonths.kk[month][0].toLocaleUpperCase('kk')}${calendarMonths.kk[month].slice(1)} ${year}`,
+    days:n=>n===0?'бүгін':n===1?'ертең':`${n} күннен кейін`,
+    ago:n=>n===1?'кеше':`${n} күн бұрын`
+  }
+};
+const calendarMonths=Object.fromEntries(Object.entries(calendarWords).map(([lang,words])=>[lang,words.months]));
