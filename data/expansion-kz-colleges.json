@@ -1,0 +1,1578 @@
+{
+  "institutions": [
+    {
+      "id": "kz-ccu-college",
+      "name": "Caspian University College",
+      "country": "Kazakhstan",
+      "region": "Kazakhstan",
+      "city": "Almaty",
+      "aliases": [
+        "Колледж Каспийского университета",
+        "Каспий колледжі"
+      ],
+      "sourceIds": [
+        "kzc-ccu-admission",
+        "kzc-ccu-fees"
+      ]
+    },
+    {
+      "id": "kz-altped-college",
+      "name": "ALT Pedagogical College",
+      "country": "Kazakhstan",
+      "region": "Kazakhstan",
+      "city": "Almaty",
+      "aliases": [
+        "Педагогический колледж АЛТ"
+      ],
+      "sourceIds": [
+        "kzc-altped-programmes"
+      ]
+    },
+    {
+      "id": "kz-rma-college",
+      "name": "Republican Medical Academy College",
+      "country": "Kazakhstan",
+      "region": "Kazakhstan",
+      "city": "Astana",
+      "aliases": [
+        "Республиканская медицинская академия",
+        "РМА колледж"
+      ],
+      "sourceIds": [
+        "kzc-rma-home",
+        "kzc-rma-programmes"
+      ]
+    },
+    {
+      "id": "kz-kaznui-college",
+      "name": "Kazakh National University of Arts College",
+      "country": "Kazakhstan",
+      "region": "Kazakhstan",
+      "city": "Astana",
+      "aliases": [
+        "КазНУИ колледж",
+        "ҚазҰӨУ колледжі"
+      ],
+      "sourceIds": [
+        "kzc-kaznui-admission",
+        "kzc-kaznui-rules"
+      ]
+    },
+    {
+      "id": "kz-auezov-college",
+      "name": "Auezov University College",
+      "country": "Kazakhstan",
+      "region": "Kazakhstan",
+      "city": "Shymkent",
+      "aliases": [
+        "ОҚУ колледжі",
+        "Колледж ЮКУ"
+      ],
+      "sourceIds": [
+        "kzc-auezov-college"
+      ]
+    },
+    {
+      "id": "kz-kvptk-college",
+      "name": "Karaganda Higher Polytechnic College",
+      "country": "Kazakhstan",
+      "region": "Kazakhstan",
+      "city": "Karaganda",
+      "aliases": [
+        "КВПТК",
+        "Карагандинский политехнический колледж"
+      ],
+      "sourceIds": [
+        "kzc-kvptk-programmes",
+        "kzc-kvptk-rules"
+      ]
+    }
+  ],
+  "programmes": [
+    {
+      "id": "kz-ccu-college-software",
+      "institutionId": "kz-ccu-college",
+      "name": "Software · 06130100",
+      "field": "Technology",
+      "subjectCodes": [
+        "0613"
+      ],
+      "qualification": "4S06130103 Software Developer",
+      "duration": "3 years 10 months after grade 9",
+      "credits": "Not published with a confirmed credit system",
+      "languages": [
+        "Russian"
+      ],
+      "description": "Write, test and maintain software.",
+      "curriculum": "Programming, databases and web development.",
+      "practical": "College practice placements; confirm details with the college.",
+      "campus": "Almaty",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "kzc-ccu-software",
+        "kzc-ccu-fees",
+        "kzc-ccu-admission"
+      ]
+    },
+    {
+      "id": "kz-ccu-college-hotel",
+      "institutionId": "kz-ccu-college",
+      "name": "Hotel business · 10130100",
+      "field": "Business & economics",
+      "subjectCodes": [
+        "1013"
+      ],
+      "qualification": "4S10130103 Hotel Operations Manager",
+      "duration": "2 years 10 months after grade 9",
+      "credits": "Not published with a confirmed credit system",
+      "languages": [
+        "Russian"
+      ],
+      "description": "Run day-to-day hotel operations and guest service.",
+      "curriculum": "Hotel operations, marketing, correspondence and a foreign language.",
+      "practical": "College practice placements; confirm details with the college.",
+      "campus": "Almaty",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "kzc-ccu-hotel",
+        "kzc-ccu-fees",
+        "kzc-ccu-admission"
+      ]
+    },
+    {
+      "id": "kz-ccu-college-tourism",
+      "institutionId": "kz-ccu-college",
+      "name": "Tourism · 10150100",
+      "field": "Business & economics",
+      "subjectCodes": [
+        "1015"
+      ],
+      "qualification": "4S10150104 Tourism Manager",
+      "duration": "2 years 10 months after grade 9",
+      "credits": "Not published with a confirmed credit system",
+      "languages": [
+        "Kazakh",
+        "Russian"
+      ],
+      "description": "Plan trips, routes and bookings for travellers.",
+      "curriculum": "Route planning, excursion programmes, hotel and ticket booking.",
+      "practical": "College practice placements; confirm details with the college.",
+      "campus": "Almaty",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "kzc-ccu-tourism",
+        "kzc-ccu-fees",
+        "kzc-ccu-admission"
+      ]
+    },
+    {
+      "id": "kz-altped-college-primary",
+      "institutionId": "kz-altped-college",
+      "name": "Primary teaching · 01140100",
+      "field": "Social sciences",
+      "subjectCodes": [
+        "0113"
+      ],
+      "qualification": "Teacher qualification within 01140100; exact qualification code not published",
+      "duration": "3 years 10 months after grade 9",
+      "credits": "Not published with a confirmed credit system",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Teach children in grades 1–4.",
+      "curriculum": "Pedagogy, teaching methods and school practice.",
+      "practical": "College practice placements; confirm details with the college.",
+      "campus": "Almaty",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "kzc-altped-programmes",
+        "kzc-altped-rules"
+      ]
+    },
+    {
+      "id": "kz-altped-college-informatics",
+      "institutionId": "kz-altped-college",
+      "name": "Informatics · 01140700",
+      "field": "Social sciences",
+      "subjectCodes": [
+        "0114",
+        "0613"
+      ],
+      "qualification": "Teacher qualification within 01140700; exact qualification code not published",
+      "duration": "3 years 10 months after grade 9",
+      "credits": "Not published with a confirmed credit system",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Teach school informatics and algorithms.",
+      "curriculum": "Pedagogy, teaching methods and school practice.",
+      "practical": "College practice placements; confirm details with the college.",
+      "campus": "Almaty",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "kzc-altped-programmes",
+        "kzc-altped-rules"
+      ]
+    },
+    {
+      "id": "kz-altped-college-preschool",
+      "institutionId": "kz-altped-college",
+      "name": "Preschool education · 01120100",
+      "field": "Social sciences",
+      "subjectCodes": [
+        "0112"
+      ],
+      "qualification": "Teacher qualification within 01120100; exact qualification code not published",
+      "duration": "3 years 10 months after grade 9",
+      "credits": "Not published with a confirmed credit system",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Educate and care for young children.",
+      "curriculum": "Pedagogy, teaching methods and school practice.",
+      "practical": "College practice placements; confirm details with the college.",
+      "campus": "Almaty",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "kzc-altped-programmes",
+        "kzc-altped-rules"
+      ]
+    },
+    {
+      "id": "kz-rma-college-paramedic",
+      "institutionId": "kz-rma-college",
+      "name": "General medicine · 09120100",
+      "field": "Health & life sciences",
+      "subjectCodes": [
+        "0912"
+      ],
+      "qualification": "4S09120101 Paramedic",
+      "duration": "3 years 10 months after grade 9",
+      "credits": "Not published with a confirmed credit system",
+      "languages": [
+        "Kazakh",
+        "Russian"
+      ],
+      "description": "Give first-line medical care and emergency help.",
+      "curriculum": "Clinical subjects, anatomy and supervised clinical practice.",
+      "practical": "College practice placements; confirm details with the college.",
+      "campus": "Astana",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "kzc-rma-programmes",
+        "kzc-rma-fees",
+        "kzc-rma-rules",
+        "kzc-rma-home"
+      ]
+    },
+    {
+      "id": "kz-rma-college-nursing",
+      "institutionId": "kz-rma-college",
+      "name": "Nursing · 09130100",
+      "field": "Health & life sciences",
+      "subjectCodes": [
+        "0913"
+      ],
+      "qualification": "4S09130103 General Practice Nurse",
+      "duration": "3 years 10 months after grade 9",
+      "credits": "Not published with a confirmed credit system",
+      "languages": [
+        "Kazakh",
+        "Russian"
+      ],
+      "description": "Care for patients in clinics and hospitals.",
+      "curriculum": "Clinical subjects, anatomy and supervised clinical practice.",
+      "practical": "College practice placements; confirm details with the college.",
+      "campus": "Astana",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "kzc-rma-programmes",
+        "kzc-rma-fees",
+        "kzc-rma-rules",
+        "kzc-rma-home"
+      ]
+    },
+    {
+      "id": "kz-rma-college-dentistry",
+      "institutionId": "kz-rma-college",
+      "name": "Dentistry · 09110100",
+      "field": "Health & life sciences",
+      "subjectCodes": [
+        "0911"
+      ],
+      "qualification": "4S09110102 Dentist",
+      "duration": "3 years 10 months after grade 9",
+      "credits": "Not published with a confirmed credit system",
+      "languages": [
+        "Kazakh",
+        "Russian"
+      ],
+      "description": "Treat and prevent common dental problems.",
+      "curriculum": "Clinical subjects, anatomy and supervised clinical practice.",
+      "practical": "College practice placements; confirm details with the college.",
+      "campus": "Astana",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "kzc-rma-programmes",
+        "kzc-rma-fees",
+        "kzc-rma-rules",
+        "kzc-rma-home"
+      ]
+    },
+    {
+      "id": "kz-kaznui-college-graphic-design",
+      "institutionId": "kz-kaznui-college",
+      "name": "Graphic and multimedia design · 02110300",
+      "field": "Arts & design",
+      "subjectCodes": [
+        "0211",
+        "0212"
+      ],
+      "qualification": "4S02110304 Graphic Designer",
+      "duration": "To be confirmed",
+      "credits": "Not published with a confirmed credit system",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Design visual identity, print and digital graphics.",
+      "curriculum": "Academic drawing, painting, composition and studio projects.",
+      "practical": "College practice placements; confirm details with the college.",
+      "campus": "Astana",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "kzc-kaznui-rules",
+        "kzc-kaznui-fees",
+        "kzc-kaznui-admission"
+      ]
+    },
+    {
+      "id": "kz-kaznui-college-fine-art",
+      "institutionId": "kz-kaznui-college",
+      "name": "Painting, sculpture and graphics · 02130100",
+      "field": "Arts & design",
+      "subjectCodes": [
+        "0213"
+      ],
+      "qualification": "4S02130101 Artist; 4S02130102 Illustrator; 4S02130103 Sculptor",
+      "duration": "To be confirmed",
+      "credits": "Not published with a confirmed credit system",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Develop skills in painting, drawing and sculpture.",
+      "curriculum": "Academic drawing, painting, composition and studio projects.",
+      "practical": "College practice placements; confirm details with the college.",
+      "campus": "Astana",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "kzc-kaznui-rules",
+        "kzc-kaznui-fees",
+        "kzc-kaznui-admission"
+      ]
+    },
+    {
+      "id": "kz-auezov-college-electricity",
+      "institutionId": "kz-auezov-college",
+      "name": "Electricity supply · 07130200",
+      "field": "Engineering",
+      "subjectCodes": [
+        "0713"
+      ],
+      "qualification": "4S07130202 Electrical Technician",
+      "duration": "To be confirmed",
+      "credits": "Not published with a confirmed credit system",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Install and maintain power supply systems.",
+      "curriculum": "Electrical engineering, networks and safety.",
+      "practical": "College practice placements; confirm details with the college.",
+      "campus": "Shymkent",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "kzc-auezov-college"
+      ]
+    },
+    {
+      "id": "kz-auezov-college-construction",
+      "institutionId": "kz-auezov-college",
+      "name": "Building construction and operation · 07320100",
+      "field": "Engineering",
+      "subjectCodes": [
+        "0732"
+      ],
+      "qualification": "4S07320106 Construction Technician",
+      "duration": "To be confirmed",
+      "credits": "Not published with a confirmed credit system",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Build and maintain buildings and structures.",
+      "curriculum": "Building technology, drawings and site practice.",
+      "practical": "College practice placements; confirm details with the college.",
+      "campus": "Shymkent",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "kzc-auezov-college"
+      ]
+    },
+    {
+      "id": "kz-auezov-college-machine-building",
+      "institutionId": "kz-auezov-college",
+      "name": "Machine-building technology · 07150100",
+      "field": "Engineering",
+      "subjectCodes": [
+        "0715"
+      ],
+      "qualification": "4S07150105 Process Technician",
+      "duration": "To be confirmed",
+      "credits": "Not published with a confirmed credit system",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Make and machine metal parts for industry.",
+      "curriculum": "Machining, materials and technical drawing.",
+      "practical": "College practice placements; confirm details with the college.",
+      "campus": "Shymkent",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "kzc-auezov-college"
+      ]
+    },
+    {
+      "id": "kz-auezov-college-physical-education",
+      "institutionId": "kz-auezov-college",
+      "name": "Physical education and sport · 01140500",
+      "field": "Social sciences",
+      "subjectCodes": [
+        "0114",
+        "1014"
+      ],
+      "qualification": "4S01140501 Physical Education Teacher",
+      "duration": "To be confirmed",
+      "credits": "Not published with a confirmed credit system",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Teach physical education and coach school sport.",
+      "curriculum": "Pedagogy, sports theory and coaching practice.",
+      "practical": "College practice placements; confirm details with the college.",
+      "campus": "Shymkent",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "kzc-auezov-college"
+      ]
+    },
+    {
+      "id": "kz-kvptk-college-electrical-equipment",
+      "institutionId": "kz-kvptk-college",
+      "name": "Electrical equipment · 07130100",
+      "field": "Engineering",
+      "subjectCodes": [
+        "0713"
+      ],
+      "qualification": "4S07130103 Electrical Technician",
+      "duration": "3 years 10 months or 2 years 10 months; the page does not say which is after grade 9",
+      "credits": "Not published with a confirmed credit system",
+      "languages": [
+        "To be confirmed"
+      ],
+      "description": "Install and service equipment of power stations and grids.",
+      "curriculum": "Electrical machines, power networks and safety.",
+      "practical": "College practice placements; confirm details with the college.",
+      "campus": "Karaganda",
+      "descriptionLanguage": "en",
+      "sourceIds": [
+        "kzc-kvptk-programmes",
+        "kzc-kvptk-rules"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "kz-ccu-college-software-after-9",
+      "programmeId": "kz-ccu-college-software",
+      "name": "Full-time college after Grade 9",
+      "entryAfter": 9,
+      "pathway": "college",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "eligibility": "Basic secondary school certificate (grade 9). State-funded places go by average certificate grade; paid places are also available.",
+      "recognition": "State diploma of technical and vocational education; university entry after college is a separate admission.",
+      "subjects": "Average grade of the school certificate",
+      "tests": {
+        "UNT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "SAT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ACT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "IELTS": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "TOEFL": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ENGLISH": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        }
+      },
+      "tuition": {
+        "amount": 1095000,
+        "currency": "KZT",
+        "period": "year",
+        "note": "2026–2027 fee for new students after grade 9; the 2027–2028 fee is not yet published."
+      },
+      "mandatoryFees": "Not published; confirm before committing.",
+      "living": "Unknown; no verified living-cost estimate.",
+      "nextAction": "Ask the college which places are state-funded for 2027 and apply between late June and 22 August.",
+      "questions": [
+        "Confirm the 2027–2028 fee and whether state-funded places are offered for this specialty."
+      ],
+      "sourceIds": [
+        "kzc-ccu-software",
+        "kzc-ccu-fees",
+        "kzc-ccu-admission"
+      ]
+    },
+    {
+      "id": "kz-ccu-college-hotel-after-9",
+      "programmeId": "kz-ccu-college-hotel",
+      "name": "Full-time college after Grade 9",
+      "entryAfter": 9,
+      "pathway": "college",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "eligibility": "Basic secondary school certificate (grade 9). State-funded places go by average certificate grade; paid places are also available.",
+      "recognition": "State diploma of technical and vocational education; university entry after college is a separate admission.",
+      "subjects": "Average grade of the school certificate",
+      "tests": {
+        "UNT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "SAT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ACT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "IELTS": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "TOEFL": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ENGLISH": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        }
+      },
+      "tuition": {
+        "amount": 990000,
+        "currency": "KZT",
+        "period": "year",
+        "note": "2026–2027 fee for new students after grade 9; the 2027–2028 fee is not yet published."
+      },
+      "mandatoryFees": "Not published; confirm before committing.",
+      "living": "Unknown; no verified living-cost estimate.",
+      "nextAction": "Ask the college which places are state-funded for 2027 and apply between late June and 22 August.",
+      "questions": [
+        "Confirm the 2027–2028 fee and whether state-funded places are offered for this specialty."
+      ],
+      "sourceIds": [
+        "kzc-ccu-hotel",
+        "kzc-ccu-fees",
+        "kzc-ccu-admission"
+      ]
+    },
+    {
+      "id": "kz-ccu-college-tourism-after-9",
+      "programmeId": "kz-ccu-college-tourism",
+      "name": "Full-time college after Grade 9",
+      "entryAfter": 9,
+      "pathway": "college",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "eligibility": "Basic secondary school certificate (grade 9). State-funded places go by average certificate grade; paid places are also available.",
+      "recognition": "State diploma of technical and vocational education; university entry after college is a separate admission.",
+      "subjects": "Average grade of the school certificate",
+      "tests": {
+        "UNT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "SAT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ACT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "IELTS": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "TOEFL": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ENGLISH": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        }
+      },
+      "tuition": {
+        "amount": 990000,
+        "currency": "KZT",
+        "period": "year",
+        "note": "2026–2027 fee for new students after grade 9; the 2027–2028 fee is not yet published."
+      },
+      "mandatoryFees": "Not published; confirm before committing.",
+      "living": "Unknown; no verified living-cost estimate.",
+      "nextAction": "Ask the college which places are state-funded for 2027 and apply between late June and 22 August.",
+      "questions": [
+        "Confirm the 2027–2028 fee and whether state-funded places are offered for this specialty."
+      ],
+      "sourceIds": [
+        "kzc-ccu-tourism",
+        "kzc-ccu-fees",
+        "kzc-ccu-admission"
+      ]
+    },
+    {
+      "id": "kz-altped-college-primary-after-9",
+      "programmeId": "kz-altped-college-primary",
+      "name": "Full-time college after Grade 9",
+      "entryAfter": 9,
+      "pathway": "college",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "eligibility": "Basic secondary school certificate (grade 9) with grades.",
+      "recognition": "State diploma of technical and vocational education; university entry after college is a separate admission.",
+      "subjects": "Average grade of the school certificate",
+      "tests": {
+        "UNT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "SAT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ACT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "IELTS": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "TOEFL": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ENGLISH": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "KZT",
+        "period": "unknown",
+        "note": "Fee and state-funded places are not published on the college page; ask the college."
+      },
+      "mandatoryFees": "Not published; confirm before committing.",
+      "living": "Unknown; no verified living-cost estimate.",
+      "nextAction": "Ask the college for the teaching language, the 2027 fee and state-funded places.",
+      "questions": [
+        "Confirm the teaching language and whether there is an entrance exam.",
+        "Confirm the 2027–2028 fee and whether state-funded places are offered for this specialty."
+      ],
+      "sourceIds": [
+        "kzc-altped-programmes",
+        "kzc-altped-rules"
+      ]
+    },
+    {
+      "id": "kz-altped-college-informatics-after-9",
+      "programmeId": "kz-altped-college-informatics",
+      "name": "Full-time college after Grade 9",
+      "entryAfter": 9,
+      "pathway": "college",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "eligibility": "Basic secondary school certificate (grade 9) with grades.",
+      "recognition": "State diploma of technical and vocational education; university entry after college is a separate admission.",
+      "subjects": "Average grade of the school certificate",
+      "tests": {
+        "UNT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "SAT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ACT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "IELTS": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "TOEFL": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ENGLISH": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "KZT",
+        "period": "unknown",
+        "note": "Fee and state-funded places are not published on the college page; ask the college."
+      },
+      "mandatoryFees": "Not published; confirm before committing.",
+      "living": "Unknown; no verified living-cost estimate.",
+      "nextAction": "Ask the college for the teaching language, the 2027 fee and state-funded places.",
+      "questions": [
+        "Confirm the teaching language and whether there is an entrance exam.",
+        "Confirm the 2027–2028 fee and whether state-funded places are offered for this specialty."
+      ],
+      "sourceIds": [
+        "kzc-altped-programmes",
+        "kzc-altped-rules"
+      ]
+    },
+    {
+      "id": "kz-altped-college-preschool-after-9",
+      "programmeId": "kz-altped-college-preschool",
+      "name": "Full-time college after Grade 9",
+      "entryAfter": 9,
+      "pathway": "college",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "eligibility": "Basic secondary school certificate (grade 9) with grades.",
+      "recognition": "State diploma of technical and vocational education; university entry after college is a separate admission.",
+      "subjects": "Average grade of the school certificate",
+      "tests": {
+        "UNT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "SAT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ACT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "IELTS": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "TOEFL": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ENGLISH": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "KZT",
+        "period": "unknown",
+        "note": "Fee and state-funded places are not published on the college page; ask the college."
+      },
+      "mandatoryFees": "Not published; confirm before committing.",
+      "living": "Unknown; no verified living-cost estimate.",
+      "nextAction": "Ask the college for the teaching language, the 2027 fee and state-funded places.",
+      "questions": [
+        "Confirm the teaching language and whether there is an entrance exam.",
+        "Confirm the 2027–2028 fee and whether state-funded places are offered for this specialty."
+      ],
+      "sourceIds": [
+        "kzc-altped-programmes",
+        "kzc-altped-rules"
+      ]
+    },
+    {
+      "id": "kz-rma-college-paramedic-after-9",
+      "programmeId": "kz-rma-college-paramedic",
+      "name": "Full-time college after Grade 9",
+      "entryAfter": 9,
+      "pathway": "college",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "eligibility": "Basic secondary school certificate (grade 9) and entrance exams in biology and chemistry. State-funded and paid places.",
+      "recognition": "State diploma of technical and vocational education; university entry after college is a separate admission.",
+      "subjects": "Biology and chemistry",
+      "tests": {
+        "UNT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "SAT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ACT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "IELTS": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "TOEFL": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ENGLISH": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        }
+      },
+      "tuition": {
+        "amount": 480000,
+        "currency": "KZT",
+        "period": "year",
+        "note": "2026–2027 fee for new students after grade 9; the 2027–2028 fee is not yet published."
+      },
+      "mandatoryFees": "Not published; confirm before committing.",
+      "living": "Unknown; no verified living-cost estimate.",
+      "nextAction": "Prepare for biology and chemistry; state-funded applications close in mid-August.",
+      "questions": [
+        "Confirm the 2027–2028 fee and whether state-funded places are offered for this specialty."
+      ],
+      "sourceIds": [
+        "kzc-rma-programmes",
+        "kzc-rma-fees",
+        "kzc-rma-rules",
+        "kzc-rma-home"
+      ]
+    },
+    {
+      "id": "kz-rma-college-nursing-after-9",
+      "programmeId": "kz-rma-college-nursing",
+      "name": "Full-time college after Grade 9",
+      "entryAfter": 9,
+      "pathway": "college",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "eligibility": "Basic secondary school certificate (grade 9) and entrance exams in biology and chemistry. State-funded and paid places.",
+      "recognition": "State diploma of technical and vocational education; university entry after college is a separate admission.",
+      "subjects": "Biology and chemistry",
+      "tests": {
+        "UNT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "SAT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ACT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "IELTS": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "TOEFL": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ENGLISH": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        }
+      },
+      "tuition": {
+        "amount": 480000,
+        "currency": "KZT",
+        "period": "year",
+        "note": "2026–2027 fee for new students after grade 9; the 2027–2028 fee is not yet published."
+      },
+      "mandatoryFees": "Not published; confirm before committing.",
+      "living": "Unknown; no verified living-cost estimate.",
+      "nextAction": "Prepare for biology and chemistry; state-funded applications close in mid-August.",
+      "questions": [
+        "Confirm the 2027–2028 fee and whether state-funded places are offered for this specialty."
+      ],
+      "sourceIds": [
+        "kzc-rma-programmes",
+        "kzc-rma-fees",
+        "kzc-rma-rules",
+        "kzc-rma-home"
+      ]
+    },
+    {
+      "id": "kz-rma-college-dentistry-after-9",
+      "programmeId": "kz-rma-college-dentistry",
+      "name": "Full-time college after Grade 9",
+      "entryAfter": 9,
+      "pathway": "college",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "eligibility": "Basic secondary school certificate (grade 9) and entrance exams in biology and chemistry. State-funded and paid places.",
+      "recognition": "State diploma of technical and vocational education; university entry after college is a separate admission.",
+      "subjects": "Biology and chemistry",
+      "tests": {
+        "UNT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "SAT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ACT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "IELTS": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "TOEFL": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ENGLISH": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        }
+      },
+      "tuition": {
+        "amount": 510000,
+        "currency": "KZT",
+        "period": "year",
+        "note": "2026–2027 fee for new students after grade 9; the 2027–2028 fee is not yet published."
+      },
+      "mandatoryFees": "Not published; confirm before committing.",
+      "living": "Unknown; no verified living-cost estimate.",
+      "nextAction": "Prepare for biology and chemistry; state-funded applications close in mid-August.",
+      "questions": [
+        "Confirm the 2027–2028 fee and whether state-funded places are offered for this specialty."
+      ],
+      "sourceIds": [
+        "kzc-rma-programmes",
+        "kzc-rma-fees",
+        "kzc-rma-rules",
+        "kzc-rma-home"
+      ]
+    },
+    {
+      "id": "kz-kaznui-college-graphic-design-after-9",
+      "programmeId": "kz-kaznui-college-graphic-design",
+      "name": "Full-time college after Grade 9",
+      "entryAfter": 9,
+      "pathway": "college",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "eligibility": "Basic secondary school certificate (grade 9) and creative exams: drawing, academic painting and composition. Grade-9 applicants can compete for state-funded places.",
+      "recognition": "State diploma of technical and vocational education; university entry after college is a separate admission.",
+      "subjects": "Creative exams: drawing, painting, composition",
+      "tests": {
+        "UNT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "SAT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ACT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "IELTS": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "TOEFL": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ENGLISH": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        }
+      },
+      "tuition": {
+        "amount": 799000,
+        "currency": "KZT",
+        "period": "year",
+        "note": "2026–2027 fee for year 1; later years cost 720,500 and 655,000 tenge. State-funded places exist for grade-9 applicants. The 2027–2028 fee is not yet published."
+      },
+      "mandatoryFees": "Not published; confirm before committing.",
+      "living": "Unknown; no verified living-cost estimate.",
+      "nextAction": "Build a drawing and painting portfolio; creative exams were held in late July in 2026.",
+      "questions": [
+        "Confirm the study length after grade 9 and the teaching language."
+      ],
+      "sourceIds": [
+        "kzc-kaznui-rules",
+        "kzc-kaznui-fees",
+        "kzc-kaznui-admission"
+      ]
+    },
+    {
+      "id": "kz-kaznui-college-fine-art-after-9",
+      "programmeId": "kz-kaznui-college-fine-art",
+      "name": "Full-time college after Grade 9",
+      "entryAfter": 9,
+      "pathway": "college",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "eligibility": "Basic secondary school certificate (grade 9) and creative exams: drawing, academic painting and composition. Grade-9 applicants can compete for state-funded places.",
+      "recognition": "State diploma of technical and vocational education; university entry after college is a separate admission.",
+      "subjects": "Creative exams: drawing, painting, composition",
+      "tests": {
+        "UNT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "SAT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ACT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "IELTS": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "TOEFL": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ENGLISH": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        }
+      },
+      "tuition": {
+        "amount": 799000,
+        "currency": "KZT",
+        "period": "year",
+        "note": "2026–2027 fee for year 1; later years cost 720,500 and 655,000 tenge. State-funded places exist for grade-9 applicants. The 2027–2028 fee is not yet published."
+      },
+      "mandatoryFees": "Not published; confirm before committing.",
+      "living": "Unknown; no verified living-cost estimate.",
+      "nextAction": "Build a drawing and painting portfolio; creative exams were held in late July in 2026.",
+      "questions": [
+        "Confirm the study length after grade 9 and the teaching language."
+      ],
+      "sourceIds": [
+        "kzc-kaznui-rules",
+        "kzc-kaznui-fees",
+        "kzc-kaznui-admission"
+      ]
+    },
+    {
+      "id": "kz-auezov-college-electricity-after-9",
+      "programmeId": "kz-auezov-college-electricity",
+      "name": "Full-time college after Grade 9",
+      "entryAfter": 9,
+      "pathway": "college",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "eligibility": "Basic secondary school certificate (grade 9), medical certificates 086/u and 063, photos and ID. State-funded places for 2026–2027.",
+      "recognition": "State diploma of technical and vocational education; university entry after college is a separate admission.",
+      "subjects": "Average grade of the school certificate",
+      "tests": {
+        "UNT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "SAT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ACT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "IELTS": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "TOEFL": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ENGLISH": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "KZT",
+        "period": "unknown",
+        "note": "State-funded places were offered for 2026–2027; the paid fee is not published."
+      },
+      "mandatoryFees": "Not published; confirm before committing.",
+      "living": "Unknown; no verified living-cost estimate.",
+      "nextAction": "Call the college admissions office to confirm 2027 places, study length and language.",
+      "questions": [
+        "Confirm the study length and teaching language for this specialty."
+      ],
+      "sourceIds": [
+        "kzc-auezov-college"
+      ]
+    },
+    {
+      "id": "kz-auezov-college-construction-after-9",
+      "programmeId": "kz-auezov-college-construction",
+      "name": "Full-time college after Grade 9",
+      "entryAfter": 9,
+      "pathway": "college",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "eligibility": "Basic secondary school certificate (grade 9), medical certificates 086/u and 063, photos and ID. State-funded places for 2026–2027.",
+      "recognition": "State diploma of technical and vocational education; university entry after college is a separate admission.",
+      "subjects": "Average grade of the school certificate",
+      "tests": {
+        "UNT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "SAT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ACT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "IELTS": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "TOEFL": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ENGLISH": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "KZT",
+        "period": "unknown",
+        "note": "State-funded places were offered for 2026–2027; the paid fee is not published."
+      },
+      "mandatoryFees": "Not published; confirm before committing.",
+      "living": "Unknown; no verified living-cost estimate.",
+      "nextAction": "Call the college admissions office to confirm 2027 places, study length and language.",
+      "questions": [
+        "Confirm the study length and teaching language for this specialty."
+      ],
+      "sourceIds": [
+        "kzc-auezov-college"
+      ]
+    },
+    {
+      "id": "kz-auezov-college-machine-building-after-9",
+      "programmeId": "kz-auezov-college-machine-building",
+      "name": "Full-time college after Grade 9",
+      "entryAfter": 9,
+      "pathway": "college",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "eligibility": "Basic secondary school certificate (grade 9), medical certificates 086/u and 063, photos and ID. State-funded places for 2026–2027.",
+      "recognition": "State diploma of technical and vocational education; university entry after college is a separate admission.",
+      "subjects": "Average grade of the school certificate",
+      "tests": {
+        "UNT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "SAT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ACT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "IELTS": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "TOEFL": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ENGLISH": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "KZT",
+        "period": "unknown",
+        "note": "State-funded places were offered for 2026–2027; the paid fee is not published."
+      },
+      "mandatoryFees": "Not published; confirm before committing.",
+      "living": "Unknown; no verified living-cost estimate.",
+      "nextAction": "Call the college admissions office to confirm 2027 places, study length and language.",
+      "questions": [
+        "Confirm the study length and teaching language for this specialty."
+      ],
+      "sourceIds": [
+        "kzc-auezov-college"
+      ]
+    },
+    {
+      "id": "kz-auezov-college-physical-education-after-9",
+      "programmeId": "kz-auezov-college-physical-education",
+      "name": "Full-time college after Grade 9",
+      "entryAfter": 9,
+      "pathway": "college",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "eligibility": "Basic secondary school certificate (grade 9), medical certificates 086/u and 063, photos and ID. State-funded places for 2026–2027.",
+      "recognition": "State diploma of technical and vocational education; university entry after college is a separate admission.",
+      "subjects": "Average grade of the school certificate",
+      "tests": {
+        "UNT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "SAT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ACT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "IELTS": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "TOEFL": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ENGLISH": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "KZT",
+        "period": "unknown",
+        "note": "State-funded places were offered for 2026–2027; the paid fee is not published."
+      },
+      "mandatoryFees": "Not published; confirm before committing.",
+      "living": "Unknown; no verified living-cost estimate.",
+      "nextAction": "Call the college admissions office to confirm 2027 places, study length and language.",
+      "questions": [
+        "Confirm the study length and teaching language for this specialty."
+      ],
+      "sourceIds": [
+        "kzc-auezov-college"
+      ]
+    },
+    {
+      "id": "kz-kvptk-college-electrical-equipment-after-9",
+      "programmeId": "kz-kvptk-college-electrical-equipment",
+      "name": "Full-time college after Grade 9",
+      "entryAfter": 9,
+      "pathway": "college",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "eligibility": "Basic secondary school certificate (grade 9); competition for state-funded places on certificate grades.",
+      "recognition": "State diploma of technical and vocational education; university entry after college is a separate admission.",
+      "subjects": "Average grade of the school certificate",
+      "tests": {
+        "UNT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "SAT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ACT": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "IELTS": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "TOEFL": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        },
+        "ENGLISH": {
+          "status": "not_required",
+          "detail": "College admission after grade 9 does not use this test."
+        }
+      },
+      "tuition": {
+        "amount": null,
+        "currency": "KZT",
+        "period": "unknown",
+        "note": "The college runs a state-funded places competition; the paid fee is not published."
+      },
+      "mandatoryFees": "Not published; confirm before committing.",
+      "living": "Unknown; no verified living-cost estimate.",
+      "nextAction": "Apply between 25 June and 22 August; ask the college for the study length and language.",
+      "questions": [
+        "Confirm the study length and teaching language for this specialty."
+      ],
+      "sourceIds": [
+        "kzc-kvptk-programmes",
+        "kzc-kvptk-rules"
+      ]
+    }
+  ],
+  "awards": [],
+  "deadlines": [
+    {
+      "id": "kz-colleges-2027-intake",
+      "routeIds": [
+        "kz-ccu-college-software-after-9",
+        "kz-ccu-college-hotel-after-9",
+        "kz-ccu-college-tourism-after-9",
+        "kz-altped-college-primary-after-9",
+        "kz-altped-college-informatics-after-9",
+        "kz-altped-college-preschool-after-9",
+        "kz-rma-college-paramedic-after-9",
+        "kz-rma-college-nursing-after-9",
+        "kz-rma-college-dentistry-after-9",
+        "kz-kaznui-college-graphic-design-after-9",
+        "kz-kaznui-college-fine-art-after-9",
+        "kz-auezov-college-electricity-after-9",
+        "kz-auezov-college-construction-after-9",
+        "kz-auezov-college-machine-building-after-9",
+        "kz-auezov-college-physical-education-after-9",
+        "kz-kvptk-college-electrical-equipment-after-9"
+      ],
+      "type": "admission",
+      "label": "2027 college intake dates not yet published",
+      "date": null,
+      "time": null,
+      "timezone": null,
+      "cycle": "2027",
+      "applicant": "Kazakhstan school leavers",
+      "status": "awaiting_publication",
+      "nextAction": "In 2026 applications ran from 25 June to mid or late August; check the college page from June 2027.",
+      "sourceIds": [
+        "kzc-ccu-admission",
+        "kzc-rma-rules",
+        "kzc-kaznui-admission",
+        "kzc-kvptk-rules"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kzc-ccu-fees",
+      "url": "https://ccu.edu.kz/abiturientu/stoimost-obucheniya/",
+      "title": "Caspian University College tuition 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Yearly fee after grade 9: Software 1,095,000 tenge; Hotel business and Tourism 990,000 tenge."
+    },
+    {
+      "id": "kzc-ccu-software",
+      "url": "https://ccu.edu.kz/specialnosti/programmnoe-obespechenie/",
+      "title": "Caspian University College: Software",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Qualification 4S06130103; taught in Russian; 3 years 10 months after grade 9."
+    },
+    {
+      "id": "kzc-ccu-hotel",
+      "url": "https://ccu.edu.kz/specialnosti/gostinichnyj-biznes/",
+      "title": "Caspian University College: Hotel business",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Qualification 4S10130103; taught in Russian; 2 years 10 months after grade 9."
+    },
+    {
+      "id": "kzc-ccu-tourism",
+      "url": "https://ccu.edu.kz/turizm-2/",
+      "title": "Caspian University College: Tourism",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Qualification 4S10150104; taught in Kazakh and Russian; 2 years 10 months after grade 9."
+    },
+    {
+      "id": "kzc-ccu-admission",
+      "url": "https://ccu.edu.kz/kak-postupit-na-grant-v-kolledzhi-g-almaty/",
+      "title": "Caspian University College: applying for a state grant",
+      "checked": "2026-12-04",
+      "cycle": "2026",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "After grade 9: state-funded applications 25 June–22 August, paid applications until 27 August. State places are allocated automatically by average certificate grade, 19–22 August."
+    },
+    {
+      "id": "kzc-altped-programmes",
+      "url": "https://pedkolledzhalt.edu.kz/speczialnosti/",
+      "title": "ALT Pedagogical College: specialties",
+      "checked": "2026-12-04",
+      "cycle": "current catalogue",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Preschool education, Primary teaching and Informatics: 3 years 10 months after grade 9. Teaching language and fees are not published on the page."
+    },
+    {
+      "id": "kzc-altped-rules",
+      "url": "https://pedkolledzhalt.edu.kz/pravila-priema/",
+      "title": "ALT Pedagogical College: admission rules",
+      "checked": "2026-12-04",
+      "cycle": "current catalogue",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Applicants after grade 9 submit the basic secondary school certificate with grades."
+    },
+    {
+      "id": "kzc-rma-home",
+      "url": "https://college.rma.edu.kz/",
+      "title": "Republican Medical Academy college",
+      "checked": "2026-12-04",
+      "cycle": "current catalogue",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Full-time study in Kazakh and Russian."
+    },
+    {
+      "id": "kzc-rma-programmes",
+      "url": "https://college.rma.edu.kz/?page_id=1741",
+      "title": "Republican Medical Academy college: specialties 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Paramedic, General nurse and Dentist: 3 years 10 months after grade 9."
+    },
+    {
+      "id": "kzc-rma-fees",
+      "url": "https://college.rma.edu.kz/?page_id=3631",
+      "title": "Republican Medical Academy college: price list 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Table 1 lists 2026–2027 fees for new students: Paramedic and General nurse 480,000 tenge a year, Dentist 510,000 tenge a year. Table 2 (450,000 / 480,000 tenge) is for continuing students."
+    },
+    {
+      "id": "kzc-rma-rules",
+      "url": "https://college.rma.edu.kz/?page_id=3626",
+      "title": "Republican Medical Academy college: admission rules 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "State-funded places: applications 25 June–15 August; paid places until 25 August. Entrance subjects: biology and chemistry. Enrolment by 31 August."
+    },
+    {
+      "id": "kzc-kaznui-admission",
+      "url": "https://kaznui.edu.kz/adm/college",
+      "title": "Kazakh National University of Arts college: admission 2026",
+      "checked": "2026-12-04",
+      "cycle": "2026",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Documents accepted 25 June–20 July 2026; creative exams 21–26 July 2026."
+    },
+    {
+      "id": "kzc-kaznui-rules",
+      "url": "https://kaznui.edu.kz/dbs/publications/80/kaz/%D0%9A%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6%D0%B3%D0%B5%20%D2%9B%D0%B0%D0%B1%D1%8B%D0%BB%D0%B4%D0%B0%D1%83%20%D1%82%D1%83%D1%80%D0%B0%D0%BB%D1%8B%20%D0%B5%D1%80%D0%B5%D0%B6%D0%B5.pdf",
+      "title": "Kazakh National University of Arts: college admission rules",
+      "checked": "2026-12-04",
+      "cycle": "current catalogue",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Grade-9 applicants may compete for state-funded places; grade-11 applicants study only on a paid basis. Design and fine-art exams: drawing, academic painting and composition."
+    },
+    {
+      "id": "kzc-kaznui-fees",
+      "url": "https://kaznui.edu.kz/dbs/publications/144/kaz/%D0%9A%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6%20%D0%B1%D0%BE%D0%B9%D1%8B%D0%BD%D1%88%D0%B0%20%D0%B0%D2%9B%D1%8B%D0%BB%D1%8B%20%D0%B1%D1%96%D0%BB%D1%96%D0%BC%20%D0%B1%D0%B5%D1%80%D1%83%20%D2%9B%D1%8B%D0%B7%D0%BC%D0%B5%D1%82%D1%82%D0%B5%D1%80%D1%96.pdf",
+      "title": "Kazakh National University of Arts: college fees 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Graphic and multimedia design; Painting, sculpture and graphics: 799,000 tenge in year 1, 720,500 in year 2, 655,000 in years 3 and 4."
+    },
+    {
+      "id": "kzc-auezov-college",
+      "url": "https://auezov.edu.kz/kaz/fac-college.html",
+      "title": "Auezov University college: state-funded places 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "200 state-funded places after grade 9, including Electricity supply, Building construction, Machine-building technology and Physical education. Duration, teaching language and fees per programme are not published."
+    },
+    {
+      "id": "kzc-kvptk-programmes",
+      "url": "https://kvptk.edu.kz/ru/nashi-specialnosti",
+      "title": "Karaganda Higher Polytechnic College: specialties",
+      "checked": "2026-12-04",
+      "cycle": "current catalogue",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Electrical equipment, qualification 4S07130103: the page lists 3 years 10 months and 2 years 10 months without saying which entry base each is for."
+    },
+    {
+      "id": "kzc-kvptk-rules",
+      "url": "https://kvptk.edu.kz/ru/pravila-priyoma",
+      "title": "Karaganda Higher Polytechnic College: admission rules",
+      "checked": "2026-12-04",
+      "cycle": "current catalogue",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Mid-level specialties after grade 9 or 11: applications 25 June–22 August; paid places until 27 August."
+    }
+  ]
+}
