@@ -184,7 +184,7 @@
         "0912"
       ],
       "qualification": "To be confirmed",
-      "duration": "To be confirmed",
+      "duration": "6 years",
       "languages": [
         "To be confirmed"
       ],
@@ -193,7 +193,8 @@
       "practical": "Clinical training details need confirmation in the current curriculum.",
       "campus": "Astana",
       "sourceIds": [
-        "b2-s-amu-main"
+        "b2-s-amu-main",
+        "kz-fee-amu-2026"
       ],
       "descriptionLanguage": "en",
       "credits": "Not yet verified"
@@ -451,10 +452,10 @@
       "applicant": "Kazakhstan school leavers",
       "recognition": "Domestic school-leaver route; confirm diploma and original-document requirements.",
       "tuition": {
-        "amount": null,
+        "amount": 2280000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "year",
+        "note": "2026–2027 fee for new students after school; the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Ask for the current mandatory-fee schedule.",
       "living": "No verified living-cost estimate.",
@@ -495,7 +496,8 @@
       "nextAction": "Strengthen Biology and Chemistry for the UNT and ask the university about the minimum score for medicine.",
       "sourceIds": [
         "b2-s-amu-intl",
-        "b2-s-amu-main"
+        "b2-s-amu-main",
+        "kz-fee-amu-2026"
       ],
       "name": "School-leaver UNT route",
       "entryAfter": 11,
@@ -649,10 +651,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 684000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "year",
+        "note": "2026–2027 fee for new students after grade 9; the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Ask for the current mandatory-fee schedule.",
       "living": "No verified living-cost estimate.",
@@ -662,7 +664,8 @@
       ],
       "sourceIds": [
         "b2-s-kaznai-col",
-        "b2-s-kaznai"
+        "b2-s-kaznai",
+        "kz-fee-kaznai-2026"
       ]
     },
     {
@@ -1263,6 +1266,26 @@
       "applicant": "Kazakhstan school leavers",
       "status": "verified",
       "note": "Approved 15 June 2026. Veterinary: 1,089,300 tenge a year for citizens of Kazakhstan."
+    },
+    {
+      "id": "kz-fee-amu-2026",
+      "url": "https://amu.edu.kz/ru/postupayushchim/preyskurant-tsen-na-obrazovatelnye-uslugi/",
+      "title": "Astana Medical University price list, 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "First-year Medicine for citizens of Kazakhstan: 6 years, 2,280,000 tenge a year."
+    },
+    {
+      "id": "kz-fee-kaznai-2026",
+      "url": "https://kaznai.kz/wp-content/uploads/2026/08/o-u-o-ysy-bojynsha-a-parat-2026.pdf",
+      "title": "Zhurgenov Academy college tuition, 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Applicants after Grade 9",
+      "status": "verified",
+      "note": "Approved 31 March 2026 (Protocol No. 9). College first year (2026 intake), Graphic and Multimedia Design: 684,000 tenge a year."
     }
   ]
 }

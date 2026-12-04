@@ -252,9 +252,10 @@
       ],
       "qualification": "Bachelor of Natural Sciences",
       "duration": "4 years",
-      "credits": "Not yet verified",
+      "credits": "244 credits",
       "languages": [
-        "To be confirmed"
+        "Kazakh",
+        "Russian"
       ],
       "description": "Study ecosystems, pollution and how to protect nature.",
       "curriculum": "Ecology and nature-management trajectory; see the 2025–2029 programme document.",
@@ -262,7 +263,8 @@
       "campus": "Almaty",
       "sourceIds": [
         "b1-s-kaznaru-eco",
-        "b1-s-kaznaru-op"
+        "b1-s-kaznaru-op",
+        "kz-op-kaznaru-eco"
       ],
       "descriptionLanguage": "en"
     },
@@ -522,7 +524,8 @@
       "nextAction": "Ask admissions which two languages you can combine and which UNT subjects apply this year.",
       "sourceIds": [
         "b1-s-abai-list",
-        "b1-s-abai-dept"
+        "b1-s-abai-dept",
+        "kz-fee-abai-2026"
       ],
       "name": "School-leaver UNT route",
       "entryAfter": 11,
@@ -530,10 +533,10 @@
       "applicant": "Kazakhstan school leavers",
       "recognition": "Domestic school-leaver route; confirm diploma and original-document requirements.",
       "tuition": {
-        "amount": null,
+        "amount": 1100000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "year",
+        "note": "2026–2027 fee for new students after school; the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Ask for the current mandatory-fee schedule.",
       "living": "No verified living-cost estimate.",
@@ -576,7 +579,8 @@
       "nextAction": "Choose which eastern language you want to study, then ask admissions about the UNT subjects.",
       "sourceIds": [
         "b1-s-ablai-transl",
-        "b1-s-ablai-bachelor"
+        "b1-s-ablai-bachelor",
+        "kz-fee-ablai-2026"
       ],
       "name": "School-leaver UNT route",
       "entryAfter": 11,
@@ -584,10 +588,10 @@
       "applicant": "Kazakhstan school leavers",
       "recognition": "Domestic school-leaver route; confirm diploma and original-document requirements.",
       "tuition": {
-        "amount": null,
+        "amount": 1345000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "year",
+        "note": "2026–2027 fee after grade 11: 1,345,000 tenge with Korean, 1,395,000 tenge with Chinese. The 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Ask for the current mandatory-fee schedule.",
       "living": "No verified living-cost estimate.",
@@ -684,7 +688,8 @@
       "nextAction": "Check the 2027 applicant page for grant numbers and the document window.",
       "sourceIds": [
         "b1-s-iuth-talapker",
-        "b1-s-iuth-programmes"
+        "b1-s-iuth-programmes",
+        "kz-fee-iuth-2026"
       ],
       "name": "School-leaver UNT route",
       "entryAfter": 11,
@@ -692,10 +697,10 @@
       "applicant": "Kazakhstan school leavers",
       "recognition": "Domestic school-leaver route; confirm diploma and original-document requirements.",
       "tuition": {
-        "amount": null,
+        "amount": 600000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "year",
+        "note": "2026–2027 fee for the 3-year track (450,000 tenge a year on the 4-year track). The 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Ask for the current mandatory-fee schedule.",
       "living": "No verified living-cost estimate.",
@@ -1422,6 +1427,46 @@
       "applicant": "Kazakhstan school leavers",
       "status": "verified",
       "note": "Approved 26 May 2026. Ecology: 880,000 tenge a year, 15,560 tenge per credit."
+    },
+    {
+      "id": "kz-fee-abai-2026",
+      "url": "https://abaiuniversity.edu.kz/uploads/price_ru_merged.pdf",
+      "title": "Abai KazNPU tuition price list, 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Approved 17 December 2025. Foreign language teacher training (B018): 1,100,000 tenge a year for first-year full-time students."
+    },
+    {
+      "id": "kz-fee-ablai-2026",
+      "url": "https://www.ablaikhan.kz/images/2526/RU_%D0%9F%D0%A0%D0%95%D0%99%D0%A1%D0%9A%D0%A3%D0%A0%D0%90%D0%9D%D0%A2_FINAL_%D0%9F%D1%80%D0%B8%D0%B5%D0%BC_2026_%D0%91%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0%D0%B2%D1%80%D0%B8%D0%B0%D1%82_11%D0%BA%D0%BB_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D0%B5_%D0%A0%D0%9A.pdf",
+      "title": "Ablai Khan University bachelor tuition for citizens of Kazakhstan, 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Approved 18 June 2026. Translation Studies (6B02301), 4 years after grade 11: 1,345,000 tenge a year with Korean, 1,395,000 tenge a year with Chinese."
+    },
+    {
+      "id": "kz-fee-iuth-2026",
+      "url": "https://iuth.edu.kz/ru/stoimost-obucheniya/",
+      "title": "IUTH tuition fees, 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "6B11101 Organization of the Tourism and Hospitality Industry for citizens of Kazakhstan: 600,000 tenge a year (7,500 tenge per credit) on the 3-year track; 450,000 tenge a year on the 4-year track."
+    },
+    {
+      "id": "kz-op-kaznaru-eco",
+      "url": "https://www.kaznaru.edu.kz/storage/files/366023898369033a5f4f65e860873915_%D0%9E%D0%9F%206%D0%9205201%20%E2%80%93%20%D0%AD%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%202025-2029%20%D0%B3%D0%B3.pdf",
+      "title": "KazNARU: 6B05201 Ecology educational programme, 2025–2029",
+      "checked": "2026-12-04",
+      "cycle": "2025–2029 programme",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Approved 2025 (Protocol No. 46). Taught in Kazakh and Russian; 4 years, 244 credits."
     }
   ]
 }

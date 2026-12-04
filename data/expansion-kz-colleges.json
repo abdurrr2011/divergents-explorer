@@ -857,16 +857,16 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 480000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "2026–2027 price list shows two amounts (480,000 or 450,000 tenge a year) without saying which applies to new students."
+        "period": "year",
+        "note": "2026–2027 fee for new students after grade 9; the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
       "nextAction": "Prepare for biology and chemistry; state-funded applications close in mid-August.",
       "questions": [
-        "Ask which price table applies to new students in 2027."
+        "Confirm the 2027–2028 fee and whether state-funded places are offered for this specialty."
       ],
       "sourceIds": [
         "kzc-rma-programmes",
@@ -913,16 +913,16 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 480000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "2026–2027 price list shows two amounts (480,000 or 450,000 tenge a year) without saying which applies to new students."
+        "period": "year",
+        "note": "2026–2027 fee for new students after grade 9; the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
       "nextAction": "Prepare for biology and chemistry; state-funded applications close in mid-August.",
       "questions": [
-        "Ask which price table applies to new students in 2027."
+        "Confirm the 2027–2028 fee and whether state-funded places are offered for this specialty."
       ],
       "sourceIds": [
         "kzc-rma-programmes",
@@ -969,16 +969,16 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 510000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "2026–2027 price list shows two amounts (510,000 or 480,000 tenge a year) without saying which applies to new students."
+        "period": "year",
+        "note": "2026–2027 fee for new students after grade 9; the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
       "nextAction": "Prepare for biology and chemistry; state-funded applications close in mid-August.",
       "questions": [
-        "Ask which price table applies to new students in 2027."
+        "Confirm the 2027–2028 fee and whether state-funded places are offered for this specialty."
       ],
       "sourceIds": [
         "kzc-rma-programmes",
@@ -1502,7 +1502,7 @@
       "cycle": "2026/27",
       "applicant": "Kazakhstan school leavers",
       "status": "verified",
-      "note": "The page shows two tables: Paramedic and General nurse 480,000 or 450,000 tenge, Dentist 510,000 or 480,000 tenge. It does not say which table applies to new students."
+      "note": "Table 1 lists 2026–2027 fees for new students: Paramedic and General nurse 480,000 tenge a year, Dentist 510,000 tenge a year. Table 2 (450,000 / 480,000 tenge) is for continuing students."
     },
     {
       "id": "kzc-rma-rules",

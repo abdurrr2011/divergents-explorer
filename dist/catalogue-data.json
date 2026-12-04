@@ -1806,9 +1806,10 @@
       ],
       "qualification": "Bachelor of Natural Sciences",
       "duration": "4 years",
-      "credits": "Not yet verified",
+      "credits": "244 credits",
       "languages": [
-        "To be confirmed"
+        "Kazakh",
+        "Russian"
       ],
       "description": "Study ecosystems, pollution and how to protect nature.",
       "curriculum": "Ecology and nature-management trajectory; see the 2025–2029 programme document.",
@@ -1816,7 +1817,8 @@
       "campus": "Almaty",
       "sourceIds": [
         "b1-s-kaznaru-eco",
-        "b1-s-kaznaru-op"
+        "b1-s-kaznaru-op",
+        "kz-op-kaznaru-eco"
       ],
       "descriptionLanguage": "en"
     },
@@ -2017,7 +2019,7 @@
         "0912"
       ],
       "qualification": "To be confirmed",
-      "duration": "To be confirmed",
+      "duration": "6 years",
       "languages": [
         "To be confirmed"
       ],
@@ -2026,7 +2028,8 @@
       "practical": "Clinical training details need confirmation in the current curriculum.",
       "campus": "Astana",
       "sourceIds": [
-        "b2-s-amu-main"
+        "b2-s-amu-main",
+        "kz-fee-amu-2026"
       ],
       "descriptionLanguage": "en",
       "credits": "Not yet verified"
@@ -2256,16 +2259,18 @@
         "0313"
       ],
       "qualification": "Bachelor’s degree",
-      "duration": "To be confirmed",
+      "duration": "3 years",
       "languages": [
-        "To be confirmed"
+        "Kazakh",
+        "Russian"
       ],
       "description": "Study how people think, feel and behave, and how to help them.",
       "curriculum": "Psychology bachelor programme at a private business university.",
       "practical": "Practice arrangements need confirmation.",
       "campus": "Almaty",
       "sourceIds": [
-        "b3-s-almau-fee"
+        "b3-s-almau-fee",
+        "kz-prog-almau-psy"
       ],
       "descriptionLanguage": "en",
       "credits": "Not yet verified"
@@ -2279,16 +2284,18 @@
         "0215"
       ],
       "qualification": "Bachelor’s degree",
-      "duration": "To be confirmed",
+      "duration": "4 years",
       "languages": [
-        "To be confirmed"
+        "Kazakh",
+        "Russian"
       ],
       "description": "Train as a professional performer on piano, strings, wind or percussion.",
       "curriculum": "Instrumental performance; the conservatory also teaches composition, vocal art, conducting and traditional music.",
       "practical": "Concert and ensemble practice; confirm details with the conservatory.",
       "campus": "Almaty",
       "sourceIds": [
-        "b3-s-kcons-fee"
+        "b3-s-kcons-fee",
+        "kz-op-kcons-instr"
       ],
       "descriptionLanguage": "en",
       "credits": "Not yet verified"
@@ -2302,16 +2309,18 @@
         "1014"
       ],
       "qualification": "Bachelor’s degree",
-      "duration": "To be confirmed",
+      "duration": "3 years",
       "languages": [
-        "To be confirmed"
+        "Kazakh",
+        "Russian"
       ],
       "description": "Become a coach in your sport and learn how to train athletes.",
       "curriculum": "Coaching in a chosen sport at a specialised sports university.",
       "practical": "Coaching practice details need confirmation.",
       "campus": "Almaty",
       "sourceIds": [
-        "b3-s-knus-fee"
+        "b3-s-knus-fee",
+        "kz-prog-knus-coach"
       ],
       "descriptionLanguage": "en",
       "credits": "Not yet verified"
@@ -2869,10 +2878,12 @@
         "0732"
       ],
       "qualification": "Bachelor’s degree",
-      "duration": "To be confirmed",
-      "credits": "Not yet verified",
+      "duration": "4 years",
+      "credits": "240 ECTS",
       "languages": [
-        "To be confirmed"
+        "Kazakh",
+        "Russian",
+        "English"
       ],
       "description": "Learn how buildings are designed, built and maintained.",
       "curriculum": "Building design, materials, construction and operation.",
@@ -2880,7 +2891,8 @@
       "campus": "Almaty",
       "descriptionLanguage": "en",
       "sourceIds": [
-        "xk-sat-programme"
+        "xk-sat-programme",
+        "kz-op-satbayev-civil"
       ]
     },
     {
@@ -2895,7 +2907,9 @@
       "duration": "To be confirmed",
       "credits": "Not yet verified",
       "languages": [
-        "To be confirmed"
+        "Kazakh",
+        "Russian",
+        "English"
       ],
       "description": "Study the human body, disease and care for patients.",
       "curriculum": "Biomedical and clinical modules, communication and public health.",
@@ -2903,7 +2917,8 @@
       "campus": "Almaty",
       "descriptionLanguage": "en",
       "sourceIds": [
-        "xk-med-programme"
+        "xk-med-programme",
+        "kz-fee-kaznmu-2026"
       ]
     },
     {
@@ -2938,7 +2953,7 @@
         "0413"
       ],
       "qualification": "Bachelor of Management",
-      "duration": "To be confirmed",
+      "duration": "4 years",
       "credits": "146 KIMEP credits / 240 ECTS",
       "languages": [
         "English"
@@ -2949,7 +2964,8 @@
       "campus": "Almaty",
       "descriptionLanguage": "en",
       "sourceIds": [
-        "xk-kimep-programme"
+        "xk-kimep-programme",
+        "kz-fee-kimep-2026"
       ]
     },
     {
@@ -3456,7 +3472,7 @@
         "0542"
       ],
       "qualification": "Bachelor of Science in Computer Science",
-      "duration": "To be confirmed",
+      "duration": "4 years",
       "credits": "146 KIMEP credits / 240 ECTS",
       "languages": [
         "English"
@@ -3468,7 +3484,8 @@
       "descriptionLanguage": "en",
       "sourceIds": [
         "km-kimep-cs",
-        "km-kimep-data-path"
+        "km-kimep-data-path",
+        "kz-fee-kimep-2026"
       ]
     },
     {
@@ -3552,7 +3569,7 @@
         "0321"
       ],
       "qualification": "Bachelor of Journalism degree",
-      "duration": "To be confirmed",
+      "duration": "4 years",
       "credits": "146 KIMEP credits / 240 ECTS",
       "languages": [
         "English"
@@ -3563,7 +3580,8 @@
       "campus": "Almaty",
       "descriptionLanguage": "en",
       "sourceIds": [
-        "km-kimep-journalism"
+        "km-kimep-journalism",
+        "kz-fee-kimep-2026"
       ]
     },
     {
@@ -6466,7 +6484,8 @@
       "nextAction": "Ask admissions which two languages you can combine and which UNT subjects apply this year.",
       "sourceIds": [
         "b1-s-abai-list",
-        "b1-s-abai-dept"
+        "b1-s-abai-dept",
+        "kz-fee-abai-2026"
       ],
       "name": "School-leaver UNT route",
       "entryAfter": 11,
@@ -6474,10 +6493,10 @@
       "applicant": "Kazakhstan school leavers",
       "recognition": "Domestic school-leaver route; confirm diploma and original-document requirements.",
       "tuition": {
-        "amount": null,
+        "amount": 1100000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "year",
+        "note": "2026–2027 fee for new students after school; the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Ask for the current mandatory-fee schedule.",
       "living": "No verified living-cost estimate.",
@@ -6520,7 +6539,8 @@
       "nextAction": "Choose which eastern language you want to study, then ask admissions about the UNT subjects.",
       "sourceIds": [
         "b1-s-ablai-transl",
-        "b1-s-ablai-bachelor"
+        "b1-s-ablai-bachelor",
+        "kz-fee-ablai-2026"
       ],
       "name": "School-leaver UNT route",
       "entryAfter": 11,
@@ -6528,10 +6548,10 @@
       "applicant": "Kazakhstan school leavers",
       "recognition": "Domestic school-leaver route; confirm diploma and original-document requirements.",
       "tuition": {
-        "amount": null,
+        "amount": 1345000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "year",
+        "note": "2026–2027 fee after grade 11: 1,345,000 tenge with Korean, 1,395,000 tenge with Chinese. The 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Ask for the current mandatory-fee schedule.",
       "living": "No verified living-cost estimate.",
@@ -6628,7 +6648,8 @@
       "nextAction": "Check the 2027 applicant page for grant numbers and the document window.",
       "sourceIds": [
         "b1-s-iuth-talapker",
-        "b1-s-iuth-programmes"
+        "b1-s-iuth-programmes",
+        "kz-fee-iuth-2026"
       ],
       "name": "School-leaver UNT route",
       "entryAfter": 11,
@@ -6636,10 +6657,10 @@
       "applicant": "Kazakhstan school leavers",
       "recognition": "Domestic school-leaver route; confirm diploma and original-document requirements.",
       "tuition": {
-        "amount": null,
+        "amount": 600000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "year",
+        "note": "2026–2027 fee for the 3-year track (450,000 tenge a year on the 4-year track). The 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Ask for the current mandatory-fee schedule.",
       "living": "No verified living-cost estimate.",
@@ -7038,10 +7059,10 @@
       "applicant": "Kazakhstan school leavers",
       "recognition": "Domestic school-leaver route; confirm diploma and original-document requirements.",
       "tuition": {
-        "amount": null,
+        "amount": 2280000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "year",
+        "note": "2026–2027 fee for new students after school; the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Ask for the current mandatory-fee schedule.",
       "living": "No verified living-cost estimate.",
@@ -7082,7 +7103,8 @@
       "nextAction": "Strengthen Biology and Chemistry for the UNT and ask the university about the minimum score for medicine.",
       "sourceIds": [
         "b2-s-amu-intl",
-        "b2-s-amu-main"
+        "b2-s-amu-main",
+        "kz-fee-amu-2026"
       ],
       "name": "School-leaver UNT route",
       "entryAfter": 11,
@@ -7236,10 +7258,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 684000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "year",
+        "note": "2026–2027 fee for new students after grade 9; the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Ask for the current mandatory-fee schedule.",
       "living": "No verified living-cost estimate.",
@@ -7249,7 +7271,8 @@
       ],
       "sourceIds": [
         "b2-s-kaznai-col",
-        "b2-s-kaznai"
+        "b2-s-kaznai",
+        "kz-fee-kaznai-2026"
       ]
     },
     {
@@ -8979,10 +9002,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 1900000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "year",
+        "note": "2026–2027 and 2027–2028 fee for citizens of Kazakhstan in Kazakh or Russian; English-taught track is 2,400,000 tenge a year."
       },
       "mandatoryFees": "Ask for the current mandatory-fee schedule.",
       "living": "No verified living-cost estimate.",
@@ -8994,7 +9017,8 @@
       "sourceIds": [
         "xk-med-programme",
         "xk-med-admissions",
-        "xk-med-minima"
+        "xk-med-minima",
+        "kz-fee-kaznmu-2026"
       ]
     },
     {
@@ -9591,16 +9615,16 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 480000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "2026–2027 price list shows two amounts (480,000 or 450,000 tenge a year) without saying which applies to new students."
+        "period": "year",
+        "note": "2026–2027 fee for new students after grade 9; the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
       "nextAction": "Prepare for biology and chemistry; state-funded applications close in mid-August.",
       "questions": [
-        "Ask which price table applies to new students in 2027."
+        "Confirm the 2027–2028 fee and whether state-funded places are offered for this specialty."
       ],
       "sourceIds": [
         "kzc-rma-programmes",
@@ -9647,16 +9671,16 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 480000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "2026–2027 price list shows two amounts (480,000 or 450,000 tenge a year) without saying which applies to new students."
+        "period": "year",
+        "note": "2026–2027 fee for new students after grade 9; the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
       "nextAction": "Prepare for biology and chemistry; state-funded applications close in mid-August.",
       "questions": [
-        "Ask which price table applies to new students in 2027."
+        "Confirm the 2027–2028 fee and whether state-funded places are offered for this specialty."
       ],
       "sourceIds": [
         "kzc-rma-programmes",
@@ -9703,16 +9727,16 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 510000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "2026–2027 price list shows two amounts (510,000 or 480,000 tenge a year) without saying which applies to new students."
+        "period": "year",
+        "note": "2026–2027 fee for new students after grade 9; the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
       "nextAction": "Prepare for biology and chemistry; state-funded applications close in mid-August.",
       "questions": [
-        "Ask which price table applies to new students in 2027."
+        "Confirm the 2027–2028 fee and whether state-funded places are offered for this specialty."
       ],
       "sourceIds": [
         "kzc-rma-programmes",
@@ -10203,10 +10227,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 2500000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "year",
+        "note": "2026–2027 fee (7,500,000 tenge for 3 years); the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "AET fee is published as KZT 3,000 per attempt; confirm the applicable cycle and other mandatory fees.",
       "living": "No verified living-cost estimate.",
@@ -10219,7 +10243,9 @@
         "km-aitu-data",
         "km-aitu-admission",
         "km-aitu-aet",
-        "km-aitu-paid-conflict"
+        "km-aitu-paid-conflict",
+        "kz-aitu-fees-source",
+        "kz-fee-aitu-2026"
       ]
     },
     {
@@ -12466,10 +12492,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 463000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current fee unknown. Official page gives an indicative historical 2025/26 full-time fee of KZT 430,000/year; do not treat as current."
+        "period": "year",
+        "note": "2026–2027 full-time fee; state-funded places are also offered. The 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
@@ -12480,7 +12506,8 @@
       ],
       "sourceIds": [
         "kz-uk-college-source",
-        "kz-uk-admission-source"
+        "kz-uk-admission-source",
+        "kz-fee-ukptk-2026"
       ]
     },
     {
@@ -12521,10 +12548,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 463000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current fee unknown. Official page gives an indicative historical 2025/26 full-time fee of KZT 430,000/year; do not treat as current."
+        "period": "year",
+        "note": "2026–2027 full-time fee; state-funded places are also offered. The 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
@@ -12535,7 +12562,8 @@
       ],
       "sourceIds": [
         "kz-uk-college-source",
-        "kz-uk-admission-source"
+        "kz-uk-admission-source",
+        "kz-fee-ukptk-2026"
       ]
     },
     {
@@ -12576,10 +12604,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 463000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current fee unknown. Official page gives an indicative historical 2025/26 full-time fee of KZT 430,000/year; do not treat as current."
+        "period": "year",
+        "note": "2026–2027 full-time fee; state-funded places are also offered. The 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
@@ -12590,7 +12618,8 @@
       ],
       "sourceIds": [
         "kz-uk-college-source",
-        "kz-uk-admission-source"
+        "kz-uk-admission-source",
+        "kz-fee-ukptk-2026"
       ]
     },
     {
@@ -12631,10 +12660,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 463000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current fee unknown. Official page gives an indicative historical 2025/26 full-time fee of KZT 430,000/year; do not treat as current."
+        "period": "year",
+        "note": "2026–2027 full-time fee; state-funded places are also offered. The 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
@@ -12645,7 +12674,8 @@
       ],
       "sourceIds": [
         "kz-uk-college-source",
-        "kz-uk-admission-source"
+        "kz-uk-admission-source",
+        "kz-fee-ukptk-2026"
       ]
     },
     {
@@ -12686,10 +12716,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 463000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current fee unknown. Official page gives an indicative historical 2025/26 full-time fee of KZT 430,000/year; do not treat as current."
+        "period": "year",
+        "note": "2026–2027 full-time fee; state-funded places are also offered. The 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
@@ -12700,7 +12730,8 @@
       ],
       "sourceIds": [
         "kz-uk-college-source",
-        "kz-uk-admission-source"
+        "kz-uk-admission-source",
+        "kz-fee-ukptk-2026"
       ]
     },
     {
@@ -12741,10 +12772,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 463000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current fee unknown. Official page gives an indicative historical 2025/26 full-time fee of KZT 430,000/year; do not treat as current."
+        "period": "year",
+        "note": "2026–2027 full-time fee; state-funded places are also offered. The 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
@@ -12755,7 +12786,8 @@
       ],
       "sourceIds": [
         "kz-uk-college-source",
-        "kz-uk-admission-source"
+        "kz-uk-admission-source",
+        "kz-fee-ukptk-2026"
       ]
     },
     {
@@ -12800,10 +12832,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 2500000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "2026/27 price table lists KZT 2,500,000. Annual/programme billing basis not explicit; confirm before budgeting."
+        "period": "year",
+        "note": "2026–2027 fee (7,500,000 tenge for 3 years); the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
@@ -12815,6 +12847,7 @@
       "sourceIds": [
         "kz-aitu-admission-source",
         "kz-aitu-fees-source",
+        "kz-fee-aitu-2026",
         "kz-aitu-aet-source",
         "kz-aitu-support-source"
       ]
@@ -12861,10 +12894,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 2500000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "2026/27 price table lists KZT 2,500,000. Annual/programme billing basis not explicit; confirm before budgeting."
+        "period": "year",
+        "note": "2026–2027 fee (7,500,000 tenge for 3 years); the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
@@ -12876,6 +12909,7 @@
       "sourceIds": [
         "kz-aitu-admission-source",
         "kz-aitu-fees-source",
+        "kz-fee-aitu-2026",
         "kz-aitu-aet-source",
         "kz-aitu-support-source"
       ]
@@ -12922,10 +12956,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 2500000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "2026/27 price table lists KZT 2,500,000. Annual/programme billing basis not explicit; confirm before budgeting."
+        "period": "year",
+        "note": "2026–2027 fee (7,500,000 tenge for 3 years); the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "Not published; confirm before committing.",
       "living": "Unknown; no verified living-cost estimate.",
@@ -12937,6 +12971,7 @@
       "sourceIds": [
         "kz-aitu-admission-source",
         "kz-aitu-fees-source",
+        "kz-fee-aitu-2026",
         "kz-aitu-aet-source",
         "kz-aitu-support-source"
       ]
@@ -16113,6 +16148,46 @@
       "note": "Approved 26 May 2026. Ecology: 880,000 tenge a year, 15,560 tenge per credit."
     },
     {
+      "id": "kz-fee-abai-2026",
+      "url": "https://abaiuniversity.edu.kz/uploads/price_ru_merged.pdf",
+      "title": "Abai KazNPU tuition price list, 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Approved 17 December 2025. Foreign language teacher training (B018): 1,100,000 tenge a year for first-year full-time students."
+    },
+    {
+      "id": "kz-fee-ablai-2026",
+      "url": "https://www.ablaikhan.kz/images/2526/RU_%D0%9F%D0%A0%D0%95%D0%99%D0%A1%D0%9A%D0%A3%D0%A0%D0%90%D0%9D%D0%A2_FINAL_%D0%9F%D1%80%D0%B8%D0%B5%D0%BC_2026_%D0%91%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0%D0%B2%D1%80%D0%B8%D0%B0%D1%82_11%D0%BA%D0%BB_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D0%B5_%D0%A0%D0%9A.pdf",
+      "title": "Ablai Khan University bachelor tuition for citizens of Kazakhstan, 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Approved 18 June 2026. Translation Studies (6B02301), 4 years after grade 11: 1,345,000 tenge a year with Korean, 1,395,000 tenge a year with Chinese."
+    },
+    {
+      "id": "kz-fee-iuth-2026",
+      "url": "https://iuth.edu.kz/ru/stoimost-obucheniya/",
+      "title": "IUTH tuition fees, 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "6B11101 Organization of the Tourism and Hospitality Industry for citizens of Kazakhstan: 600,000 tenge a year (7,500 tenge per credit) on the 3-year track; 450,000 tenge a year on the 4-year track."
+    },
+    {
+      "id": "kz-op-kaznaru-eco",
+      "url": "https://www.kaznaru.edu.kz/storage/files/366023898369033a5f4f65e860873915_%D0%9E%D0%9F%206%D0%9205201%20%E2%80%93%20%D0%AD%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%202025-2029%20%D0%B3%D0%B3.pdf",
+      "title": "KazNARU: 6B05201 Ecology educational programme, 2025–2029",
+      "checked": "2026-12-04",
+      "cycle": "2025–2029 programme",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Approved 2025 (Protocol No. 46). Taught in Kazakh and Russian; 4 years, 244 credits."
+    },
+    {
       "id": "b2-s-kbtu-sepi",
       "url": "https://kbtu.edu.kz/en/schools/school-of-energy-oil-and-gas-industry/bachelors-degree-program-of-the-school-of-energy-and-oil-and-gas-industry",
       "title": "KBTU: School of Energy and Oil and Gas Industry bachelor programmes",
@@ -16343,6 +16418,26 @@
       "note": "Approved 15 June 2026. Veterinary: 1,089,300 tenge a year for citizens of Kazakhstan."
     },
     {
+      "id": "kz-fee-amu-2026",
+      "url": "https://amu.edu.kz/ru/postupayushchim/preyskurant-tsen-na-obrazovatelnye-uslugi/",
+      "title": "Astana Medical University price list, 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "First-year Medicine for citizens of Kazakhstan: 6 years, 2,280,000 tenge a year."
+    },
+    {
+      "id": "kz-fee-kaznai-2026",
+      "url": "https://kaznai.kz/wp-content/uploads/2026/08/o-u-o-ysy-bojynsha-a-parat-2026.pdf",
+      "title": "Zhurgenov Academy college tuition, 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Applicants after Grade 9",
+      "status": "verified",
+      "note": "Approved 31 March 2026 (Protocol No. 9). College first year (2026 intake), Graphic and Multimedia Design: 684,000 tenge a year."
+    },
+    {
       "id": "b3-s-iitu-cs",
       "url": "https://iitu.edu.kz/en/facultie/fctc/computer-science-bachelor/",
       "title": "IITU: Computer Science bachelor programme",
@@ -16571,6 +16666,36 @@
       "applicant": "International undergraduate applicants",
       "status": "partial",
       "note": "16 bachelor’s degree programmes."
+    },
+    {
+      "id": "kz-prog-almau-psy",
+      "url": "https://almau.edu.kz/ru/podborshhik-programm/",
+      "title": "AlmaU: educational programme catalogue",
+      "checked": "2026-12-04",
+      "cycle": "current catalogue",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "6B03104 Psychology: full-time, 3 years, taught in Kazakh and Russian."
+    },
+    {
+      "id": "kz-op-kcons-instr",
+      "url": "https://www.conservatoire.edu.kz/assets/docs/%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B/%D1%81%D0%BA%D0%B0%D0%BD%20%D0%9E%D0%9F%202025/%D0%91%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0%D0%B2%D1%80%D0%B8%D0%B0%D1%82/%D0%98%D0%98/6%D0%9202119%20%D0%98%D0%98%20%D0%BF%D0%BE%20%D0%B2%D0%B8%D0%B4%D0%B0%D0%BC%20%20%D1%80%D1%83%D1%81.pdf",
+      "title": "Kurmangazy Conservatory: 6B02119 Instrumental Performance programme",
+      "checked": "2026-12-04",
+      "cycle": "current catalogue",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Approved 30 April 2025 (Protocol No. 10). Full-time bachelor, 4 years, taught in Kazakh and Russian."
+    },
+    {
+      "id": "kz-prog-knus-coach",
+      "url": "https://knus.edu.kz/en/education/bachelor",
+      "title": "Kazakh National University of Sports: bachelor programmes",
+      "checked": "2026-12-04",
+      "cycle": "current catalogue",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "6B11501 Coaching Activities (by sports): full-time, 3 years, taught in Kazakh and Russian."
     },
     {
       "id": "ex-src-tum-mechanical",
@@ -17243,6 +17368,26 @@
       "note": "Approved 10 July 2026. Yearly fee after school: Higher School of Economics and Business 1,600,000 tenge; Faculty of Geography and Environmental Sciences 1,100,000 tenge."
     },
     {
+      "id": "kz-fee-kaznmu-2026",
+      "url": "https://kaznmu.edu.kz/wp-content/uploads/%D0%9F%D1%80%D0%B5%D0%B9%D1%81%D0%BA%D1%83%D1%80%D0%B0%D0%BD%D1%82.pdf",
+      "title": "KazNMU tuition price list, 2026–2027 and 2027–2028",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Approved 15 June 2026 (Decision No. 5). Medicine for citizens of Kazakhstan: 1,900,000 tenge a year in Kazakh or Russian, 2,400,000 tenge a year in English."
+    },
+    {
+      "id": "kz-op-satbayev-civil",
+      "url": "https://official.satbayev.university/download/document/59312/6B07302%20%D0%A1%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%B8%D1%8F%202026-2027.pdf",
+      "title": "Satbayev University: 6B07302 Civil Engineering educational programme, 2026–2027",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Approved 10 March 2026 (Protocol No. 5). 4 years, 240 ECTS, taught in Kazakh, Russian and English."
+    },
+    {
       "id": "kzc-ccu-fees",
       "url": "https://ccu.edu.kz/abiturientu/stoimost-obucheniya/",
       "title": "Caspian University College tuition 2026–2027",
@@ -17340,7 +17485,7 @@
       "cycle": "2026/27",
       "applicant": "Kazakhstan school leavers",
       "status": "verified",
-      "note": "The page shows two tables: Paramedic and General nurse 480,000 or 450,000 tenge, Dentist 510,000 or 480,000 tenge. It does not say which table applies to new students."
+      "note": "Table 1 lists 2026–2027 fees for new students: Paramedic and General nurse 480,000 tenge a year, Dentist 510,000 tenge a year. Table 2 (450,000 / 480,000 tenge) is for continuing students."
     },
     {
       "id": "kzc-rma-rules",
@@ -18144,6 +18289,26 @@
       "applicant": "Kazakhstan school leavers",
       "status": "verified",
       "note": "Only claims stated in the linked page are verified."
+    },
+    {
+      "id": "kz-fee-aitu-2026",
+      "url": "https://docs.google.com/document/d/1SPJW7YdOq_ap3jSiAnGEnVOKa531nBxQ/edit?usp=sharing",
+      "title": "AITU standard paid educational services agreement",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Linked from AITU’s bachelor page. Clause 3.1 sets bachelor tuition at 2,500,000 tenge per academic year (7,500,000 tenge for 3 years)."
+    },
+    {
+      "id": "kz-fee-ukptk-2026",
+      "url": "https://ukptk.edu.kz/news/document-submission?lang=en",
+      "title": "UKVPK: 2026–2027 admission and tuition announcement",
+      "checked": "2026-12-04",
+      "cycle": "2026/27",
+      "applicant": "Kazakhstan school leavers",
+      "status": "verified",
+      "note": "Published 19 August 2026. 2026–2027 tuition: 463,000 tenge a year full-time, 285,500 tenge a year part-time."
     },
     {
       "id": "nu-cs",

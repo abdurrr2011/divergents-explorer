@@ -61,7 +61,7 @@
         "0542"
       ],
       "qualification": "Bachelor of Science in Computer Science",
-      "duration": "To be confirmed",
+      "duration": "4 years",
       "credits": "146 KIMEP credits / 240 ECTS",
       "languages": [
         "English"
@@ -73,7 +73,8 @@
       "descriptionLanguage": "en",
       "sourceIds": [
         "km-kimep-cs",
-        "km-kimep-data-path"
+        "km-kimep-data-path",
+        "kz-fee-kimep-2026"
       ]
     },
     {
@@ -157,7 +158,7 @@
         "0321"
       ],
       "qualification": "Bachelor of Journalism degree",
-      "duration": "To be confirmed",
+      "duration": "4 years",
       "credits": "146 KIMEP credits / 240 ECTS",
       "languages": [
         "English"
@@ -168,7 +169,8 @@
       "campus": "Almaty",
       "descriptionLanguage": "en",
       "sourceIds": [
-        "km-kimep-journalism"
+        "km-kimep-journalism",
+        "kz-fee-kimep-2026"
       ]
     },
     {
@@ -304,10 +306,10 @@
         }
       },
       "tuition": {
-        "amount": null,
+        "amount": 2500000,
         "currency": "KZT",
-        "period": "unknown",
-        "note": "Current domestic tuition and its billing period need verification."
+        "period": "year",
+        "note": "2026–2027 fee (7,500,000 tenge for 3 years); the 2027–2028 fee is not yet published."
       },
       "mandatoryFees": "AET fee is published as KZT 3,000 per attempt; confirm the applicable cycle and other mandatory fees.",
       "living": "No verified living-cost estimate.",
@@ -320,7 +322,9 @@
         "km-aitu-data",
         "km-aitu-admission",
         "km-aitu-aet",
-        "km-aitu-paid-conflict"
+        "km-aitu-paid-conflict",
+        "kz-aitu-fees-source",
+        "kz-fee-aitu-2026"
       ]
     },
     {
