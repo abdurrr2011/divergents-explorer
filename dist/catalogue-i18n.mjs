@@ -353,7 +353,7 @@ export const cataloguePhrases=[
  [
   "Normally at least 32 Berea course credits across degree; see major requirements",
   "Обычно не менее 32 учебных кредитов Береа; см. требования специальности",
-  "Әдетте Береаның кемінде 32 оқу кредиті; мамандық талаптарын қараңыз"
+  "Әдетте Береаның кемінде 32 оқу кредиті; мамандық талаптарын қара"
  ],
  [
   "English",
@@ -362,8 +362,8 @@ export const cataloguePhrases=[
  ],
  [
   "Build software and study how computers represent and process information.",
-  "Создавайте программы и изучайте, как компьютеры представляют и обрабатывают информацию.",
-  "Бағдарлама жасауды және компьютердің ақпаратты қалай ұсынатынын әрі өңдейтінін үйреніңіз."
+  "Создавай программы и изучай, как компьютеры представляют и обрабатывают информацию.",
+  "Бағдарлама жасауды және компьютердің ақпаратты қалай ұсынатынын әрі өңдейтінін үйрен."
  ],
  [
   "Software design, data structures and algorithms, upper-level design/foundations courses, general education and electives.",
@@ -387,8 +387,8 @@ export const cataloguePhrases=[
  ],
  [
   "Investigate living systems, from cells and genes to organisms and ecosystems.",
-  "Изучайте живые системы: от клеток и генов до организмов и экосистем.",
-  "Жасушалар мен гендерден бастап ағзалар мен экожүйелерге дейінгі тірі жүйелерді зерттеңіз."
+  "Изучай живые системы: от клеток и генов до организмов и экосистем.",
+  "Жасушалар мен гендерден бастап ағзалар мен экожүйелерге дейінгі тірі жүйелерді зертте."
  ],
  [
   "Four-credit biological sciences core plus six distribution credits; subjects include cellular biology, diversity, genetics, ecology/evolution. General education is additional.",
@@ -412,8 +412,8 @@ export const cataloguePhrases=[
  ],
  [
   "Develop ideas through drawing, colour, print, fibres, sculpture and intermedia.",
-  "Развивайте идеи через рисунок, цвет, печатную графику, текстиль, скульптуру и межмедийное искусство.",
-  "Сурет, түс, баспа графикасы, тоқыма, мүсін және аралас медиа арқылы идеяларыңызды дамытыңыз."
+  "Развивай идеи через рисунок, цвет, печатную графику, текстиль, скульптуру и межмедийное искусство.",
+  "Сурет, түс, баспа графикасы, тоқыма, мүсін және аралас медиа арқылы идеяларыңды дамыт."
  ],
  [
   "Four studio foundation courses, portfolio review by fourth term, a medium studied to advanced level, and a capstone; general education is additional.",
@@ -447,8 +447,8 @@ export const cataloguePhrases=[
  ],
  [
   "Learn programming, digital systems and data structures before employment or a separate transfer application.",
-  "Изучайте программирование, цифровые системы и структуры данных перед работой или отдельной подачей заявления на перевод.",
-  "Жұмысқа орналасу не ауысуға бөлек өтініш беру алдында бағдарламалау, цифрлық жүйелер және деректер құрылымдарын оқыңыз."
+  "Изучай программирование, цифровые системы и структуры данных перед работой или отдельной подачей заявления на перевод.",
+  "Жұмысқа орналасу не ауысуға бөлек өтініш беру алдында бағдарламалау, цифрлық жүйелер және деректер құрылымдарын оқы."
  ],
  [
   "Computer systems, assembly language, digital logic, C programming and calculus, followed by C++ or Java/data-structures options. General education is additional.",
@@ -462,8 +462,8 @@ export const cataloguePhrases=[
  ],
  [
   "Santa Monica main campus; check course delivery",
-  "Главный кампус Санта-Моники; уточните формат занятий",
-  "Санта-Мониканың негізгі кампусы; сабақтардың форматын нақтылаңыз"
+  "Главный кампус Санта-Моники; уточни формат занятий",
+  "Санта-Мониканың негізгі кампусы; сабақтардың форматын нақтыла"
  ],
  [
   "Business Administration 2.0",
@@ -487,8 +487,8 @@ export const cataloguePhrases=[
  ],
  [
   "Study how organisations account, make decisions and work within markets and law.",
-  "Изучайте учёт, принятие решений в организациях и работу бизнеса в условиях рынка и права.",
-  "Ұйымдардағы есеп жүргізуді, шешім қабылдауды және нарық пен құқық жағдайындағы бизнесті оқыңыз."
+  "Изучай учёт, принятие решений в организациях и работу бизнеса в условиях рынка и права.",
+  "Ұйымдардағы есеп жүргізуді, шешім қабылдауды және нарық пен құқық жағдайындағы бизнесті оқы."
  ],
  [
   "Financial and managerial accounting, business law/communication, micro- and macroeconomics, statistics and mathematics; Cal-GETC general education.",
@@ -517,8 +517,8 @@ export const cataloguePhrases=[
  ],
  [
   "Explore cognition, emotion, behaviour and scientific research methods.",
-  "Изучайте мышление, эмоции, поведение и методы научного исследования.",
-  "Ойлау, эмоция, мінез-құлық және ғылыми зерттеу әдістерін оқыңыз."
+  "Изучай мышление, эмоции, поведение и методы научного исследования.",
+  "Ойлау, эмоция, мінез-құлық және ғылыми зерттеу әдістерін оқы."
  ],
  [
   "Psychology major courses and general education including Cal-GETC; degree requires a minimum overall GPA of 2.0 and C/P in major courses.",
@@ -547,8 +547,8 @@ export const cataloguePhrases=[
  ],
  [
   "Use mathematics, programming and statistical reasoning to understand data.",
-  "Используйте математику, программирование и статистику для понимания данных.",
-  "Деректерді түсіну үшін математика, бағдарламалау және статистиканы қолданыңыз."
+  "Используй математику, программирование и статистику для понимания данных.",
+  "Деректерді түсіну үшін математика, бағдарламалау және статистиканы қолдан."
  ],
  [
   "180 ECTS: basic studies, data-science major including thesis/seminar, minor and electives. Topics include mathematics, programming, statistics and machine learning.",
@@ -577,8 +577,8 @@ export const cataloguePhrases=[
  ],
  [
   "Investigate chemical processes, materials and sustainable technologies.",
-  "Изучайте химические процессы, материалы и устойчивые технологии.",
-  "Химиялық үдерістерді, материалдар мен орнықты технологияларды зерттеңіз."
+  "Изучай химические процессы, материалы и устойчивые технологии.",
+  "Химиялық үдерістерді, материалдар мен орнықты технологияларды зертте."
  ],
  [
   "Mathematics and natural sciences with chemical engineering major, minor, electives and bachelor thesis.",
@@ -602,8 +602,8 @@ export const cataloguePhrases=[
  ],
  [
   "Use quantitative tools to study markets, inequality and economic policy.",
-  "Применяйте количественные методы для изучения рынков, неравенства и экономической политики.",
-  "Нарықтарды, теңсіздікті және экономикалық саясатты зерттеу үшін сандық әдістерді қолданыңыз."
+  "Применяй количественные методы для изучения рынков, неравенства и экономической политики.",
+  "Нарықтарды, теңсіздікті және экономикалық саясатты зерттеу үшін сандық әдістерді қолдан."
  ],
  [
   "Basic economics and quantitative methods, mathematics/programming, major, minor, electives, bachelor seminar and thesis.",
@@ -627,8 +627,8 @@ export const cataloguePhrases=[
  ],
  [
   "Create visual, physical and digital work through art, media and design.",
-  "Создавайте визуальные, материальные и цифровые работы средствами искусства, медиа и дизайна.",
-  "Өнер, медиа және дизайн арқылы көрнекі, заттық және цифрлық туындылар жасаңыз."
+  "Создавай визуальные, материальные и цифровые работы средствами искусства, медиа и дизайна.",
+  "Өнер, медиа және дизайн арқылы көрнекі, заттық және цифрлық туындылар жаса."
  ],
  [
   "Visual communication, industrial and digital design, collaborative projects, critical thinking and design practice.",
@@ -662,8 +662,8 @@ export const cataloguePhrases=[
  ],
  [
   "Prepare for a selected Sheffield undergraduate degree through a separate international foundation programme.",
-  "Готовьтесь к выбранной программе Шеффилда через отдельную международную подготовительную программу.",
-  "Шеффилдтің таңдалған бағдарламасына бөлек халықаралық дайындық бағдарламасы арқылы дайындалыңыз."
+  "Готовься к выбранной программе Шеффилда через отдельную международную подготовительную программу.",
+  "Шеффилдтің таңдалған бағдарламасына бөлек халықаралық дайындық бағдарламасы арқылы дайындал."
  ],
  [
   "Academic English and project skills, then business/management/finance, economics, social sciences/humanities or architecture-related modules depending on the target degree.",
@@ -702,8 +702,8 @@ export const cataloguePhrases=[
  ],
  [
   "Normally 4 years; confirm individual study plan",
-  "Обычно 4 года; уточните индивидуальный план",
-  "Әдетте 4 жыл; жеке оқу жоспарын нақтылаңыз"
+  "Обычно 4 года; уточни индивидуальный план",
+  "Әдетте 4 жыл; жеке оқу жоспарын нақтыла"
  ],
  [
   "Not published in checked course list",
@@ -712,8 +712,8 @@ export const cataloguePhrases=[
  ],
  [
   "Study how software, algorithms and computer systems work.",
-  "Изучайте, как работают программы, алгоритмы и компьютерные системы.",
-  "Бағдарламалар, алгоритмдер және компьютерлік жүйелердің жұмысын оқыңыз."
+  "Изучай, как работают программы, алгоритмы и компьютерные системы.",
+  "Бағдарламалар, алгоритмдер және компьютерлік жүйелердің жұмысын оқы."
  ],
  [
   "Current course examples: programming, data structures, algorithms, systems and AI. The 2027 admission is university-wide; choose a major after year one.",
@@ -742,8 +742,8 @@ export const cataloguePhrases=[
  ],
  [
   "Explore circuits, signals and electronic systems.",
-  "Изучайте электрические цепи, сигналы и электронные системы.",
-  "Электр тізбектерін, сигналдар мен электрондық жүйелерді оқыңыз."
+  "Изучай электрические цепи, сигналы и электронные системы.",
+  "Электр тізбектерін, сигналдар мен электрондық жүйелерді оқы."
  ],
  [
   "Department rules combine core electrical engineering, electives, design labs and research. Current course list includes circuits, programming and machine learning.",
@@ -767,8 +767,8 @@ export const cataloguePhrases=[
  ],
  [
   "Investigate how the structure of materials changes their properties.",
-  "Изучайте влияние структуры материалов на их свойства.",
-  "Материалдар құрылымының олардың қасиеттеріне әсерін зерттеңіз."
+  "Изучай влияние структуры материалов на их свойства.",
+  "Материалдар құрылымының олардың қасиеттеріне әсерін зертте."
  ],
  [
   "2026 onward rules: 18 major core credits, 24 major elective credits and research, alongside common degree requirements.",
@@ -792,8 +792,8 @@ export const cataloguePhrases=[
  ],
  [
   "Learn how cells, molecules and living systems function.",
-  "Изучайте работу клеток, молекул и живых систем.",
-  "Жасушалар, молекулалар мен тірі жүйелердің жұмысын үйреніңіз."
+  "Изучай работу клеток, молекул и живых систем.",
+  "Жасушалар, молекулалар мен тірі жүйелердің жұмысын үйрен."
  ],
  [
   "2024 onward curriculum includes molecular biology, biochemistry, biotechnology, cell biology and electives.",
@@ -827,8 +827,8 @@ export const cataloguePhrases=[
  ],
  [
   "Connect life science and biotechnology with how businesses operate.",
-  "Объединяйте науки о жизни и биотехнологии с пониманием бизнеса.",
-  "Тіршілік туралы ғылымдар мен биотехнологияны бизнесті түсінумен ұштастырыңыз."
+  "Объединяй науки о жизни и биотехнологии с пониманием бизнеса.",
+  "Тіршілік туралы ғылымдар мен биотехнологияны бизнесті түсінумен ұштастыр."
  ],
  [
   "Life science and biotechnology plus accounting, finance, economics, marketing and operations. Programme-based direct admission is available.",
@@ -852,8 +852,8 @@ export const cataloguePhrases=[
  ],
  [
   "Use mathematical reasoning to understand economic problems.",
-  "Применяйте математическое мышление к экономическим задачам.",
-  "Экономикалық мәселелерді түсіну үшін математикалық ойлауды қолданыңыз."
+  "Применяй математическое мышление к экономическим задачам.",
+  "Экономикалық мәселелерді түсіну үшін математикалық ойлауды қолдан."
  ],
  [
   "Joint science/business degree with mathematics, economics, quantitative reasoning and communication. Direct programme application available.",
@@ -872,8 +872,8 @@ export const cataloguePhrases=[
  ],
  [
   "Learn to turn large datasets into useful explanations.",
-  "Учитесь превращать большие массивы данных в полезные объяснения.",
-  "Үлкен деректер жиынтығынан пайдалы түсініктер алуды үйреніңіз."
+  "Учись превращать большие массивы данных в полезные объяснения.",
+  "Үлкен деректер жиынтығынан пайдалы түсініктер алуды үйрен."
  ],
  [
   "Mathematics, programming, machine learning, databases and visualisation. Enter a school first and seek major declaration after year one; this is not guaranteed direct entry to DSCT.",
@@ -907,8 +907,8 @@ export const cataloguePhrases=[
  ],
  [
   "Explore science before choosing a major, including biology, computing, engineering systems or mathematics.",
-  "Изучайте естественные науки перед выбором специализации: биологию, вычислительные науки, инженерные системы или математику.",
-  "Мамандануды таңдауға дейін биология, есептеу ғылымдары, инженерлік жүйелер не математика сияқты жаратылыстану ғылымдарын оқыңыз."
+  "Изучай естественные науки перед выбором специализации: биологию, вычислительные науки, инженерные системы или математику.",
+  "Мамандануды таңдауға дейін биология, есептеу ғылымдары, инженерлік жүйелер не математика сияқты жаратылыстану ғылымдарын оқы."
  ],
  [
   "24 subjects with a major, electives and breadth study. Current catalogue offers more than 40 majors.",
@@ -937,8 +937,8 @@ export const cataloguePhrases=[
  ],
  [
   "Study how organisations and economies make decisions.",
-  "Изучайте принятие решений в организациях и экономике.",
-  "Ұйымдар мен экономикадағы шешім қабылдауды оқыңыз."
+  "Изучай принятие решений в организациях и экономике.",
+  "Ұйымдар мен экономикадағы шешім қабылдауды оқы."
  ],
  [
   "Commerce foundations, a major or double major, electives and breadth subjects.",
@@ -967,8 +967,8 @@ export const cataloguePhrases=[
  ],
  [
   "Combine information systems or computer science with a humanities subject.",
-  "Объединяйте информационные системы или компьютерные науки с гуманитарным направлением.",
-  "Ақпараттық жүйелерді не компьютерлік ғылымдарды гуманитарлық бағытпен біріктіріңіз."
+  "Объединяй информационные системы или компьютерные науки с гуманитарным направлением.",
+  "Ақпараттық жүйелерді не компьютерлік ғылымдарды гуманитарлық бағытпен біріктір."
  ],
  [
   "Programming, databases, systems analysis, systems development and project management; co-major options include politics, sociology or psychology.",
@@ -997,8 +997,8 @@ export const cataloguePhrases=[
  ],
  [
   "Explore the design of buildings and their social and environmental setting.",
-  "Изучайте проектирование зданий в их социальной и природной среде.",
-  "Ғимараттарды әлеуметтік және табиғи ортасына сай жобалауды оқыңыз."
+  "Изучай проектирование зданий в их социальной и природной среде.",
+  "Ғимараттарды әлеуметтік және табиғи ортасына сай жобалауды оқы."
  ],
  [
   "Design, theory and practical concerns of the built environment. This undergraduate degree is a stage toward further professional study.",
@@ -1017,13 +1017,13 @@ export const cataloguePhrases=[
  ],
  [
   "Diseñador/a Gráfico/a (confirm final award title)",
-  "Графический дизайнер — уточните точное название квалификации",
-  "Графикалық дизайнер — біліктіліктің нақты атауын анықтаңыз"
+  "Графический дизайнер — уточни точное название квалификации",
+  "Графикалық дизайнер — біліктіліктің нақты атауын анықта"
  ],
  [
   "Current faculty plan shows 5 years including CBC; confirm conflicting older plan",
-  "Текущий план факультета: 5 лет, включая CBC; уточните расхождение со старым планом",
-  "Факультеттің қазіргі жоспары: CBC қоса 5 жыл; ескі жоспармен қайшылықты нақтылаңыз"
+  "Текущий план факультета: 5 лет, включая CBC; уточни расхождение со старым планом",
+  "Факультеттің қазіргі жоспары: CBC қоса 5 жыл; ескі жоспармен қайшылықты нақтыла"
  ],
  [
   "Contact hours listed; no credit total verified",
@@ -1037,8 +1037,8 @@ export const cataloguePhrases=[
  ],
  [
   "Study visual communication, typography and the design of information.",
-  "Изучайте визуальную коммуникацию, типографику и информационный дизайн.",
-  "Визуалды коммуникацияны, типографиканы және ақпараттық дизайнды оқыңыз."
+  "Изучай визуальную коммуникацию, типографику и информационный дизайн.",
+  "Визуалды коммуникацияны, типографиканы және ақпараттық дизайнды оқы."
  ],
  [
   "CBC first cycle, then design studios, morphology, typography, communication, history, technology and directed electives.",
@@ -1087,8 +1087,8 @@ export const cataloguePhrases=[
  ],
  [
   "Create and maintain software.",
-  "Создавайте и поддерживайте программное обеспечение.",
-  "Бағдарламалық жасақтаманы жасап, сүйемелдеуді үйреніңіз."
+  "Создавай и поддерживай программное обеспечение.",
+  "Бағдарламалық жасақтаманы жасап, сүйемелдеуді үйрен."
  ],
  [
   "Programming, databases and web development.",
@@ -1122,8 +1122,8 @@ export const cataloguePhrases=[
  ],
  [
   "Maintain reliable databases.",
-  "Обеспечивайте надёжную работу баз данных.",
-  "Дерекқорлардың сенімді жұмысын қамтамасыз етуді үйреніңіз."
+  "Обеспечивай надёжную работу баз данных.",
+  "Дерекқорлардың сенімді жұмысын қамтамасыз етуді үйрен."
  ],
  [
   "Database administration and networks.",
@@ -1147,13 +1147,13 @@ export const cataloguePhrases=[
  ],
  [
   "Develop and test software.",
-  "Разрабатывайте и тестируйте программное обеспечение.",
-  "Бағдарламалық жасақтаманы әзірлеп, тексеруді үйреніңіз."
+  "Разрабатывай и тестируй программное обеспечение.",
+  "Бағдарламалық жасақтаманы әзірлеп, тексеруді үйрен."
  ],
  [
   "Vocational specialist training; request module plan.",
-  "Профессиональная подготовка специалиста; запросите модульный план.",
-  "Кәсіби маман даярлау; модульдік жоспарды сұратыңыз."
+  "Профессиональная подготовка специалиста; запроси модульный план.",
+  "Кәсіби маман даярлау; модульдік жоспарды сұрат."
  ],
  [
   "College advertises industrial practice; individual placements need confirmation.",
@@ -1177,8 +1177,8 @@ export const cataloguePhrases=[
  ],
  [
   "Operate renewable energy equipment.",
-  "Работайте с оборудованием возобновляемой энергетики.",
-  "Жаңартылатын энергетика жабдықтарымен жұмыс істеуді үйреніңіз."
+  "Работай с оборудованием возобновляемой энергетики.",
+  "Жаңартылатын энергетика жабдықтарымен жұмыс істеуді үйрен."
  ],
  [
   "Mechatronics · 07140300",
@@ -1192,8 +1192,8 @@ export const cataloguePhrases=[
  ],
  [
   "Combine mechanics, electronics and control.",
-  "Объединяйте механику, электронику и управление.",
-  "Механика, электроника және басқаруды ұштастырыңыз."
+  "Объединяй механику, электронику и управление.",
+  "Механика, электроника және басқаруды ұштастыр."
  ],
  [
   "Software Engineering",
@@ -1207,8 +1207,8 @@ export const cataloguePhrases=[
  ],
  [
   "Build reliable software systems.",
-  "Создавайте надёжные программные системы.",
-  "Сенімді бағдарламалық жүйелер жасаңыз."
+  "Создавай надёжные программные системы.",
+  "Сенімді бағдарламалық жүйелер жаса."
  ],
  [
   "Programming, algorithms, databases, software architecture and testing.",
@@ -1232,8 +1232,8 @@ export const cataloguePhrases=[
  ],
  [
   "Plan technology products and teams.",
-  "Планируйте технологические продукты и работу команд.",
-  "Технологиялық өнімдер мен топтардың жұмысын жоспарлаңыз."
+  "Планируй технологические продукты и работу команд.",
+  "Технологиялық өнімдер мен топтардың жұмысын жоспарла."
  ],
  [
   "Management, economics, finance, programming and product management.",
@@ -1252,8 +1252,8 @@ export const cataloguePhrases=[
  ],
  [
   "Design electronic systems.",
-  "Проектируйте электронные системы.",
-  "Электрондық жүйелерді жобалаңыз."
+  "Проектируй электронные системы.",
+  "Электрондық жүйелерді жобала."
  ],
  [
   "Circuits, digital electronics, microcontrollers and embedded systems.",
@@ -1267,8 +1267,8 @@ export const cataloguePhrases=[
  ],
  [
   "Learn how software, algorithms and intelligent systems work.",
-  "Изучайте работу программ, алгоритмов и интеллектуальных систем.",
-  "Бағдарламалар, алгоритмдер мен зияткерлік жүйелердің жұмысын үйреніңіз."
+  "Изучай работу программ, алгоритмов и интеллектуальных систем.",
+  "Бағдарламалар, алгоритмдер мен зияткерлік жүйелердің жұмысын үйрен."
  ],
  [
   "Programming, algorithms, mathematics and systems; Computer Science, AI or Data Science tracks.",
@@ -1353,12 +1353,12 @@ export const cataloguePhrases=[
  [
   "Meet university-entrance requirements in your own country and submit strong secondary/leaving results, application documents and one accepted test. Admission to the college precedes declaring a major.",
   "Нужно иметь право поступать в вуз в своей стране и представить высокие школьные результаты, документы и один принимаемый тест. В колледж поступают до выбора специализации.",
-  "Өз еліңізде жоғары оқу орнына түсу құқығы, жоғары мектеп нәтижелері, құжаттар және қабылданатын бір тест қажет. Колледжге мамандануды таңдауға дейін қабылдайды."
+  "Өз еліңде жоғары оқу орнына түсу құқығы, жоғары мектеп нәтижелері, құжаттар және қабылданатын бір тест қажет. Колледжге мамандануды таңдауға дейін қабылдайды."
  ],
  [
   "Kazakhstan diploma equivalence is assessed by Berea; entrance eligibility in the awarding country is required. Do not assume a Grade 11 certificate alone satisfies every document rule.",
   "Береа оценивает эквивалентность казахстанского диплома; требуется право на высшее образование в стране выдачи. Один аттестат за 11 класс не следует считать достаточным для всех правил документов.",
-  "Береа қазақстандық дипломның баламалылығын бағалайды; оны берген елде жоғары білімге қол жеткізу құқығы қажет. 11-сынып аттестатының өзі барлық құжат талабына жеткілікті деп есептемеңіз."
+  "Береа қазақстандық дипломның баламалылығын бағалайды; оны берген елде жоғары білімге қол жеткізу құқығы қажет. 11-сынып аттестатының өзі барлық құжат талабына жеткілікті деп есептеме."
  ],
  [
   "General secondary preparation. No programme-specific school-subject minimum verified for this international route.",
@@ -1382,8 +1382,8 @@ export const cataloguePhrases=[
  ],
  [
   "TOEFL iBT 68 is one published alternative; confirm handling of the revised TOEFL scale.",
-  "TOEFL iBT 68 — один из опубликованных вариантов; уточните применение новой шкалы TOEFL.",
-  "TOEFL iBT 68 — жарияланған нұсқалардың бірі; TOEFL жаңа шкаласының қолданылуын нақтылаңыз."
+  "TOEFL iBT 68 — один из опубликованных вариантов; уточни применение новой шкалы TOEFL.",
+  "TOEFL iBT 68 — жарияланған нұсқалардың бірі; TOEFL жаңа шкаласының қолданылуын нақтыла."
  ],
  [
   "At least one approved test is required. SAT/ACT can satisfy that step instead of a separate English test; not an unconditional no-test route.",
@@ -1407,18 +1407,18 @@ export const cataloguePhrases=[
  ],
  [
   "Check diploma documentation and choose one accepted test before preparing the international application.",
-  "Проверьте документы об образовании и выберите один принимаемый тест до подготовки международной заявки.",
-  "Халықаралық өтінішті дайындамай тұрып білім құжаттарын тексеріп, қабылданатын бір тестті таңдаңыз."
+  "Проверь документы об образовании и выбери один принимаемый тест до подготовки международной заявки.",
+  "Халықаралық өтінішті дайындамай тұрып білім құжаттарын тексеріп, қабылданатын бір тестті таңда."
  ],
  [
   "Confirm the November 30 deadline year and timezone for your intake.",
-  "Уточните год и часовой пояс срока 30 ноября для своего набора.",
-  "Өз қабылдауыңыз үшін 30 қараша мерзімінің жылы мен уақыт белдеуін нақтылаңыз."
+  "Уточни год и часовой пояс срока 30 ноября для своего набора.",
+  "Өз қабылдауың үшін 30 қараша мерзімінің жылы мен уақыт белдеуін нақтыла."
  ],
  [
   "Confirm revised TOEFL-score equivalence, all application documents, and continuing aid/work obligations.",
-  "Уточните эквивалентность новой шкалы TOEFL, все документы и условия продолжения помощи и работы.",
-  "TOEFL жаңа шкаласының баламалылығын, барлық құжатты және көмек пен еңбек міндеттерінің жалғасу шарттарын нақтылаңыз."
+  "Уточни эквивалентность новой шкалы TOEFL, все документы и условия продолжения помощи и работы.",
+  "TOEFL жаңа шкаласының баламалылығын, барлық құжатты және көмек пен еңбек міндеттерінің жалғасу шарттарын нақтыла."
  ],
  [
   "International F-1 associate / transfer preparation",
@@ -1442,8 +1442,8 @@ export const cataloguePhrases=[
  ],
  [
   "SMC reviews international records. Confirm your Kazakhstan diploma and any translated documents. An associate degree does not guarantee university transfer or a scholarship.",
-  "SMC рассматривает иностранные документы. Уточните свой казахстанский диплом и переводы. Ассоциированная степень не гарантирует перевод в университет или стипендию.",
-  "SMC шетелдік құжаттарды қарайды. Қазақстандық дипломыңыз бен аудармаларды нақтылаңыз. Қауымдастырылған дәреже университетке ауысуды немесе стипендияны кепілдендірмейді."
+  "SMC рассматривает иностранные документы. Уточни свой казахстанский диплом и переводы. Ассоциированная степень не гарантирует перевод в университет или стипендию.",
+  "SMC шетелдік құжаттарды қарайды. Қазақстандық дипломың бен аудармаларды нақтыла. Қауымдастырылған дәреже университетке ауысуды немесе стипендияны кепілдендірмейді."
  ],
  [
   "No programme-specific secondary-subject threshold verified; mathematics/English placement can affect time to completion.",
@@ -1463,7 +1463,7 @@ export const cataloguePhrases=[
  [
   "Published TOEFL alternatives include 45 iBT or score 3 on the 1–6 scale; consult the official PDF.",
   "Среди опубликованных вариантов TOEFL — iBT 45 или 3 по шкале 1–6; см. официальный PDF.",
-  "Жарияланған TOEFL нұсқаларына iBT 45 не 1–6 шкаласы бойынша 3 кіреді; ресми PDF қараңыз."
+  "Жарияланған TOEFL нұсқаларына iBT 45 не 1–6 шкаласы бойынша 3 кіреді; ресми PDF қара."
  ],
  [
   "English proficiency evidence is required for the academic route. Several tests, specified prior education or language-school completions are accepted; waivers are conditional.",
@@ -1477,8 +1477,8 @@ export const cataloguePhrases=[
  ],
  [
   "2026/27: health fee USD 28/semester; mandatory insurance USD 2,310/year plus initial USD 196 for new students. Application USD 75. Other listed fees include some optional/waivable items; check the fee schedule.",
-  "2026/27: медицинский сбор 28 USD/семестр; обязательная страховка 2 310 USD/год и первоначальные 196 USD для новых студентов. Заявка — 75 USD. Часть прочих сборов необязательна или может отменяться; проверьте тарифы.",
-  "2026/27: медициналық алым 28 USD/семестр; міндетті сақтандыру 2 310 USD/жыл және жаңа студенттерге бастапқы 196 USD. Өтініш — 75 USD. Басқа алымдардың бір бөлігі міндетті емес не одан босатылуы мүмкін; тарифті тексеріңіз."
+  "2026/27: медицинский сбор 28 USD/семестр; обязательная страховка 2 310 USD/год и первоначальные 196 USD для новых студентов. Заявка — 75 USD. Часть прочих сборов необязательна или может отменяться; проверь тарифы.",
+  "2026/27: медициналық алым 28 USD/семестр; міндетті сақтандыру 2 310 USD/жыл және жаңа студенттерге бастапқы 196 USD. Өтініш — 75 USD. Басқа алымдардың бір бөлігі міндетті емес не одан босатылуы мүмкін; тарифті тексер."
  ],
  [
   "SMC 2026/27 estimate: homestay living USD 13,869 for 9 months, plus personal USD 4,968 and books USD 1,064; total estimated budget USD 34,000 includes tuition/fees. Checked 14 Nov 2026.",
@@ -1487,18 +1487,18 @@ export const cataloguePhrases=[
  ],
  [
   "Ask SMC to confirm your diploma/age eligibility and map courses to one intended transfer university.",
-  "Попросите SMC подтвердить требования к диплому и возрасту и согласуйте курсы с одним выбранным университетом перевода.",
-  "SMC-ден диплом мен жас талаптарын растауды сұрап, курстарды ауысуға таңдалған бір университетпен сәйкестендіріңіз."
+  "Попроси SMC подтвердить требования к диплому и возрасту и согласуй курсы с одним выбранным университетом перевода.",
+  "SMC-ден диплом мен жас талаптарын растауды сұрап, курстарды ауысуға таңдалған бір университетпен сәйкестендір."
  ],
  [
   "Confirm entry-term deadline, international document translations and guardian arrangements if under 18.",
-  "Уточните срок выбранного семестра, переводы международных документов и опекунство до 18 лет.",
-  "Таңдалған семестр мерзімін, халықаралық құжат аудармаларын және 18 жасқа дейінгі қамқоршы шарттарын нақтылаңыз."
+  "Уточни срок выбранного семестра, переводы международных документов и опекунство до 18 лет.",
+  "Таңдалған семестр мерзімін, халықаралық құжат аудармаларын және 18 жасқа дейінгі қамқоршы шарттарын нақтыла."
  ],
  [
   "Verify destination university transfer requirements, later tuition and aid separately. No full transfer guarantee verified.",
-  "Отдельно проверьте требования принимающего университета, последующую оплату и помощь. Полная гарантия перевода не подтверждена.",
-  "Қабылдаушы университет талаптарын, кейінгі оқу ақысын және көмекті бөлек тексеріңіз. Ауысудың толық кепілдігі расталмаған."
+  "Отдельно проверь требования принимающего университета, последующую оплату и помощь. Полная гарантия перевода не подтверждена.",
+  "Қабылдаушы университет талаптарын, кейінгі оқу ақысын және көмекті бөлек тексер. Ауысудың толық кепілдігі расталмаған."
  ],
  [
   "Foreign school diploma — SAT/ACT round A",
@@ -1512,8 +1512,8 @@ export const cataloguePhrases=[
  ],
  [
   "Foreign qualification must grant higher-education eligibility in the awarding country. Aalto evaluates submitted documents; translate originals into Finnish, Swedish or English. Kazakhstan diploma acceptance is not pre-certified in this catalogue.",
-  "Иностранный документ должен давать право на высшее образование в стране выдачи. Аалто оценивает документы; переведите оригиналы на финский, шведский или английский. Казахстанский диплом заранее не признан этим каталогом.",
-  "Шетелдік құжат оны берген елде жоғары білімге түсу құқығын беруі керек. Аалто құжаттарды бағалайды; түпнұсқаларды фин, швед не ағылшын тіліне аударыңыз. Бұл каталог қазақстандық дипломды алдын ала танымайды."
+  "Иностранный документ должен давать право на высшее образование в стране выдачи. Аалто оценивает документы; переведи оригиналы на финский, шведский или английский. Казахстанский диплом заранее не признан этим каталогом.",
+  "Шетелдік құжат оны берген елде жоғары білімге түсу құқығын беруі керек. Аалто құжаттарды бағалайды; түпнұсқаларды фин, швед не ағылшын тіліне аудар. Бұл каталог қазақстандық дипломды алдын ала танымайды."
  ],
  [
   "Strong mathematics preparation; programming and quantitative study support this field.",
@@ -1557,18 +1557,18 @@ export const cataloguePhrases=[
  ],
  [
   "Confirm your diploma grants higher-education eligibility and schedule SAT or ACT early enough for official result delivery.",
-  "Подтвердите право поступать в вуз по своему диплому и заранее запланируйте SAT/ACT с учётом доставки официальных результатов.",
-  "Дипломыңыздың жоғары білімге түсу құқығын беретінін растап, ресми нәтижелер жететіндей SAT/ACT-ті ертерек жоспарлаңыз."
+  "Подтверди право поступать в вуз по своему диплому и заранее запланируй SAT/ACT с учётом доставки официальных результатов.",
+  "Дипломыңның жоғары білімге түсу құқығын беретінін растап, ресми нәтижелер жететіндей SAT/ACT-ті ертерек жоспарла."
  ],
  [
   "Confirm your individual diploma recognition and document translation requirements.",
-  "Уточните индивидуальное признание диплома и требования к переводу документов.",
-  "Дипломның жеке танылуын және құжаттарды аудару талаптарын нақтылаңыз."
+  "Уточни индивидуальное признание диплома и требования к переводу документов.",
+  "Дипломның жеке танылуын және құжаттарды аудару талаптарын нақтыла."
  ],
  [
   "Verify current mandatory fees, residence-permit finances and actual housing budget.",
-  "Проверьте текущие обязательные сборы, финансовые требования ВНЖ и реальный бюджет жилья.",
-  "Қазіргі міндетті алымдарды, тұруға рұқсаттың қаржылық талаптарын және нақты баспана бюджетін тексеріңіз."
+  "Проверь текущие обязательные сборы, финансовые требования ВНЖ и реальный бюджет жилья.",
+  "Қазіргі міндетті алымдарды, тұруға рұқсаттың қаржылық талаптарын және нақты баспана бюджетін тексер."
  ],
  [
   "Strong mathematics preparation; chemistry and physics support this field.",
@@ -1597,8 +1597,8 @@ export const cataloguePhrases=[
  ],
  [
   "Develop visual communication, creative work and a habit of explaining design decisions. Official preliminary assignments are published 17 December 2026.",
-  "Развивайте визуальную коммуникацию, творческие работы и объяснение проектных решений. Официальные предварительные задания публикуются 17 декабря 2026.",
-  "Визуалды коммуникацияны, шығармашылық жұмысты және жобалық шешімді түсіндіруді дамытыңыз. Ресми алдын ала тапсырмалар 2026 жылғы 17 желтоқсанда жарияланады."
+  "Развивай визуальную коммуникацию, творческие работы и объяснение проектных решений. Официальные предварительные задания публикуются 17 декабря 2026.",
+  "Визуалды коммуникацияны, шығармашылық жұмысты және жобалық шешімді түсіндіруді дамыт. Ресми алдын ала тапсырмалар 2026 жылғы 17 желтоқсанда жарияланады."
  ],
  [
   "Selection is based on preliminary/intake assignments and interview, rather than SAT.",
@@ -1627,8 +1627,8 @@ export const cataloguePhrases=[
  ],
  [
   "Review the 2027 English evidence rules and plan time for the official preliminary design assignments.",
-  "Изучите правила подтверждения английского на 2027 год и выделите время на официальные предварительные дизайнерские задания.",
-  "2027 жылғы ағылшын тілін растау ережелерін қарап, ресми алдын ала дизайн тапсырмаларына уақыт жоспарлаңыз."
+  "Изучи правила подтверждения английского на 2027 год и выдели время на официальные предварительные дизайнерские задания.",
+  "2027 жылғы ағылшын тілін растау ережелерін қарап, ресми алдын ала дизайн тапсырмаларына уақыт жоспарла."
  ],
  [
   "Kazakhstan school certificate — two-semester foundation",
@@ -1657,8 +1657,8 @@ export const cataloguePhrases=[
  ],
  [
   "Relevant subjects depend on intended degree. Confirm exact subject grades and progression targets with the International College.",
-  "Нужные предметы зависят от будущей степени. Уточните точные оценки и условия перехода в Международном колледже.",
-  "Қажетті пәндер болашақ дәрежеге байланысты. Нақты бағалар мен өту шарттарын Халықаралық колледжден анықтаңыз."
+  "Нужные предметы зависят от будущей степени. Уточни точные оценки и условия перехода в Международном колледже.",
+  "Қажетті пәндер болашақ дәрежеге байланысты. Нақты бағалар мен өту шарттарын Халықаралық колледжден анықта."
  ],
  [
   "SAT is not listed in the checked foundation entry criteria; an explicit no-SAT statement was not verified.",
@@ -1687,8 +1687,8 @@ export const cataloguePhrases=[
  ],
  [
   "Confirmation/security deposit and advance tuition may be required; visa/health surcharge, insurance and travel are additional. Check offer terms; no complete mandatory-fee total verified.",
-  "Могут потребоваться подтверждающий или обеспечительный депозит и предоплата обучения; виза, медицинская надбавка, страховка и дорога — дополнительно. Проверьте предложение; полная сумма обязательных сборов не подтверждена.",
-  "Растау не кепілдік депозиті және оқу ақысын алдын ала төлеу қажет болуы мүмкін; виза, медициналық үстеме, сақтандыру мен жол бөлек. Ұсынысты тексеріңіз; міндетті алымдардың толық сомасы расталмаған."
+  "Могут потребоваться подтверждающий или обеспечительный депозит и предоплата обучения; виза, медицинская надбавка, страховка и дорога — дополнительно. Проверь предложение; полная сумма обязательных сборов не подтверждена.",
+  "Растау не кепілдік депозиті және оқу ақысын алдын ала төлеу қажет болуы мүмкін; виза, медициналық үстеме, сақтандыру мен жол бөлек. Ұсынысты тексер; міндетті алымдардың толық сомасы расталмаған."
  ],
  [
   "USIC page checked 14 Nov 2026 cites outside-London minimum GBP1,136/month; GBP1,203/month for applications on/after 30 Nov 2026. These are financial-requirement/planning figures, not guaranteed actual spending.",
@@ -1697,23 +1697,23 @@ export const cataloguePhrases=[
  ],
  [
   "Ask the International College to confirm your Kazakhstan certificate, intended degree progression grades and a full foundation-plus-degree budget.",
-  "Попросите колледж подтвердить казахстанский аттестат, оценки для перехода на нужную степень и полный бюджет подготовки и бакалавриата.",
-  "Колледжден қазақстандық аттестатты, қажетті дәрежеге өту бағаларын және дайындық пен бакалавриаттың толық бюджетін растауды сұраңыз."
+  "Попроси колледж подтвердить казахстанский аттестат, оценки для перехода на нужную степень и полный бюджет подготовки и бакалавриата.",
+  "Колледжден қазақстандық аттестатты, қажетті дәрежеге өту бағаларын және дайындық пен бакалавриаттың толық бюджетін растауды сұра."
  ],
  [
   "Confirm exact relevant-subject grade requirements for your chosen degree.",
-  "Уточните точные оценки по профильным предметам для выбранной степени.",
-  "Таңдалған дәреже үшін бейіндік пәндердің нақты бағаларын анықтаңыз."
+  "Уточни точные оценки по профильным предметам для выбранной степени.",
+  "Таңдалған дәреже үшін бейіндік пәндердің нақты бағаларын анықта."
  ],
  [
   "Get the selected intake application/document/CAS deadline and future degree fee schedule.",
-  "Узнайте сроки заявки, документов и CAS выбранного набора и будущий тариф бакалавриата.",
-  "Таңдалған қабылдаудың өтініш, құжат және CAS мерзімдерін, кейінгі бакалавриат тарифін анықтаңыз."
+  "Узнай сроки заявки, документов и CAS выбранного набора и будущий тариф бакалавриата.",
+  "Таңдалған қабылдаудың өтініш, құжат және CAS мерзімдерін, кейінгі бакалавриат тарифін анықта."
  ],
  [
   "Confirm all progression conditions in writing; some degrees have limited places.",
-  "Получите письменное подтверждение всех условий перехода; на некоторых степенях места ограничены.",
-  "Барлық өту шартының жазбаша растауын алыңыз; кейбір дәрежелерде орын шектеулі."
+  "Получи письменное подтверждение всех условий перехода; на некоторых степенях места ограничены.",
+  "Барлық өту шартының жазбаша растауын ал; кейбір дәрежелерде орын шектеулі."
  ],
  [
   "International freshman · choose major after year one",
@@ -1732,8 +1732,8 @@ export const cataloguePhrases=[
  ],
  [
   "Exact acceptance of a Kazakhstan Grade11 Attestat requires confirmation; do not assume UNT is an accepted standardized report.",
-  "Нужно подтвердить признание конкретного аттестата за 11 класс; не считайте ЕНТ принимаемым стандартизированным результатом без проверки.",
-  "Нақты 11-сынып аттестатының қабылдануын растау керек; ҰБТ-ны тексерусіз қабылданатын стандартталған нәтиже деп есептемеңіз."
+  "Нужно подтвердить признание конкретного аттестата за 11 класс; не считай ЕНТ принимаемым стандартизированным результатом без проверки.",
+  "Нақты 11-сынып аттестатының қабылдануын растау керек; ҰБТ-ны тексерусіз қабылданатын стандартталған нәтиже деп есептеме."
  ],
  [
   "Strong mathematics/science preparation encouraged; major-specific school prerequisites not separately verified.",
@@ -1757,8 +1757,8 @@ export const cataloguePhrases=[
  ],
  [
   "English test required unless approved English-medium-school or listed nationality exemption; request confirmation.",
-  "Нужен тест английского, если не одобрено освобождение по школе с английским обучением или указанному гражданству; запросите подтверждение.",
-  "Ағылшын тілінде оқытқан мектеп не тізімдегі азаматтық бойынша босату мақұлданбаса, ағылшын тілі тесті қажет; растау сұраңыз."
+  "Нужен тест английского, если не одобрено освобождение по школе с английским обучением или указанному гражданству; запроси подтверждение.",
+  "Ағылшын тілінде оқытқан мектеп не тізімдегі азаматтық бойынша босату мақұлданбаса, ағылшын тілі тесті қажет; растау сұра."
  ],
  [
   "One English test option; recommended 6.5 in 2027 guide, not a published guaranteed-entry threshold.",
@@ -1777,8 +1777,8 @@ export const cataloguePhrases=[
  ],
  [
   "2027 application fee USD80; confirm fee-waiver eligibility. Insurance and other expenses are separate.",
-  "Сбор за заявку 2027 — 80 USD; уточните право на освобождение. Страховка и другие расходы — отдельно.",
-  "2027 өтініш алымы — 80 USD; одан босатылу құқығын анықтаңыз. Сақтандыру мен басқа шығындар бөлек."
+  "Сбор за заявку 2027 — 80 USD; уточни право на освобождение. Страховка и другие расходы — отдельно.",
+  "2027 өтініш алымы — 80 USD; одан босатылу құқығын анықта. Сақтандыру мен басқа шығындар бөлек."
  ],
  [
   "Undated official estimate: housing KRW1328000/year and food KRW5475000/year; checked 2026-11-14. Scholarship stipend may not cover all living expenses.",
@@ -1787,8 +1787,8 @@ export const cataloguePhrases=[
  ],
  [
   "Ask admissions to confirm the exact Kazakh diploma and accepted standardized report before booking tests.",
-  "До записи на тесты попросите приёмную комиссию подтвердить конкретный казахстанский диплом и принимаемый стандартизированный результат.",
-  "Тестке жазылмай тұрып қабылдау комиссиясынан нақты қазақстандық диплом мен қабылданатын стандартталған нәтижені растауды сұраңыз."
+  "До записи на тесты попроси приёмную комиссию подтвердить конкретный казахстанский диплом и принимаемый стандартизированный результат.",
+  "Тестке жазылмай тұрып қабылдау комиссиясынан нақты қазақстандық диплом мен қабылданатын стандартталған нәтижені растауды сұра."
  ],
  [
   "Is the student’s exact Grade11 diploma sufficient for freshman admission?",
@@ -1802,8 +1802,8 @@ export const cataloguePhrases=[
  ],
  [
   "Clarify the EPT earliest-test-date table against the two-year validity rule.",
-  "Уточните таблицу самых ранних дат языкового теста и её согласованность с правилом двухлетнего срока.",
-  "Тіл тестінің ең ерте күндері кестесінің екі жылдық жарамдылық ережесіне сәйкестігін нақтылаңыз."
+  "Уточни таблицу самых ранних дат языкового теста и её согласованность с правилом двухлетнего срока.",
+  "Тіл тестінің ең ерте күндері кестесінің екі жылдық жарамдылық ережесіне сәйкестігін нақтыла."
  ],
  [
   "Kazakhstan qualification · international applicant",
@@ -1812,8 +1812,8 @@ export const cataloguePhrases=[
  ],
  [
   "Meet general, programme and English requirements. Kazakhstan route lists Attestat plus UNT, or NIS Grade12 with three Higher Level passes. Published competitiveness reference scores are not minimum guarantees.",
-  "Выполните общие, профильные и языковые требования. Для Казахстана указаны аттестат с ЕНТ либо 12 класс НИШ с тремя зачётами повышенного уровня. Справочные конкурентные баллы не гарантируют поступление.",
-  "Жалпы, бейіндік және тіл талаптарын орындаңыз. Қазақстан үшін аттестат пен ҰБТ не жоғары деңгейдегі үш пәні бар НЗМ 12-сыныбы көрсетілген. Анықтамалық бәсекелік балдар қабылдауды кепілдендірмейді."
+  "Выполни общие, профильные и языковые требования. Для Казахстана указаны аттестат с ЕНТ либо 12 класс НИШ с тремя зачётами повышенного уровня. Справочные конкурентные баллы не гарантируют поступление.",
+  "Жалпы, бейіндік және тіл талаптарын орында. Қазақстан үшін аттестат пен ҰБТ не жоғары деңгейдегі үш пәні бар НЗМ 12-сыныбы көрсетілген. Анықтамалық бәсекелік балдар қабылдауды кепілдендірмейді."
  ],
  [
   "Attestat + UNT and NIS Grade12 explicitly listed; individual documents and programme subjects still assessed.",
@@ -1842,8 +1842,8 @@ export const cataloguePhrases=[
  ],
  [
   "Academic IELTS6.0 is one accepted English route; verify all evidence options for the chosen qualification.",
-  "Academic IELTS 6.0 — один из принимаемых вариантов; проверьте все способы подтверждения для своего документа.",
-  "Academic IELTS 6.0 — қабылданатын нұсқалардың бірі; өз құжатыңыз үшін барлық растау тәсілін тексеріңіз."
+  "Academic IELTS 6.0 — один из принимаемых вариантов; проверь все способы подтверждения для своего документа.",
+  "Academic IELTS 6.0 — қабылданатын нұсқалардың бірі; өз құжатың үшін барлық растау тәсілін тексер."
  ],
  [
   "Published non-local tuition for 2027/28; annual increases and offer terms must be checked.",
@@ -1862,13 +1862,13 @@ export const cataloguePhrases=[
  ],
  [
   "Check the programme’s school-subject requirements and prepare English evidence.",
-  "Проверьте профильные школьные предметы и подготовьте подтверждение английского.",
-  "Бейіндік мектеп пәндерін тексеріп, ағылшын тілін растауды дайындаңыз."
+  "Проверь профильные школьные предметы и подготовь подтверждение английского.",
+  "Бейіндік мектеп пәндерін тексеріп, ағылшын тілін растауды дайында."
  ],
  [
   "Confirm the student’s senior subjects match the programme.",
-  "Подтвердите соответствие старших школьных предметов программе.",
-  "Жоғары сынып пәндерінің бағдарламаға сәйкестігін растаңыз."
+  "Подтверди соответствие старших школьных предметов программе.",
+  "Жоғары сынып пәндерінің бағдарламаға сәйкестігін раста."
  ],
  [
   "Is Kazakhstan treated as an underrepresented nationality for Global Learners Scholarship?",
@@ -1887,8 +1887,8 @@ export const cataloguePhrases=[
  ],
  [
   "Confirm first-year major-declaration rules; admission to a school is not a guaranteed DSCT place.",
-  "Уточните правила выбора специализации после первого курса; поступление в школу не гарантирует место DSCT.",
-  "Бірінші курстан кейін мамандану таңдау ережелерін нақтылаңыз; мектепке қабылдану DSCT орнын кепілдендірмейді."
+  "Уточни правила выбора специализации после первого курса; поступление в школу не гарантирует место DSCT.",
+  "Бірінші курстан кейін мамандану таңдау ережелерін нақтыла; мектепке қабылдану DSCT орнын кепілдендірмейді."
  ],
  [
   "NIS Grade12 / other approved qualification · direct international",
@@ -1932,13 +1932,13 @@ export const cataloguePhrases=[
  ],
  [
   "Listed current score81 with component minima; check current test-version rules.",
-  "В текущей таблице общий балл 81 с минимумами разделов; уточните правила версии теста.",
-  "Қазіргі кестеде бөлімдік минимумдарымен жалпы балл 81 көрсетілген; тест нұсқасының ережелерін нақтылаңыз."
+  "В текущей таблице общий балл 81 с минимумами разделов; уточни правила версии теста.",
+  "Қазіргі кестеде бөлімдік минимумдарымен жалпы балл 81 көрсетілген; тест нұсқасының ережелерін нақтыла."
  ],
  [
   "International subject-based tuition; exact annual quote not verified. Do not use domestic CSP fees.",
-  "Международная оплата по дисциплинам; точная годовая сумма не подтверждена. Не используйте внутренние субсидированные тарифы CSP.",
-  "Шетелдік студенттің пәндер бойынша ақысы; нақты жылдық сома расталмаған. Ішкі субсидияланған CSP тарифтерін қолданбаңыз."
+  "Международная оплата по дисциплинам; точная годовая сумма не подтверждена. Не используй внутренние субсидированные тарифы CSP.",
+  "Шетелдік студенттің пәндер бойынша ақысы; нақты жылдық сома расталмаған. Ішкі субсидияланған CSP тарифтерін қолданба."
  ],
  [
   "Undated international policy lists AUD17000 tuition deposit and required Overseas Student Health Cover; other course costs may apply.",
@@ -1947,13 +1947,13 @@ export const cataloguePhrases=[
  ],
  [
   "Living-cost estimate not verified; obtain a dated housing and living budget.",
-  "Оценка проживания не подтверждена; запросите датированный бюджет жилья и жизни.",
-  "Тұрмыс шығынының бағасы расталмаған; күні көрсетілген баспана мен тұрмыс бюджетін сұратыңыз."
+  "Оценка проживания не подтверждена; запроси датированный бюджет жилья и жизни.",
+  "Тұрмыс шығынының бағасы расталмаған; күні көрсетілген баспана мен тұрмыс бюджетін сұрат."
  ],
  [
   "Check whether the student needs a recognised foundation or other qualification before applying.",
-  "Проверьте, нужен ли признанный подготовительный курс или другой документ до подачи заявки.",
-  "Өтінішке дейін танылған дайындық курсы не басқа құжат қажет пе, тексеріңіз."
+  "Проверь, нужен ли признанный подготовительный курс или другой документ до подачи заявки.",
+  "Өтінішке дейін танылған дайындық курсы не басқа құжат қажет пе, тексер."
  ],
  [
   "Which approved pathway accepts the student’s actual Grade11 Attestat, and what extra cost/time is required?",
@@ -1962,8 +1962,8 @@ export const cataloguePhrases=[
  ],
  [
   "Obtain programme-specific international tuition and OSHC quote.",
-  "Получите стоимость международного обучения по программе и страховки OSHC.",
-  "Бағдарлама бойынша шетелдік оқу ақысы мен OSHC сақтандыру бағасын алыңыз."
+  "Получи стоимость международного обучения по программе и страховки OSHC.",
+  "Бағдарлама бойынша шетелдік оқу ақысы мен OSHC сақтандыру бағасын ал."
  ],
  [
   "Verified Kazakhstan recognition example is NIS Grade12 with ABB and course prerequisites. Ordinary Grade11 alone is not confirmed. Approved English evidence and international student visa required.",
@@ -1982,8 +1982,8 @@ export const cataloguePhrases=[
  ],
  [
   "Foreign school certificate must qualify for matriculation exemption and meet faculty subjects/grades. 2027 undergraduate applications closed 31 July2026. Choose Information Systems or Computer Science plus a Humanities co-major.",
-  "Иностранный аттестат должен подтвердить право на зачисление и соответствовать предметам и оценкам факультета. Приём 2027 закрыт 31 июля 2026. Выберите информационные системы или компьютерные науки вместе с гуманитарной специализацией.",
-  "Шетелдік аттестат оқуға түсу құқығын растап, факультет пәндері мен бағаларына сай болуы керек. 2027 қабылдауы 2026 жылғы 31 шілдеде жабылды. Ақпараттық жүйелер не компьютерлік ғылымдарды гуманитарлық маманданумен қатар таңдаңыз."
+  "Иностранный аттестат должен подтвердить право на зачисление и соответствовать предметам и оценкам факультета. Приём 2027 закрыт 31 июля 2026. Выбери информационные системы или компьютерные науки вместе с гуманитарной специализацией.",
+  "Шетелдік аттестат оқуға түсу құқығын растап, факультет пәндері мен бағаларына сай болуы керек. 2027 қабылдауы 2026 жылғы 31 шілдеде жабылды. Ақпараттық жүйелер не компьютерлік ғылымдарды гуманитарлық маманданумен қатар таңда."
  ],
  [
   "Kazakhstan Grade11 equivalence not confirmed; obtain Matriculation Board assessment. Published NSC marks are not Kazakh grade thresholds.",
@@ -2022,8 +2022,8 @@ export const cataloguePhrases=[
  ],
  [
   "Exact international tuition and international fee components not verified; request non-SADC quote.",
-  "Точное международное обучение и дополнительные сборы не подтверждены; запросите расчёт для граждан вне SADC.",
-  "Нақты шетелдік оқу ақысы мен қосымша алымдар расталмаған; SADC-тан тыс азаматтарға арналған есепті сұратыңыз."
+  "Точное международное обучение и дополнительные сборы не подтверждены; запроси расчёт для граждан вне SADC.",
+  "Нақты шетелдік оқу ақысы мен қосымша алымдар расталмаған; SADC-тан тыс азаматтарға арналған есепті сұрат."
  ],
  [
   "Application, international fee components, insurance and study-visa costs require confirmation.",
@@ -2037,8 +2037,8 @@ export const cataloguePhrases=[
  ],
  [
   "Request diploma-equivalence advice and check the next published admission cycle.",
-  "Запросите оценку эквивалентности диплома и проверьте следующий опубликованный набор.",
-  "Диплом баламалылығы туралы кеңес сұрап, келесі жарияланған қабылдауды тексеріңіз."
+  "Запроси оценку эквивалентности диплома и проверь следующий опубликованный набор.",
+  "Диплом баламалылығы туралы кеңес сұрап, келесі жарияланған қабылдауды тексер."
  ],
  [
   "Does the exact Kazakhstan qualification qualify for matriculation exemption?",
@@ -2062,8 +2062,8 @@ export const cataloguePhrases=[
  ],
  [
   "Faculty-specific equivalence must be checked. Portfolio and design preparation.",
-  "Нужно проверить эквивалентность для факультета. Подготовьте портфолио и дизайнерские навыки.",
-  "Факультет үшін баламалылықты тексеру қажет. Портфолио мен дизайн дағдыларын дайындаңыз."
+  "Нужно проверить эквивалентность для факультета. Подготовь портфолио и дизайнерские навыки.",
+  "Факультет үшін баламалылықты тексеру қажет. Портфолио мен дизайн дағдыларын дайында."
  ],
  [
   "Foreign applicant · integrated CBC first cycle · Spanish C1",
@@ -2102,8 +2102,8 @@ export const cataloguePhrases=[
  ],
  [
   "Current tuition policy for this foreign applicant category not verified; do not assume zero.",
-  "Текущая оплата для этой категории иностранцев не подтверждена; не считайте её нулевой.",
-  "Шетелдік талапкердің бұл санатына қазіргі оқу ақысы расталмаған; нөл деп есептемеңіз."
+  "Текущая оплата для этой категории иностранцев не подтверждена; не считай её нулевой.",
+  "Шетелдік талапкердің бұл санатына қазіргі оқу ақысы расталмаған; нөл деп есептеме."
  ],
  [
   "Diploma recognition, translations, legalisation, Spanish testing and migration costs may apply; amounts unverified.",
@@ -2117,23 +2117,23 @@ export const cataloguePhrases=[
  ],
  [
   "Check diploma recognition and the current CBC foreign-applicant document list.",
-  "Проверьте признание диплома и текущий список документов CBC для иностранцев.",
-  "Дипломды тануды және CBC-дің шетелдікке арналған қазіргі құжат тізімін тексеріңіз."
+  "Проверь признание диплома и текущий список документов CBC для иностранцев.",
+  "Дипломды тануды және CBC-дің шетелдікке арналған қазіргі құжат тізімін тексер."
  ],
  [
   "Confirm foreign-applicant fee policy for2027.",
-  "Подтвердите тарифы для иностранных абитуриентов на 2027 год.",
-  "2027 жылға шетелдік талапкер ақысын нақтылаңыз."
+  "Подтверди тарифы для иностранных абитуриентов на 2027 год.",
+  "2027 жылға шетелдік талапкер ақысын нақтыла."
  ],
  [
   "Confirm Kazakhstan secondary diploma recognition and migration steps.",
-  "Уточните признание казахстанского аттестата и миграционные шаги.",
-  "Қазақстандық аттестатты тану мен көші-қон қадамдарын нақтылаңыз."
+  "Уточни признание казахстанского аттестата и миграционные шаги.",
+  "Қазақстандық аттестатты тану мен көші-қон қадамдарын нақтыла."
  ],
  [
   "Confirm current Graphic Design duration: faculty plan shows five years; older material differs.",
-  "Уточните текущий срок графического дизайна: план факультета — пять лет; старые материалы отличаются.",
-  "Графикалық дизайнның қазіргі мерзімін нақтылаңыз: факультет жоспары — бес жыл; ескі материалдар өзгеше."
+  "Уточни текущий срок графического дизайна: план факультета — пять лет; старые материалы отличаются.",
+  "Графикалық дизайнның қазіргі мерзімін нақтыла: факультет жоспары — бес жыл; ескі материалдар өзгеше."
  ],
  [
   "Full-time college after Grade 9",
@@ -2177,13 +2177,13 @@ export const cataloguePhrases=[
  ],
  [
   "Current tuition not verified. Ask for the official fee schedule.",
-  "Текущая оплата не подтверждена. Запросите официальный тариф.",
-  "Қазіргі оқу ақысы расталмаған. Ресми тарифті сұратыңыз."
+  "Текущая оплата не подтверждена. Запроси официальный тариф.",
+  "Қазіргі оқу ақысы расталмаған. Ресми тарифті сұрат."
  ],
  [
   "Not published; confirm before committing.",
-  "Не опубликовано; уточните до принятия решения.",
-  "Жарияланбаған; шешім қабылдамай тұрып нақтылаңыз."
+  "Не опубликовано; уточни до принятия решения.",
+  "Жарияланбаған; шешім қабылдамай тұрып нақтыла."
  ],
  [
   "Unknown; no verified living-cost estimate.",
@@ -2192,13 +2192,13 @@ export const cataloguePhrases=[
  ],
  [
   "Ask college to confirm this entry basis and intake.",
-  "Попросите колледж подтвердить основу поступления и набор.",
-  "Колледжден қабылдау негізі мен кезеңін растауды сұраңыз."
+  "Попроси колледж подтвердить основу поступления и набор.",
+  "Колледжден қабылдау негізі мен кезеңін растауды сұра."
  ],
  [
   "Confirm intake year, fees, exact places and progression conditions.",
-  "Уточните год набора, оплату, число мест и условия продолжения образования.",
-  "Қабылдау жылын, оқу ақысын, орын санын және білімді жалғастыру шарттарын нақтылаңыз."
+  "Уточни год набора, оплату, число мест и условия продолжения образования.",
+  "Қабылдау жылын, оқу ақысын, орын санын және білімді жалғастыру шарттарын нақтыла."
  ],
  [
   "Online paid college after Grade 11",
@@ -2222,8 +2222,8 @@ export const cataloguePhrases=[
  ],
  [
   "Certificate-grade selection; confirm qualification-specific conditions and language cohort.",
-  "Отбор по оценкам аттестата; уточните условия квалификации и язык группы.",
-  "Аттестат бағалары бойынша іріктеу; біліктілік шарттары мен топ тілін нақтылаңыз."
+  "Отбор по оценкам аттестата; уточни условия квалификации и язык группы.",
+  "Аттестат бағалары бойынша іріктеу; біліктілік шарттары мен топ тілін нақтыла."
  ],
  [
   "College provides links to related university groups; no automatic transfer or shortened university duration confirmed.",
@@ -2242,23 +2242,23 @@ export const cataloguePhrases=[
  ],
  [
   "Current fee unknown. Official page gives an indicative historical 2025/26 full-time fee of KZT 430,000/year; do not treat as current.",
-  "Текущая цена неизвестна. На официальной странице справочный очный тариф 2025/26 — 430 000 KZT/год; не используйте его как текущий.",
-  "Қазіргі ақы белгісіз. Ресми беттегі 2025/26 күндізгі оқу анықтамалық тарифі — 430 000 KZT/жыл; оны қазіргі тариф деп қолданбаңыз."
+  "Текущая цена неизвестна. На официальной странице справочный очный тариф 2025/26 — 430 000 KZT/год; не используй его как текущий.",
+  "Қазіргі ақы белгісіз. Ресми беттегі 2025/26 күндізгі оқу анықтамалық тарифі — 430 000 KZT/жыл; оны қазіргі тариф деп қолданба."
  ],
  [
   "Ask college for the current programme admission sheet.",
-  "Запросите в колледже текущие правила приёма на программу.",
-  "Колледжден бағдарламаға қабылдаудың қазіргі ережелерін сұратыңыз."
+  "Запроси в колледже текущие правила приёма на программу.",
+  "Колледжден бағдарламаға қабылдаудың қазіргі ережелерін сұрат."
  ],
  [
   "Confirm current programme-level budget allocation, selection subjects and 2027 fee.",
-  "Уточните бюджетные места программы, предметы отбора и тариф 2027.",
-  "Бағдарламаның бюджеттік орындарын, іріктеу пәндерін және 2027 тарифін нақтылаңыз."
+  "Уточни бюджетные места программы, предметы отбора и тариф 2027.",
+  "Бағдарламаның бюджеттік орындарын, іріктеу пәндерін және 2027 тарифін нақтыла."
  ],
  [
   "Confirm teaching language for the selected cohort.",
-  "Уточните язык обучения выбранного набора.",
-  "Таңдалған топтың оқу тілін анықтаңыз."
+  "Уточни язык обучения выбранного набора.",
+  "Таңдалған топтың оқу тілін анықта."
  ],
  [
   "Full-time college after Grade 11",
@@ -2287,8 +2287,8 @@ export const cataloguePhrases=[
  ],
  [
   "2026 group grant-competition minimum 100. Paid minimum conflicting: 70 versus 80; confirm. Not an admitted-score prediction.",
-  "Минимум группы для конкурса грантов 2026 — 100. Платный порог противоречив: 70 или 80; уточните. Это не прогноз балла зачисления.",
-  "2026 грант конкурсына топ минимумы — 100. Ақылы шек қайшы: 70 не 80; нақтылаңыз. Бұл қабылдану балының болжамы емес."
+  "Минимум группы для конкурса грантов 2026 — 100. Платный порог противоречив: 70 или 80; уточни. Это не прогноз балла зачисления.",
+  "2026 грант конкурсына топ минимумы — 100. Ақылы шек қайшы: 70 не 80; нақтыла. Бұл қабылдану балының болжамы емес."
  ],
  [
   "English and CS/logic modules; specified exemptions exist.",
@@ -2322,23 +2322,23 @@ export const cataloguePhrases=[
  ],
  [
   "2026/27 price table lists KZT 2,500,000. Annual/programme billing basis not explicit; confirm before budgeting.",
-  "В таблице 2026/27 указано 2 500 000 KZT. Не уточнено, за год или всю программу; проверьте до расчёта бюджета.",
-  "2026/27 кестесінде 2 500 000 KZT көрсетілген. Жылға ма, толық бағдарламаға ма — анық емес; бюджет есептемей тұрып тексеріңіз."
+  "В таблице 2026/27 указано 2 500 000 KZT. Не уточнено, за год или всю программу; проверь до расчёта бюджета.",
+  "2026/27 кестесінде 2 500 000 KZT көрсетілген. Жылға ма, толық бағдарламаға ма — анық емес; бюджет есептемей тұрып тексер."
  ],
  [
   "Choose UNT profile subjects, then check the AET preparation materials.",
-  "Выберите профильные предметы ЕНТ, затем изучите материалы подготовки AET.",
-  "ҰБТ бейіндік пәндерін таңдап, AET дайындық материалдарын қараңыз."
+  "Выбери профильные предметы ЕНТ, затем изучи материалы подготовки AET.",
+  "ҰБТ бейіндік пәндерін таңдап, AET дайындық материалдарын қара."
  ],
  [
   "Resolve paid UNT minimum 70 vs 80 with admissions.",
-  "Уточните в приёмной комиссии противоречивый платный порог ЕНТ: 70 или 80.",
-  "Қабылдау комиссиясынан қайшы ақылы ҰБТ шегін анықтаңыз: 70 не 80."
+  "Уточни в приёмной комиссии противоречивый платный порог ЕНТ: 70 или 80.",
+  "Қабылдау комиссиясынан қайшы ақылы ҰБТ шегін анықта: 70 не 80."
  ],
  [
   "Confirm 2027 cycle rules, fees and original-document deadline.",
-  "Подтвердите правила 2027, оплату и срок оригиналов документов.",
-  "2027 ережелерін, оқу ақысын және құжат түпнұсқаларының мерзімін нақтылаңыз."
+  "Подтверди правила 2027, оплату и срок оригиналов документов.",
+  "2027 ережелерін, оқу ақысын және құжат түпнұсқаларының мерзімін нақтыла."
  ],
  [
   "Mathematics + Geography",
@@ -2347,8 +2347,8 @@ export const cataloguePhrases=[
  ],
  [
   "2026 group grant-competition minimum 75. Paid minimum conflicting: 70 versus 80; confirm. Not an admitted-score prediction.",
-  "Минимум группы для конкурса грантов 2026 — 75. Платный порог противоречив: 70 или 80; уточните. Это не прогноз балла зачисления.",
-  "2026 грант конкурсына топ минимумы — 75. Ақылы шек қайшы: 70 не 80; нақтылаңыз. Бұл қабылдану балының болжамы емес."
+  "Минимум группы для конкурса грантов 2026 — 75. Платный порог противоречив: 70 или 80; уточни. Это не прогноз балла зачисления.",
+  "2026 грант конкурсына топ минимумы — 75. Ақылы шек қайшы: 70 не 80; нақтыла. Бұл қабылдану балының болжамы емес."
  ],
  [
   "Mathematics + Physics",
@@ -2387,8 +2387,8 @@ export const cataloguePhrases=[
  ],
  [
   "Confirm 2027/28 tuition and full grant benefits, renewal terms and remaining expenses with NU.",
-  "Подтвердите в NU тариф 2027/28, полный пакет гранта, продление и оставшиеся расходы.",
-  "NU-ден 2027/28 тарифін, гранттың толық пакетін, ұзарту шарттарын және қалған шығындарды нақтылаңыз."
+  "Подтверди в NU тариф 2027/28, полный пакет гранта, продление и оставшиеся расходы.",
+  "NU-ден 2027/28 тарифін, гранттың толық пакетін, ұзарту шарттарын және қалған шығындарды нақтыла."
  ],
  [
   "Regular admission · qualifying GPA",
@@ -2432,8 +2432,8 @@ export const cataloguePhrases=[
  ],
  [
   "Check transcript conversion for the GPA criterion, then prepare English evidence.",
-  "Уточните пересчёт табеля для GPA, затем подготовьте подтверждение английского.",
-  "GPA үшін табельді қайта есептеуді нақтылап, кейін ағылшын тілін растауды дайындаңыз."
+  "Уточни пересчёт табеля для GPA, затем подготовь подтверждение английского.",
+  "GPA үшін табельді қайта есептеуді нақтылап, кейін ағылшын тілін растауды дайында."
  ],
  [
   "NUET · financial-support competition",
@@ -2442,8 +2442,8 @@ export const cataloguePhrases=[
  ],
  [
   "First obtain a regular admission offer. Then submit separate financial-support application and pay for NUET. Minimum NUET: 120 total; 50 each in Mathematics and Critical Thinking & Problem Solving.",
-  "Сначала получите предложение обычного приёма. Затем отдельно подайте на финансовую поддержку и оплатите NUET. Минимум NUET: 120 в сумме, по 50 за математику и критическое мышление с решением задач.",
-  "Алдымен қалыпты қабылдау ұсынысын алыңыз. Кейін қаржылық қолдауға бөлек өтініш беріп, NUET ақысын төлеңіз. NUET минимумы: жалпы 120, математикадан және сыни ойлау мен есеп шығарудан 50-ден."
+  "Сначала получи предложение обычного приёма. Затем отдельно подай на финансовую поддержку и оплати NUET. Минимум NUET: 120 в сумме, по 50 за математику и критическое мышление с решением задач.",
+  "Алдымен қалыпты қабылдау ұсынысын ал. Кейін қаржылық қолдауға бөлек өтініш беріп, NUET ақысын төле. NUET минимумы: жалпы 120, математикадан және сыни ойлау мен есеп шығарудан 50-ден."
  ],
  [
   "Qualifying regular GPA route can satisfy the offer prerequisite without UNT.",
@@ -2467,8 +2467,8 @@ export const cataloguePhrases=[
  ],
  [
   "Start with the regular GPA admission route; check English submission and funding deadlines.",
-  "Начните с обычного приёма по GPA; проверьте сроки английского и финансирования.",
-  "GPA бойынша қалыпты қабылдаудан бастаңыз; ағылшын тілі мен қаржыландыру мерзімдерін тексеріңіз."
+  "Начни с обычного приёма по GPA; проверь сроки английского и финансирования.",
+  "GPA бойынша қалыпты қабылдаудан баста; ағылшын тілі мен қаржыландыру мерзімдерін тексер."
  ],
  [
   "SAT / ACT · financial-support category",
@@ -2502,8 +2502,8 @@ export const cataloguePhrases=[
  ],
  [
   "Check score reporting and the SAT/ACT financial-support deadline.",
-  "Проверьте отправку результатов и срок финансовой поддержки SAT/ACT.",
-  "Нәтижелерді жіберу мен SAT/ACT қаржылық қолдау мерзімін тексеріңіз."
+  "Проверь отправку результатов и срок финансовой поддержки SAT/ACT.",
+  "Нәтижелерді жіберу мен SAT/ACT қаржылық қолдау мерзімін тексер."
  ],
  [
   "2026/27 foundation fee reference; undergraduate years cost extra. 2027/28 fee awaiting confirmation.",
@@ -2547,8 +2547,8 @@ export const cataloguePhrases=[
  ],
  [
   "Compare the extra foundation year with direct undergraduate entry and confirm progression conditions.",
-  "Сравните дополнительный год подготовки с прямым бакалавриатом и подтвердите условия перехода.",
-  "Қосымша дайындық жылын тікелей бакалавриатпен салыстырып, өту шарттарын растаңыз."
+  "Сравни дополнительный год подготовки с прямым бакалавриатом и подтверди условия перехода.",
+  "Қосымша дайындық жылын тікелей бакалавриатпен салыстырып, өту шарттарын раста."
  ],
  [
   "Berea international funding package",
@@ -2572,13 +2572,13 @@ export const cataloguePhrases=[
  ],
  [
   "Complete the international admission application and its financial documents; obtain individual deposit/aid instructions with an offer.",
-  "Заполните международную заявку и финансовые документы; при предложении получите индивидуальные инструкции по депозиту и помощи.",
-  "Халықаралық өтініш пен қаржылық құжаттарды толтырыңыз; ұсыныс келгенде депозит пен көмек бойынша жеке нұсқаулық алыңыз."
+  "Заполни международную заявку и финансовые документы; при предложении получи индивидуальные инструкции по депозиту и помощи.",
+  "Халықаралық өтініш пен қаржылық құжаттарды толтыр; ұсыныс келгенде депозит пен көмек бойынша жеке нұсқаулық ал."
  ],
  [
   "Fall 2027 policy says coverage through graduation. Confirm satisfactory-progress, Work Program and continuing enrolment terms with the aid office.",
-  "Политика с осени 2027 обещает покрытие до выпуска. Уточните успеваемость, программу работы и условия непрерывного обучения в финансовом отделе.",
-  "2027 күзінен бергі саясат оқу бітіргенше қамтуды көздейді. Үлгерім, еңбек бағдарламасы және үздіксіз оқу шарттарын қаржылық бөлімнен нақтылаңыз."
+  "Политика с осени 2027 обещает покрытие до выпуска. Уточни успеваемость, программу работы и условия непрерывного обучения в финансовом отделе.",
+  "2027 күзінен бергі саясат оқу бітіргенше қамтуды көздейді. Үлгерім, еңбек бағдарламасы және үздіксіз оқу шарттарын қаржылық бөлімнен нақтыла."
  ],
  [
   "USD 2,200 deposit expected before I-20; additional aid may be available if unable to pay. Visa, travel and personal spending still need a plan.",
@@ -2612,8 +2612,8 @@ export const cataloguePhrases=[
  ],
  [
   "Select scholarship application on the admission form during the application period; later applications are not accepted.",
-  "Выберите заявку на стипендию в форме приёма в период подачи; поздние заявки не принимаются.",
-  "Қабылдау өтінішіндегі стипендия тармағын өтініш кезеңінде таңдаңыз; кеш өтініш қабылданбайды."
+  "Выбери заявку на стипендию в форме приёма в период подачи; поздние заявки не принимаются.",
+  "Қабылдау өтінішіндегі стипендия тармағын өтініш кезеңінде таңда; кеш өтініш қабылданбайды."
  ],
  [
   "Normative study period: three years for the bachelor, full-time study according to approved study plan. Master continuation scholarship has additional conditions and is separate.",
@@ -2647,13 +2647,13 @@ export const cataloguePhrases=[
  ],
  [
   "Tick KAIST scholarship in the financial-resources section of the admission form; no separate award application.",
-  "Отметьте стипендию KAIST в разделе финансовых ресурсов заявки; отдельной заявки на награду нет.",
-  "Өтініштің қаржылық ресурстар бөлімінде KAIST стипендиясын белгілеңіз; бөлек стипендия өтініші жоқ."
+  "Отметь стипендию KAIST в разделе финансовых ресурсов заявки; отдельной заявки на награду нет.",
+  "Өтініштің қаржылық ресурстар бөлімінде KAIST стипендиясын белгіле; бөлек стипендия өтініші жоқ."
  ],
  [
   "Maintain GPA above 2.7/4.3 after freshman year; confirm terms in offer.",
-  "После первого курса поддерживать GPA выше 2.7/4.3; уточните условия предложения.",
-  "Бірінші курстан кейін GPA 2.7/4.3-тен жоғары болуы керек; ұсыныс шарттарын нақтылаңыз."
+  "После первого курса поддерживать GPA выше 2.7/4.3; уточни условия предложения.",
+  "Бірінші курстан кейін GPA 2.7/4.3-тен жоғары болуы керек; ұсыныс шарттарын нақтыла."
  ],
  [
   "Application fee, travel, visa, initial housing and living costs may remain; amounts not verified.",
@@ -2677,8 +2677,8 @@ export const cataloguePhrases=[
  ],
  [
   "Automatic consideration; no separate application. Ask admissions to confirm nationality eligibility.",
-  "Автоматическое рассмотрение без отдельной заявки. Попросите приёмную комиссию подтвердить право по гражданству.",
-  "Бөлек өтінішсіз автоматты қаралады. Азаматтық бойынша құқықты қабылдау комиссиясынан растауды сұраңыз."
+  "Автоматическое рассмотрение без отдельной заявки. Попроси приёмную комиссию подтвердить право по гражданству.",
+  "Бөлек өтінішсіз автоматты қаралады. Азаматтық бойынша құқықты қабылдау комиссиясынан растауды сұра."
  ],
  [
   "Normal study duration subject to satisfactory academic performance; exact academic condition to confirm.",
@@ -2712,13 +2712,13 @@ export const cataloguePhrases=[
  ],
  [
   "Separate competition/application; obtain the current call and document checklist.",
-  "Отдельный конкурс/заявка; получите текущий конкурсный документ и список документов.",
-  "Бөлек конкурс/өтініш; қазіргі конкурс ережесі мен құжат тізімін алыңыз."
+  "Отдельный конкурс/заявка; получи текущий конкурсный документ и список документов.",
+  "Бөлек конкурс/өтініш; қазіргі конкурс ережесі мен құжат тізімін ал."
  ],
  [
   "Not verified; ask provider.",
-  "Не подтверждено; уточните у организатора.",
-  "Расталмаған; ұйымдастырушыдан нақтылаңыз."
+  "Не подтверждено; уточни у организатора.",
+  "Расталмаған; ұйымдастырушыдан нақтыла."
  ],
  [
   "Potential fees, travel and living expenses remain; amounts unverified.",
@@ -2737,8 +2737,8 @@ export const cataloguePhrases=[
  ],
  [
   "Certificate-grade selection; confirm programme availability and residency conditions.",
-  "Конкурс оценок аттестата; уточните доступность программы и условия резидентства.",
-  "Аттестат бағаларының конкурсы; бағдарламаның қолжетімділігі мен резиденттік шарттарын анықтаңыз."
+  "Конкурс оценок аттестата; уточни доступность программы и условия резидентства.",
+  "Аттестат бағаларының конкурсы; бағдарламаның қолжетімділігі мен резиденттік шарттарын анықта."
  ],
  [
   "National educational grant competition · 2026 reference",
@@ -2777,8 +2777,8 @@ export const cataloguePhrases=[
  ],
  [
   "Competitive support; the checked intake criteria do not establish the complete benefits package here. Do not assume living support.",
-  "Конкурсная поддержка; проверенные критерии набора не устанавливают полный пакет льгот. Не предполагайте покрытие проживания.",
-  "Конкурстық қолдау; тексерілген қабылдау өлшемдері толық жеңілдік пакетін анықтамайды. Тұрмыс шығыны жабылады деп есептемеңіз."
+  "Конкурсная поддержка; проверенные критерии набора не устанавливают полный пакет льгот. Не предполагай покрытие проживания.",
+  "Конкурстық қолдау; тексерілген қабылдау өлшемдері толық жеңілдік пакетін анықтамайды. Тұрмыс шығыны жабылады деп есептеме."
  ],
  [
   "Regular offer plus category-specific criteria and English evidence. Minima are eligibility thresholds.",
@@ -2822,13 +2822,13 @@ export const cataloguePhrases=[
  ],
  [
   "Ask admissions which intake the published November 30 date covers, then prepare all required components.",
-  "Уточните, к какому набору относится 30 ноября, и подготовьте все компоненты заявки.",
-  "30 қараша қай қабылдауға қатысты екенін нақтылап, өтініштің барлық бөлігін дайындаңыз."
+  "Уточни, к какому набору относится 30 ноября, и подготовь все компоненты заявки.",
+  "30 қараша қай қабылдауға қатысты екенін нақтылап, өтініштің барлық бөлігін дайында."
  ],
  [
   "Check the academic term application deadline",
-  "Проверьте срок подачи на выбранный семестр",
-  "Таңдалған семестрдің өтініш мерзімін тексеріңіз"
+  "Проверь срок подачи на выбранный семестр",
+  "Таңдалған семестрдің өтініш мерзімін тексер"
  ],
  [
   "2027 intake",
@@ -2837,8 +2837,8 @@ export const cataloguePhrases=[
  ],
  [
   "Check the official admissions page for the chosen intake before applying.",
-  "Перед подачей проверьте официальную страницу выбранного набора.",
-  "Өтініш бермей тұрып таңдалған қабылдаудың ресми бетін тексеріңіз."
+  "Перед подачей проверь официальную страницу выбранного набора.",
+  "Өтініш бермей тұрып таңдалған қабылдаудың ресми бетін тексер."
  ],
  [
   "Round A admission application",
@@ -2852,8 +2852,8 @@ export const cataloguePhrases=[
  ],
  [
   "Submit the admission form and select the scholarship option if eligible.",
-  "Отправьте форму и при наличии права выберите стипендию.",
-  "Өтінішті жіберіп, құқығыңыз болса, стипендияны таңдаңыз."
+  "Отправь форму и при наличии права выбери стипендию.",
+  "Өтінішті жіберіп, құқығың болса, стипендияны таңда."
  ],
  [
   "test",
@@ -2867,8 +2867,8 @@ export const cataloguePhrases=[
  ],
  [
   "Order official SAT/ACT delivery early and upload required academic documents.",
-  "Заранее закажите официальную отправку SAT/ACT и загрузите учебные документы.",
-  "SAT/ACT ресми жіберілімін ерте тапсырып, оқу құжаттарын жүктеңіз."
+  "Заранее закажи официальную отправку SAT/ACT и загрузи учебные документы.",
+  "SAT/ACT ресми жіберілімін ерте тапсырып, оқу құжаттарын жүкте."
  ],
  [
   "document",
@@ -2882,8 +2882,8 @@ export const cataloguePhrases=[
  ],
  [
   "Upload final diploma and any required official translation.",
-  "Загрузите итоговый диплом и требуемый официальный перевод.",
-  "Қорытынды диплом мен талап етілетін ресми аударманы жүктеңіз."
+  "Загрузи итоговый диплом и требуемый официальный перевод.",
+  "Қорытынды диплом мен талап етілетін ресми аударманы жүкте."
  ],
  [
   "Design and Media admission application",
@@ -2892,8 +2892,8 @@ export const cataloguePhrases=[
  ],
  [
   "Submit the Design and Media application; preliminary assignment has a separate deadline.",
-  "Подайте на дизайн и медиа; для предварительных заданий отдельный срок.",
-  "Дизайн және медиаға өтініш беріңіз; алдын ала тапсырмалардың мерзімі бөлек."
+  "Подай на дизайн и медиа; для предварительных заданий отдельный срок.",
+  "Дизайн және медиаға өтініш бер; алдын ала тапсырмалардың мерзімі бөлек."
  ],
  [
   "Preliminary assignments, English proof and initial documents",
@@ -2902,8 +2902,8 @@ export const cataloguePhrases=[
  ],
  [
   "Upload preliminary work and ensure official English proof is available to Aalto.",
-  "Загрузите предварительные работы и обеспечьте получение Аалто официального подтверждения английского.",
-  "Алдын ала жұмыстарды жүктеп, ағылшын тілін ресми растаудың Аалтоға жетуін қамтамасыз етіңіз."
+  "Загрузи предварительные работы и обеспечь получение Аалто официального подтверждения английского.",
+  "Алдын ала жұмыстарды жүктеп, ағылшын тілін ресми растаудың Аалтоға жетуін қамтамасыз ет."
  ],
  [
   "funding",
@@ -2917,8 +2917,8 @@ export const cataloguePhrases=[
  ],
  [
   "Choose the scholarship option on the admission form before it closes.",
-  "Выберите стипендию в форме до закрытия приёма.",
-  "Қабылдау жабылғанша өтініште стипендияны таңдаңыз."
+  "Выбери стипендию в форме до закрытия приёма.",
+  "Қабылдау жабылғанша өтініште стипендияны таңда."
  ],
  [
   "Selected foundation intake application and visa-document cutoffs",
@@ -2927,8 +2927,8 @@ export const cataloguePhrases=[
  ],
  [
   "Ask the International College for the chosen intake application and CAS/document deadlines before paying a deposit.",
-  "До оплаты депозита узнайте в колледже сроки заявки и CAS/документов для выбранного набора.",
-  "Депозит төлемей тұрып колледжден таңдалған қабылдаудың өтініш және CAS/құжат мерзімдерін сұраңыз."
+  "До оплаты депозита узнай в колледже сроки заявки и CAS/документов для выбранного набора.",
+  "Депозит төлемей тұрып колледжден таңдалған қабылдаудың өтініш және CAS/құжат мерзімдерін сұра."
  ],
  [
   "KAIST regular application and documents",
@@ -2947,8 +2947,8 @@ export const cataloguePhrases=[
  ],
  [
   "Confirm diploma eligibility and upload the application before the deadline.",
-  "Подтвердите пригодность диплома и загрузите заявку до срока.",
-  "Дипломның жарамдылығын растап, өтінішті мерзімге дейін жүктеңіз."
+  "Подтверди пригодность диплома и загрузи заявку до срока.",
+  "Дипломның жарамдылығын растап, өтінішті мерзімге дейін жүкте."
  ],
  [
   "KAIST optional recommendation letters",
@@ -2957,8 +2957,8 @@ export const cataloguePhrases=[
  ],
  [
   "If submitting recommendations, give teachers time to use the official portal.",
-  "Если подаёте рекомендации, дайте учителям время для официального портала.",
-  "Ұсыным хат берсеңіз, мұғалімдерге ресми порталмен жұмыс істеуге уақыт беріңіз."
+  "Если подаёшь рекомендации, дай учителям время для официального портала.",
+  "Ұсыным хат берсең, мұғалімдерге ресми порталмен жұмыс істеуге уақыт бер."
  ],
  [
   "KAIST scholarship selection in application",
@@ -2967,8 +2967,8 @@ export const cataloguePhrases=[
  ],
  [
   "Select the scholarship option in the admission application.",
-  "Отметьте стипендию в заявке на поступление.",
-  "Қабылдау өтінішінде стипендияны белгілеңіз."
+  "Отметь стипендию в заявке на поступление.",
+  "Қабылдау өтінішінде стипендияны белгіле."
  ],
  [
   "HKUST priority round",
@@ -2977,8 +2977,8 @@ export const cataloguePhrases=[
  ],
  [
   "Review qualification and English evidence before submitting.",
-  "До подачи проверьте документы об образовании и английском.",
-  "Өтінішке дейін білім мен ағылшын тілі құжаттарын тексеріңіз."
+  "До подачи проверь документы об образовании и английском.",
+  "Өтінішке дейін білім мен ағылшын тілі құжаттарын тексер."
  ],
  [
   "Melbourne direct international start-year intake",
@@ -2987,8 +2987,8 @@ export const cataloguePhrases=[
  ],
  [
   "Confirm qualification and apply through the direct international portal.",
-  "Подтвердите документ и подайте через прямой международный портал.",
-  "Құжатты растап, тікелей халықаралық портал арқылы өтініш беріңіз."
+  "Подтверди документ и подай через прямой международный портал.",
+  "Құжатты растап, тікелей халықаралық портал арқылы өтініш бер."
  ],
  [
   "Melbourne direct international mid-year intake",
@@ -2997,8 +2997,8 @@ export const cataloguePhrases=[
  ],
  [
   "Check the July intake is offered for the chosen course.",
-  "Проверьте наличие июльского набора на выбранный курс.",
-  "Таңдалған курста шілде қабылдауы бар-жоғын тексеріңіз."
+  "Проверь наличие июльского набора на выбранный курс.",
+  "Таңдалған курста шілде қабылдауы бар-жоғын тексер."
  ],
  [
   "UCT 2027 undergraduate applications · closed",
@@ -3007,8 +3007,8 @@ export const cataloguePhrases=[
  ],
  [
   "The2027 application window has passed; check the next published cycle.",
-  "Приём 2027 уже завершён; проверьте следующий опубликованный набор.",
-  "2027 қабылдауы аяқталған; келесі жарияланған қабылдауды тексеріңіз."
+  "Приём 2027 уже завершён; проверь следующий опубликованный набор.",
+  "2027 қабылдауы аяқталған; келесі жарияланған қабылдауды тексер."
  ],
  [
   "UCT 2027 international supporting documents",
@@ -3027,8 +3027,8 @@ export const cataloguePhrases=[
  ],
  [
   "Check official admissions dates for2028; do not reuse the2027 deadline.",
-  "Проверьте официальные сроки 2028; не используйте повторно срок 2027.",
-  "2028 ресми мерзімдерін тексеріңіз; 2027 мерзімін қайта қолданбаңыз."
+  "Проверь официальные сроки 2028; не используй повторно срок 2027.",
+  "2028 ресми мерзімдерін тексер; 2027 мерзімін қайта қолданба."
  ],
  [
   "UBA foreign applicants without DNI: pre-entry closes",
@@ -3037,8 +3037,8 @@ export const cataloguePhrases=[
  ],
  [
   "Read the foreign-applicant pre-entry process; window opens12November2026.",
-  "Изучите предварительную регистрацию иностранцев; окно открывается 12 ноября 2026.",
-  "Шетелдіктердің алдын ала тіркелуін оқыңыз; кезең 2026 жылғы 12 қарашада ашылады."
+  "Изучи предварительную регистрацию иностранцев; окно открывается 12 ноября 2026.",
+  "Шетелдіктердің алдын ала тіркелуін оқы; кезең 2026 жылғы 12 қарашада ашылады."
  ],
  [
   "2026 national grant application closes",
@@ -3047,8 +3047,8 @@ export const cataloguePhrases=[
  ],
  [
   "Watch for the next Ministry grant notice.",
-  "Следите за следующим объявлением Министерства о грантах.",
-  "Министрліктің келесі грант хабарландыруын бақылаңыз."
+  "Следи за следующим объявлением Министерства о грантах.",
+  "Министрліктің келесі грант хабарландыруын бақыла."
  ],
  [
   "NCOC/KPO 2026/27 competition closes",
@@ -3057,8 +3057,8 @@ export const cataloguePhrases=[
  ],
  [
   "Check the next KAZENERGY call and full eligibility.",
-  "Проверьте следующий конкурс KAZENERGY и полные условия.",
-  "KAZENERGY келесі конкурсын және толық шарттарын тексеріңіз."
+  "Проверь следующий конкурс KAZENERGY и полные условия.",
+  "KAZENERGY келесі конкурсын және толық шарттарын тексер."
  ],
  [
   "Original university documents due",
@@ -3067,8 +3067,8 @@ export const cataloguePhrases=[
  ],
  [
   "Prepare a document checklist for the next cycle.",
-  "Подготовьте список документов для следующего набора.",
-  "Келесі қабылдауға құжаттар тізімін дайындаңыз."
+  "Подготовь список документов для следующего набора.",
+  "Келесі қабылдауға құжаттар тізімін дайында."
  ],
  [
   "2027 admission dates awaiting confirmation",
@@ -3077,8 +3077,8 @@ export const cataloguePhrases=[
  ],
  [
   "Check the university for the 2027 admission notice.",
-  "Проверьте объявление университета о приёме 2027.",
-  "Университеттің 2027 қабылдау хабарландыруын тексеріңіз."
+  "Проверь объявление университета о приёме 2027.",
+  "Университеттің 2027 қабылдау хабарландыруын тексер."
  ],
  [
   "College intake dates need cycle confirmation",
@@ -3087,8 +3087,8 @@ export const cataloguePhrases=[
  ],
  [
   "Ask the chosen college for a dated intake notice.",
-  "Запросите в выбранном колледже датированное объявление о приёме.",
-  "Таңдалған колледжден күні көрсетілген қабылдау хабарландыруын сұратыңыз."
+  "Запроси в выбранном колледже датированное объявление о приёме.",
+  "Таңдалған колледжден күні көрсетілген қабылдау хабарландыруын сұрат."
  ],
  [
   "NUET category · IELTS/TOEFL received",
@@ -3107,8 +3107,8 @@ export const cataloguePhrases=[
  ],
  [
   "Check the official portal and complete this category’s prerequisite before submission.",
-  "Проверьте официальный портал и выполните предварительный этап категории до подачи.",
-  "Ресми порталды тексеріп, өтінішке дейін санаттың алдыңғы кезеңін орындаңыз."
+  "Проверь официальный портал и выполни предварительный этап категории до подачи.",
+  "Ресми порталды тексеріп, өтінішке дейін санаттың алдыңғы кезеңін орында."
  ],
  [
   "NUET financial-support application",
@@ -3178,7 +3178,7 @@ export const cataloguePhrases=[
  [
   "Berea course credits are not ECTS or US semester credit hours. Most degrees require at least 32 course credits; consult major and general education requirements.",
   "Кредиты Береа не равны ECTS или семестровым кредит-часам США. Большинство степеней требуют не менее 32 учебных кредитов; см. требования специализации и общего образования.",
-  "Береа кредиттері ECTS не АҚШ семестрлік кредит-сағаттарына тең емес. Көптеген дәрежеге кемінде 32 оқу кредиті қажет; мамандану мен жалпы білім талаптарын қараңыз."
+  "Береа кредиттері ECTS не АҚШ семестрлік кредит-сағаттарына тең емес. Көптеген дәрежеге кемінде 32 оқу кредиті қажет; мамандану мен жалпы білім талаптарын қара."
  ],
  [
   "Berea 2026–2027 Catalog — Computer and Information Science B.A.",
@@ -3342,8 +3342,8 @@ export const cataloguePhrases=[
  ],
  [
   "Foundation Kazakhstan row lists Certificate of Completed Education with grade 3 or 4 in relevant subjects. Confirm pathway-specific mapping. Progression requires grades and English standards; university degree is not guaranteed unconditionally.",
-  "В строке Казахстана для подготовки указан аттестат с 3 или 4 по нужным предметам. Уточните соответствие выбранному пути. Переход требует оценок и английского; степень университета не гарантирована безусловно.",
-  "Дайындықтың Қазақстан жолында тиісті пәндерден 3 не 4 бағасы бар аттестат көрсетілген. Таңдалған жолға сәйкестікті нақтылаңыз. Өтуге бағалар мен ағылшын тілі қажет; университет дәрежесі сөзсіз кепілдендірілмейді."
+  "В строке Казахстана для подготовки указан аттестат с 3 или 4 по нужным предметам. Уточни соответствие выбранному пути. Переход требует оценок и английского; степень университета не гарантирована безусловно.",
+  "Дайындықтың Қазақстан жолында тиісті пәндерден 3 не 4 бағасы бар аттестат көрсетілген. Таңдалған жолға сәйкестікті нақтыла. Өтуге бағалар мен ағылшын тілі қажет; университет дәрежесі сөзсіз кепілдендірілмейді."
  ],
  [
   "University of Sheffield International College — Fees, accommodation and living costs",
@@ -3417,8 +3417,8 @@ export const cataloguePhrases=[
  ],
  [
   "Current undated award terms; recheck against offer. Tuition eight semesters, monthly maintenance and insurance; living expenses may remain.",
-  "Действующие условия награды без даты; перепроверьте предложение. Восемь семестров обучения, ежемесячная помощь и страховка; расходы на жизнь могут остаться.",
-  "Күні жоқ қолданыстағы стипендия шарттары; ұсыныспен қайта салыстырыңыз. Сегіз семестр оқу, айлық көмек және сақтандыру; тұрмыс шығындары қалуы мүмкін."
+  "Действующие условия награды без даты; перепроверь предложение. Восемь семестров обучения, ежемесячная помощь и страховка; расходы на жизнь могут остаться.",
+  "Күні жоқ қолданыстағы стипендия шарттары; ұсыныспен қайта салыстыр. Сегіз семестр оқу, айлық көмек және сақтандыру; тұрмыс шығындары қалуы мүмкін."
  ],
  [
   "KAIST main-campus cost of attendance",
@@ -3717,8 +3717,8 @@ export const cataloguePhrases=[
  ],
  [
   "Programme and entry facts checked; dates omit year. Grade 11 online page says both no competition and certificate-grade competition: ask admissions.",
-  "Программы и приём проверены; в датах нет года. Страница онлайн-приёма после 11 класса одновременно говорит «без конкурса» и о конкурсе аттестатов: уточните.",
-  "Бағдарлама мен қабылдау тексерілген; күндердің жылы жоқ. 11-сыныптан кейінгі онлайн қабылдау бетінде әрі «конкурссыз», әрі аттестат конкурсы делінген: нақтылаңыз."
+  "Программы и приём проверены; в датах нет года. Страница онлайн-приёма после 11 класса одновременно говорит «без конкурса» и о конкурсе аттестатов: уточни.",
+  "Бағдарлама мен қабылдау тексерілген; күндердің жылы жоқ. 11-сыныптан кейінгі онлайн қабылдау бетінде әрі «конкурссыз», әрі аттестат конкурсы делінген: нақтыла."
  ],
  [
   "UKVPK programme catalogue and study lengths",

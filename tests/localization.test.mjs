@@ -258,3 +258,31 @@ test('theme override survives reload and language changes and switches back',asy
   assert.equal(app.window.document.documentElement.dataset.theme,'light');
   assert.equal(JSON.parse(app.stored.get('divergents.theme')),'light');
 });
+
+// Students are addressed informally: «ты» in Russian and «сен» in Kazakh.
+test('Russian and Kazakh interface text addresses the student informally',async()=>{
+ const {uiPhrases}=await import('../src/ui-i18n.mjs');const {fitPhrases}=await import('../src/fit-i18n.mjs');const {planPhrases}=await import('../src/plan-i18n.mjs');const {translations}=await import('../src/i18n.mjs');
+ const rows=[...allCataloguePhrases,...uiPhrases,...fitPhrases,...planPhrases,...Object.keys(translations.en).map(key=>[translations.en[key],translations.ru[key],translations.kk[key]])];
+ const formalImperative=/(?:^|[.!?:;]\s+|[—–]\s+|[(«"]\s*)[А-ЯЁ][а-яё]+(?:ите|йте|ьте|итесь|йтесь|ьтесь)(?![а-яё])/u;
+ const formalPronoun=/(?<![А-Яа-яЁё])[Вв](?:ы|ас|ам|ами|аш[а-яё]*)(?![А-Яа-яЁё])/u;
+ const kkLetters='А-Яа-яӘәҒғҚқҢңӨөҰұҮүҺһІі';
+ const politeKazakh=new RegExp(`(?<![${kkLetters}])(?:[Сс]із(?:ге|ді|дің|ден|де|бен|дер)?|[${kkLetters}]+(?:ңыз|ңіз)(?:ды|ді|дың|дің|ға|ге|да|де|дан|ден|бен|дағы|дегі)?)(?![${kkLetters}])`,'u');
+ const kkAllowed=new Set(['теңіз','Теңіз','аңыз','маңызды','Маңызды']);
+ for(const [en,ru,kk] of rows){
+  if(typeof ru==='string'){assert.doesNotMatch(ru,formalImperative,`ru formal imperative: ${ru}`);assert.doesNotMatch(ru,formalPronoun,`ru formal pronoun: ${ru}`);}
+  if(typeof kk==='string'){const hit=kk.match(new RegExp(politeKazakh.source,'gu'))?.filter(word=>!kkAllowed.has(word));assert.deepEqual(hit??[],[],`kk polite form in: ${kk}`);}
+ }
+});
+
+for(const lang of ['en','ru','kk'])test(`${lang}: deadlines open on the nearest upcoming date, grouped by month, with dates in words`,async()=>{
+ const app=await mount(lang);app.click('[data-page="calendar"]');
+ const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Aqtobe',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+ const dates=[...app.window.document.querySelectorAll('#main .deadline-month time')].map(el=>el.getAttribute('datetime'));
+ assert.ok(dates.length,'upcoming dates are listed');
+ assert.ok(dates.every(date=>date>=today),'no past date among upcoming dates');
+ assert.deepEqual(dates,[...dates].sort(),'upcoming dates are in ascending order');
+ for(const el of app.window.document.querySelectorAll('#main .deadline time'))assert.doesNotMatch(el.textContent,/\d{4}-\d{2}-\d{2}/,'dates are written in words');
+ assert.equal(app.query('.historical-dates').hasAttribute('open'),false);
+ assert.ok(app.query('.undated-dates'));assert.equal(app.query('.undated-dates').hasAttribute('open'),false);
+ assert.doesNotMatch(app.query('#main').textContent,/timezone not published|часовой пояс не опубликован|уақыт белдеуі жарияланбаған/);
+});

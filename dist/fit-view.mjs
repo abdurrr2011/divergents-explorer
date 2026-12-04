@@ -4,6 +4,7 @@ import {budgetLevels, budgetPreset, fitCurrencies, rateDate, exchangeSource} fro
 import {priorityCards} from './fit-priorities.mjs';
 import {coverageLabels} from './logic.mjs';
 import {findUniversityFits} from './fit-logic.mjs';
+import {fitCountLabel, fitShownLabel} from './fit-i18n.mjs';
 
 export const newFit = () => ({
   step: -1,
@@ -124,7 +125,7 @@ function affordabilitySummary(matches, {budget, funding}) {
   </section>`;
 }
 
-function results(state, {routes, routeCard, btn, escape: e}) {
+function results(state, {routes, routeCard, btn, lang, escape: e}) {
   const {matches, institutionCount, alternatives} = findUniversityFits(routes, state.answers);
   const {subject, regions, language, priorities, campus, funding, budget} = state.answers;
   const groups = {};
@@ -146,7 +147,10 @@ function results(state, {routes, routeCard, btn, escape: e}) {
       uncompared: 'Comparable annual tuition or an exchange rate is unavailable.'
     };
     const fundingNote = match.award ? coverageLabels[match.award.coverage] : 'Scholarships to confirm';
-    return `<div class="fit-notes">
+    // The card keeps photo, institution, programme, price, nearest deadline, grant and actions.
+    // Everything else opens under "More details" inside the card.
+    return `${btn('plan-route','Plan for this programme','secondary fit-plan',`data-id="${e(match.route.id)}"`)}
+      <details class="fit-more"><summary>Why it fits and what to check</summary><div class="fit-notes">
       ${reasons.length ? `<ul>${reasons.map(reason => `<li>${reason}</li>`).join('')}</ul>` : ''}
       <p><strong>Teaching language:</strong> ${e(match.route.p.languages.join(', '))}</p>
       <p><strong>Funding:</strong> ${e(fundingNote)}${match.award ? ' · Check award eligibility.' : ''}</p>
@@ -156,12 +160,12 @@ function results(state, {routes, routeCard, btn, escape: e}) {
       ${match.learningFits ? `<p>${e(match.route.p.practical)}</p>` : ''}
       ${match.campusFact ? `<p>${e(match.campusFact.note)} <a href="${e(match.campusFact.url)}" target="_blank" rel="noopener noreferrer">Campus source ↗</a></p>` : campus && priorities.includes('campus') ? '<p>Campus setting to confirm.</p>' : ''}
       <p><strong>Check first:</strong> ${e(match.route.nextAction)}</p>
-      ${btn('plan-route','Plan for this programme','secondary',`data-id="${e(match.route.id)}"`)}
-    </div>`;
+    </div></details>`;
   };
   return `<div class="page-body fit-results"><div class="fit-result-head"><div class="fit-head-copy"><h1>Your university fits</h1>
     <p>Compare your options, then pick a programme to build your admission plan.</p></div>
-    <aside class="fit-summary"><p class="fit-count"><strong>${matches.length === institutionCount ? institutionCount : `${matches.length} / ${institutionCount}`}</strong><span>Matching institutions</span></p>
+    <aside class="fit-summary"><p class="fit-count"><strong>${institutionCount}</strong><span data-no-i18n>${e(fitCountLabel(institutionCount, lang))}</span></p>
+    ${matches.length && matches.length < institutionCount ? `<p class="fit-shown" data-no-i18n>${e(fitShownLabel(matches.length, lang))}</p>` : ''}
     ${priorities.some(key=>['size','climate','life'].includes(key)) ? `<p class="fit-check">Check separately: ${priorityCards.filter(([id])=>priorities.includes(id)&&['size','climate','life'].includes(id)).map(([, ,title])=>title).join(' · ')}</p>` : ''}
     <div class="fit-summary-actions">${btn('fit-edit','Edit answers','secondary')} ${btn('fit-reset','Start over','text-btn')}</div></aside>
     </div>${affordabilitySummary(matches, state.answers)}${matches.length ? Object.keys(groupTitles).filter(key => groups[key]?.length).map(key =>
