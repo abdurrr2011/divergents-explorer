@@ -1,6 +1,6 @@
 import {activityOptions,planSteps,planStepReady,schoolFinishYear,buildAdmissionPlan} from './admission-plan.mjs';
 import {programmeName} from './programme-names.mjs';
-import {money} from './logic.mjs';
+import {money,testLabels} from './logic.mjs';
 
 export function planView(plan,{routes,lang,e,today,sourceList,testsHtml,awardsHtml}) {
   const route=routes.find(r=>r.id===plan.routeId);
@@ -20,9 +20,11 @@ export function planView(plan,{routes,lang,e,today,sourceList,testsHtml,awardsHt
       <p><strong>Planned entry year:</strong> ${e(plan.intake)}</p>
       <p>Preparation steps are suggestions. Check the official sources before applying.</p>
       <p>Check how this programme considers projects, competitions or other activities. Choose one activity you can do well and keep up with.</p>
+      <section class="plan-section"><h2>Next action</h2><p>${e(route.nextAction)}</p></section>
       <button type="button" class="secondary" data-action="plan-edit">Edit answers</button>
       ${Number(plan.grade)>route.entryAfter?'<p>Confirm that the college accepts applicants who have already passed the listed entry grade.</p>':''}
       <ol class="plan-timeline">${result.blocks.map(b=>`<li><h2>${b.grade?`Grade ${b.grade}`:'Before the planned intake'} <small>· ${b.grade?`${b.year-1}/${b.year}`:b.year}</small></h2><ul>${b.tasks.map(task=>`<li>${task}</li>`).join('')}</ul>
+      ${b.exams.length?`<h3>Published requirements to verify</h3><ul class="plan-requirements">${b.exams.map(exam=>`<li><strong>${e(exam.label)}</strong> <span class="status ${exam.status}">${testLabels[exam.status]}</span>${exam.detail?` <span>${e(exam.detail)}</span>`:''}</li>`).join('')}</ul>`:''}
       ${b.activities.length?`<h3>Projects and activities</h3><ul>${b.activities.map(task=>`<li>${task}</li>`).join('')}</ul>`:''}</li>`).join('')}</ol>
       <section class="plan-section"><h2>Confirmed deadlines</h2>
       ${result.deadlines.length?`<ul>${result.deadlines.map(d=>`<li><time datetime="${e(d.date)}">${e(d.date)}</time> · ${e(d.label)}${d.time?` · ${e(d.time)}${d.timezone?' · '+e(d.timezone):''}`:''}${sourceList(d.sourceIds)}</li>`).join('')}</ul>
@@ -30,7 +32,7 @@ export function planView(plan,{routes,lang,e,today,sourceList,testsHtml,awardsHt
       ${result.closed?'<p>Some confirmed deadlines for this intake have already passed.</p>':''}</section>
       <details class="plan-section"><summary>Admission requirements and exams</summary><p>${e(route.eligibility)}</p><p>${e(route.recognition)}</p><p>${e(route.subjects)}</p>${testsHtml(route)}</details>
       <details class="plan-section"><summary>Costs and scholarships</summary>${plan.budget? `<p><strong>Budget from Fit Finder:</strong> ${e(money(plan.budget,lang))}</p>`:''}<p>${e(money(route.tuition,lang))} · ${e(route.tuition.note)}</p><p>${e(route.mandatoryFees)}</p><p>${e(route.living)}</p>${awardsHtml(route)}</details>
-      <section class="plan-section"><h2>Next action</h2><p>${e(route.nextAction)}</p>${sourceList([...new Set([...route.p.sourceIds,...route.sourceIds])])}</section>
+      <section class="plan-section"><h2>Official sources</h2>${sourceList([...new Set([...route.p.sourceIds,...route.sourceIds])])}</section>
     </div>`;
   }
   const readiness=[['start','I need to start'],['progress','In progress'],['ready','Ready to verify'],['unsure','Not sure yet']];

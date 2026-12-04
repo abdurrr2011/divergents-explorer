@@ -30,6 +30,21 @@ export function fitStepAnswered({step, answers}) {
 
 const titles = ['What would you like to study?', 'Where would you study?', 'What can you spend?',
   'What matters to you at university?', 'How would you enter?'];
+export function restoreFit(stored) {
+  const fit = newFit();
+  if (!Number.isInteger(stored?.step) || stored.step < -1 || stored.step > titles.length) return fit;
+  for (const [key, fallback] of Object.entries(fit.answers)) {
+    const value = stored.answers?.[key];
+    if (Array.isArray(fallback)) {
+      if (Array.isArray(value)) fit.answers[key] = value.filter(item => typeof item === 'string');
+    } else if (typeof value === typeof fallback || (fallback === null && typeof value === 'string')) {
+      fit.answers[key] = value;
+    }
+  }
+  if (!fitCurrencies.includes(fit.answers.currency)) fit.answers.currency = 'KZT';
+  fit.step = stored.step;
+  return fit;
+}
 const regions = ['Kazakhstan', 'Europe', 'UK', 'Asia', 'North America', 'Latin America', 'Africa', 'Oceania'];
 const groupTitles = {core: 'Closest matches', value: 'Cost and funding options', learning: 'Learning opportunities', explore: 'Worth exploring'};
 
@@ -90,6 +105,25 @@ function questions(step, options) {
     <p>Check your planned intake and diploma requirements before applying.</p>`;
 }
 
+function affordabilitySummary(matches, {budget, funding}) {
+  if (!matches.length || (budget === '' && !funding)) return '';
+  const counts = {tuitionWithin:0, above:0, uncompared:0, awards:0};
+  for (const item of matches) {
+    counts[item.cost]++;
+    if (item.aidFits) counts.awards++;
+  }
+  return `<section class="fit-affordability" aria-labelledby="fit-affordability-heading">
+    <h2 id="fit-affordability-heading">Cost and funding for the matches shown</h2>
+    ${budget !== '' ? `<ul>
+      <li><strong>${counts.tuitionWithin}</strong> · <span>Annual tuition within budget</span></li>
+      <li><strong>${counts.above}</strong> · <span>Annual tuition above budget</span></li>
+      <li><strong>${counts.uncompared}</strong> · <span>Annual tuition needs checking</span></li>
+    </ul><p>Housing, living costs and fees are separate. An award can change what you pay.</p>` : ''}
+    ${funding ? (counts.awards ? `<p><strong>${counts.awards}</strong> · <span>Lists the award coverage you asked for. Check who qualifies.</span></p>` :
+      '<p>None of these matches lists the award coverage you asked for.</p>') : ''}
+  </section>`;
+}
+
 function results(state, {routes, routeCard, btn, escape: e}) {
   const {matches, institutionCount, alternatives} = findUniversityFits(routes, state.answers);
   const {subject, regions, language, priorities, campus, funding, budget} = state.answers;
@@ -130,7 +164,7 @@ function results(state, {routes, routeCard, btn, escape: e}) {
     <aside class="fit-summary"><p class="fit-count"><strong>${matches.length === institutionCount ? institutionCount : `${matches.length} / ${institutionCount}`}</strong><span>Matching institutions</span></p>
     ${priorities.some(key=>['size','climate','life'].includes(key)) ? `<p class="fit-check">Check separately: ${priorityCards.filter(([id])=>priorities.includes(id)&&['size','climate','life'].includes(id)).map(([, ,title])=>title).join(' · ')}</p>` : ''}
     <div class="fit-summary-actions">${btn('fit-edit','Edit answers','secondary')} ${btn('fit-reset','Start over','text-btn')}</div></aside>
-    </div>${matches.length ? Object.keys(groupTitles).filter(key => groups[key]?.length).map(key =>
+    </div>${affordabilitySummary(matches, state.answers)}${matches.length ? Object.keys(groupTitles).filter(key => groups[key]?.length).map(key =>
       `<section class="fit-group"><h2>${groupTitles[key]}</h2><div class="results">${groups[key].map(match => routeCard(match.route, note(match))).join('')}</div></section>`).join('') :
       '<div class="empty"><h2>No matches for these choices yet</h2><p>Try a broader subject, another region, or any teaching language. Check that the entry pathway and school stage go together.</p></div>'}
     ${alternatives.length ? `<section class="fit-group fit-alternatives"><h2>More options to consider</h2><div class="results">${alternatives.map(match => routeCard(match.route, note(match))).join('')}</div></section>` : ''}
@@ -144,7 +178,7 @@ export function fitPage(state, options) {
   if (step < 0) return `<section class="hero fit-landing"><div class="hero-content"><p class="hero-eyebrow">Worldwide university discovery</p><h1>Global University Fit Finder</h1>
     <p class="hero-subtitle">Find programmes that fit your interests, budget and way of learning.</p>
     ${btn('fit-next','Start the fit finder','primary')}
-    <p class="fit-privacy">Five quick steps. Your answers stay in this tab.</p><ol class="fit-steps">${titles.map(title => `<li>${title}</li>`).join('')}</ol>
+    <p class="fit-privacy">Five quick steps. Your answers stay in this browser.</p><ol class="fit-steps">${titles.map(title => `<li>${title}</li>`).join('')}</ol>
     <p class="fit-outcome">See up to nine institutions based on your answers.</p></div></section>`;
   return `<div class="page-body narrow"><form id="fit-form" class="fit-form">
     <p class="fit-step">Step ${step + 1} / ${titles.length}</p>

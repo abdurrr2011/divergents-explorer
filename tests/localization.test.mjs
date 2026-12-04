@@ -98,7 +98,7 @@ for(const lang of ['en','ru','kk'])test(`${lang}: country popup has main regions
 
 for(const lang of ['en','ru','kk'])test(`${lang}: a subject without Grade 9 entry offers the real Grade 11 path without losing the subject`,async()=>{const app=await mount(lang);app.change('#subject','topic-data');app.click('[data-action="entry"][data-stage="9"]');assert.equal(app.query('#results .inst-card'),null);assert.ok(app.query('[data-action="after11"]'));if(lang!=='en')assertLocalized(app.window.document,`${lang} Grade 9 Data Science empty state`);app.click('[data-action="after11"]');assert.ok(app.query('#results .inst-card'));assert.equal(app.query('#subject option[selected]').value,'topic-data');assert.equal(app.query('[data-action="entry"][data-stage="11"]').getAttribute('aria-pressed'),'true');app.click('[data-action="location-region"][data-region="Europe"]');const event=new app.window.Event('keydown',{bubbles:true});Object.defineProperty(event,'key',{value:'Escape'});app.query('#country').dispatchEvent(event);assert.equal(app.query('#location-picker').hasAttribute('open'),false);});
 
-for(const lang of ['en','ru','kk'])test(`${lang}: Fit Finder completes the questionnaire, gives distinct matches and keeps answers out of storage`,async()=>{
+for(const lang of ['en','ru','kk'])test(`${lang}: Fit Finder completes the questionnaire, gives distinct matches and saves answers and results in this browser`,async()=>{
   const app=await mount(lang);
   const originalStorage=[...app.stored];
   const submit='#fit-form button[type="submit"]';
@@ -140,7 +140,9 @@ for(const lang of ['en','ru','kk'])test(`${lang}: Fit Finder completes the quest
   blocked();
   app.click('[data-action="fit-budget"][data-id=""]');
   assert.equal(app.query(submit).hasAttribute('disabled'),false);
-  app.change('select[name="funding"]','tuition');
+  app.click('[data-action="fit-budget"][data-id="custom"]');
+  app.input('input[name="budget"]','1');
+  app.change('select[name="funding"]','full');
   advance();
   blocked();
   app.click('[data-action="fit-priority"][data-id="projects"]');
@@ -159,10 +161,16 @@ for(const lang of ['en','ru','kk'])test(`${lang}: Fit Finder completes the quest
   app.change('select[name="stage"]','11');
   app.change('select[name="pathway"]','direct');
   advance();
+  const savedFit=JSON.parse(app.stored.get('divergents.fitFinder'));
+  assert.equal(savedFit.step,5);
+  assert.equal(savedFit.answers.subject,'topic-data');
+  expectedStorage.set('divergents.fitFinder',JSON.stringify(savedFit));
   assert.deepEqual([...app.stored],[...expectedStorage]);
   const cards=[...app.query('.fit-results').querySelectorAll('.route-card')];
   assert.equal(cards.length,9);
   assert.equal(app.query('.fit-count strong').textContent,'2');
+  assert.deepEqual([...app.query('.fit-affordability').querySelectorAll('li strong')].map(el=>el.textContent),['0','1','1']);
+  assert.ok(app.query('.fit-affordability').textContent.includes(translateText('None of these matches lists the award coverage you asked for.',lang)));
   const more=app.query('.fit-alternatives');
   assert.equal(more.querySelector('h2').textContent,translateText('More options to consider',lang));
   assert.equal(more.querySelectorAll('.route-card').length,7);
@@ -179,6 +187,11 @@ for(const lang of ['en','ru','kk'])test(`${lang}: Fit Finder completes the quest
   assert.ok(app.query('select[name="subject"] option[value="topic-data"][selected]'));
   app.click('[data-action="fit-back"]');
   assert.ok(app.query('[data-action="fit-next"]'));
+  const restored=await mount(lang,undefined,{'divergents.fitFinder':JSON.stringify(savedFit)});
+  restored.click('nav [data-page="fit"]');
+  assert.equal(restored.query('.fit-count strong').textContent,'2');
+  restored.click('[data-action="fit-reset"]');
+  assert.equal(JSON.parse(restored.stored.get('divergents.fitFinder')).answers.subject,null);
 });
 
 for(const lang of ['en','ru','kk'])test(`${lang}: admission plan starts with Fit Finder and reuses the selected programme, grade and funding`,async()=>{

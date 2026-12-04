@@ -1097,6 +1097,11 @@ dialog[open] { animation: sheet-in .5s var(--spring) both; }
 .plan-timeline h2, .plan-section h2 { font-size: 1.35rem; }
 .plan-section summary { cursor: pointer; font-weight: 600; }
 .plan-timeline h3 { font-size: 1rem; margin-top: 16px; }
+.plan-requirements li + li { margin-top: 8px; }
+.fit-affordability { margin: 0 0 28px; padding: 18px 22px; border-radius: 18px; background: var(--paper); }
+.fit-affordability h2 { font-size: 1.2rem; margin: 0 0 10px; }
+.fit-affordability ul { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0; padding: 0; list-style: none; }
+.fit-affordability p { margin: 8px 0 0; }
 .plan-page select { max-width: 100%; }
 
 

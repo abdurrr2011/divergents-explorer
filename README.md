@@ -15,7 +15,7 @@ A multilingual college and university explorer for students in Kazakhstan, devel
 
 ## What students can do
 
-- Open [Global University Fit Finder](https://dls-earlybird.vercel.app/#fit) for a five-step questionnaire. Results show up to nine institutions. If fewer than six match, a separate section can show the same subject in another region or a related subject. Teaching language, entry stage and admissions pathway still apply. Answers stay in the open tab. Budget cards use a dated exchange-rate snapshot and allow a custom amount.
+- Open [Global University Fit Finder](https://dls-earlybird.vercel.app/#fit) for a five-step questionnaire. Results show up to nine institutions. If fewer than six match, a separate section can show the same subject in another region or a related subject. Teaching language, entry stage and admissions pathway still apply. Answers are saved in the current browser. Budget cards use a dated exchange-rate snapshot and allow a custom amount.
 - Choose **Plan for this programme** on a Fit Finder result, or open **My Admission Plan** to start with Fit Finder. The planner carries over the selected route, current grade and any budget or funding preference. Confirm the intake and choose a preparation focus such as projects, olympiads or school clubs. The timeline gives examples for the programme's subject and flags a portfolio when the admissions route lists one. Plans stay in the current browser. The calendar download includes upcoming confirmed dates for the selected route and intake as all-day events.
 - Use the sun or moon button to switch between light and dark themes. The site follows the device setting until you make a choice and remembers the choice in this browser.
 
