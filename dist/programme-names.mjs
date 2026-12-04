@@ -734,6 +734,86 @@ export const programmeNames = {
     "en": "International Hospitality and Tourism Management",
     "ru": "Международное управление гостеприимством и туризмом",
     "kk": "Халықаралық қонақжайлық пен туризмді басқару"
+  },
+  "kz-ccu-college-software": {
+    "en": "Software Development",
+    "ru": "Разработка программ",
+    "kk": "Бағдарлама әзірлеу"
+  },
+  "kz-ccu-college-hotel": {
+    "en": "Hotel Management",
+    "ru": "Гостиничный бизнес",
+    "kk": "Қонақ үй бизнесі"
+  },
+  "kz-ccu-college-tourism": {
+    "en": "Tourism",
+    "ru": "Туризм",
+    "kk": "Туризм"
+  },
+  "kz-altped-college-primary": {
+    "en": "Primary Teaching",
+    "ru": "Учитель начальных классов",
+    "kk": "Бастауыш сынып мұғалімі"
+  },
+  "kz-altped-college-informatics": {
+    "en": "Informatics Teaching",
+    "ru": "Учитель информатики",
+    "kk": "Информатика мұғалімі"
+  },
+  "kz-altped-college-preschool": {
+    "en": "Preschool Education",
+    "ru": "Дошкольное воспитание",
+    "kk": "Мектепке дейінгі тәрбие"
+  },
+  "kz-rma-college-paramedic": {
+    "en": "Paramedic",
+    "ru": "Фельдшер",
+    "kk": "Фельдшер"
+  },
+  "kz-rma-college-nursing": {
+    "en": "Nursing",
+    "ru": "Сестринское дело",
+    "kk": "Мейірбике ісі"
+  },
+  "kz-rma-college-dentistry": {
+    "en": "Dental Care",
+    "ru": "Стоматология",
+    "kk": "Стоматология"
+  },
+  "kz-kaznui-college-graphic-design": {
+    "en": "Graphic Design",
+    "ru": "Графический дизайн",
+    "kk": "Графикалық дизайн"
+  },
+  "kz-kaznui-college-fine-art": {
+    "en": "Fine Art",
+    "ru": "Изобразительное искусство",
+    "kk": "Бейнелеу өнері"
+  },
+  "kz-auezov-college-electricity": {
+    "en": "Electricity Supply",
+    "ru": "Электроснабжение",
+    "kk": "Электрмен жабдықтау"
+  },
+  "kz-auezov-college-construction": {
+    "en": "Building Construction",
+    "ru": "Строительство зданий",
+    "kk": "Ғимарат салу"
+  },
+  "kz-auezov-college-machine-building": {
+    "en": "Mechanical Manufacturing",
+    "ru": "Технология машиностроения",
+    "kk": "Машина жасау технологиясы"
+  },
+  "kz-auezov-college-physical-education": {
+    "en": "Physical Education Teaching",
+    "ru": "Учитель физкультуры",
+    "kk": "Дене шынықтыру мұғалімі"
+  },
+  "kz-kvptk-college-electrical-equipment": {
+    "en": "Electrical Equipment",
+    "ru": "Электрооборудование",
+    "kk": "Электр жабдықтары"
   }
 };
 export function programmeName(programme,lang='en'){return programmeNames[programme.id]?.[lang]||programme.name;}

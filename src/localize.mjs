@@ -14,6 +14,7 @@ import {researchPhrases as extraPhrases} from './research-extra-i18n.mjs';
 import {researchPhrases as worldMorePhrases} from './research-world-more-i18n.mjs';
 import {researchPhrases as kzMorePhrases} from './research-kz-more-i18n.mjs';
 import {researchPhrases as kzFeePhrases} from './research-kz-fees-i18n.mjs';
+import {researchPhrases as kzCollegePhrases} from './research-kz-colleges-i18n.mjs';
 import {researchPhrases as europeMorePhrases} from './research-europe-more-i18n.mjs';
 import {researchPhrases as batch1Phrases} from './research-batch1-i18n.mjs';
 import {researchPhrases as batch2Phrases} from './research-batch2-i18n.mjs';
@@ -23,7 +24,7 @@ import {translations} from './i18n.mjs';
 const escapeRE=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 const maps={ru:new Map(),kk:new Map()};
 const core=Object.entries(translations.en).map(([key,en])=>[en,translations.ru[key],translations.kk[key]]);
-export const allCataloguePhrases=[...cataloguePhrases,...kazakhstanPhrases,...europeAmericasPhrases,...asiaWorldPhrases,...extraPhrases,...worldMorePhrases,...kzMorePhrases,...kzFeePhrases,...europeMorePhrases,...batch1Phrases,...batch2Phrases,...batch3Phrases,...depthPhrases];
+export const allCataloguePhrases=[...cataloguePhrases,...kazakhstanPhrases,...europeAmericasPhrases,...asiaWorldPhrases,...extraPhrases,...worldMorePhrases,...kzMorePhrases,...kzFeePhrases,...kzCollegePhrases,...europeMorePhrases,...batch1Phrases,...batch2Phrases,...batch3Phrases,...depthPhrases];
 for(const [en,ru,kk]of [...allCataloguePhrases,...core,...uiPhrases,...fitPhrases,...planPhrases]){maps.ru.set(en,ru);maps.kk.set(en,kk);}
 const buildPattern=map=>new RegExp(`(?<![\\p{L}\\p{N}_])(?:${[...map.keys()].sort((a,b)=>b.length-a.length).map(escapeRE).join('|')})(?![\\p{L}\\p{N}_])`,'gu');
 const patterns=Object.fromEntries(Object.entries(maps).map(([lang,map])=>[lang,buildPattern(map)]));
