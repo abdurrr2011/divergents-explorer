@@ -1,4 +1,8 @@
 export const planPhrases = [
+ ['Published requirements to verify','Опубликованные требования для проверки','Тексеру қажет жарияланған талаптар'],
+ ['Submit qualifying IELTS or equivalent TOEFL evidence and obtain a regular admission offer.','Подай подходящий результат IELTS или эквивалентный TOEFL и получи оффер по обычному поступлению.','Талапқа сай IELTS не баламалы TOEFL нәтижесін тапсырып, жалпы қабылдау бойынша ұсыныс ал.'],
+ ['After the offer, submit the separate financial-support application and follow the instructions to pay for and take NUET.','После оффера подай отдельную заявку на финансовую поддержку. Проверь инструкции по оплате и сдаче NUET.','Ұсыныс алған соң қаржылай қолдауға бөлек өтініш бер. NUET ақысын төлеу және тапсыру нұсқауларын тексер.'],
+ ['Track the financial-support decision and check enrolment, housing and travel steps.','Следи за решением о финансовой поддержке и проверь, что нужно для зачисления, жилья и поездки.','Қаржылай қолдау туралы шешімді қадағала. Тіркелу, баспана және сапар үшін не қажет екенін тексер.'],
  ['Dark theme','Тёмная тема','Қараңғы тақырып'],
  ['Switch light or dark theme','Переключить светлую или тёмную тему','Ашық не қараңғы тақырыпқа ауысу'],
  ['What would you like to focus on?','Чему хочешь уделить больше внимания?','Неге көбірек көңіл бөлгің келеді?'],

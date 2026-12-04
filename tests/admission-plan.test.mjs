@@ -37,7 +37,8 @@ test('activities follow the subject, grade and preferences, with verified portfo
   const art={...route,p:{field:'Arts & design'},tests:{PORTFOLIO:{status:'required'}}};
   const answers={...initialPlan('8'),intake:'2030'};
   const [start,develop,,finish]=buildAdmissionPlan(art,answers,today).blocks;
-  assert.match(start.activities.join(' '),/lists a portfolio requirement/);
+  assert.equal(start.exams[0].status,'required');
+  assert.match(start.exams[0].detail,/lists a portfolio requirement/);
   assert.match(start.activities.join(' '),/Keep sketches/);
   assert.match(develop.activities.join(' '),/school or local Olympiad/);
   assert.match(finish.activities.join(' '),/essay, interview or portfolio/);
@@ -55,4 +56,16 @@ test('calendar uses date-only events and escapes and folds translated text',()=>
   assert.match(file,/DESCRIPTION:First\\nSecond/);
   assert.ok(file.split('\r\n').every(line=>Buffer.byteLength(line)<=75));
   assert.match(file.replaceAll('\r\n ',''),/Поступление\\, программа\\;/);
+});
+
+test('NUET financial support follows English evidence and the regular offer',()=>{
+  const nuet={...route,prerequisiteRouteIds:['regular-gpa'],tests:{
+    ENGLISH:{status:'required',detail:'IELTS or equivalent TOEFL'},
+    IELTS:{status:'alternative'}, SAT:{status:'not_required'}, NUET:{status:'required',detail:'120 total'}
+  }};
+  const {blocks}=buildAdmissionPlan(nuet,{...initialPlan('10'),intake:'2028'},today);
+  assert.deepEqual(blocks[0].exams.map(exam=>exam.label),['English evidence']);
+  assert.deepEqual(blocks[1].exams.map(exam=>exam.label),['NUET']);
+  assert.ok(blocks[1].tasks.findIndex(task=>task.includes('regular admission offer'))<
+    blocks[1].tasks.findIndex(task=>task.includes('separate financial-support application')));
 });
