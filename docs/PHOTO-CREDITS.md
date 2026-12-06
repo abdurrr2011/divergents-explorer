@@ -1,8 +1,8 @@
-# Campus photograph credits — 16 November 2026
+# Campus photograph credits
 
-33 institution photo records, stored locally under public/media/campuses. 29 records use verified Commons free licences/public-domain assets. Four institution records have unspecified reuse terms (NU, Astana IT University, Astana IT College, Oskemen college); review or replace them before an expanded audience/public rollout. No permission grant is implied by the catalogue request. AITU and its college intentionally share the verified EXPO campus photo. Sheffield is explicitly labelled a partner University campus view, not the International College building.
+The catalogue includes 69 institution photo records with documented reuse terms. Nazarbayev University, Astana IT University, Astana IT College and Ust-Kamenogorsk Higher Polytechnic College use placeholders while photo reuse terms are being confirmed. The University of Sheffield photo is labelled as a view of the partner campus.
 
-Since 4 December 2026 the downloaded images are resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) to keep the site light (all photos together: 3.8 MB instead of 13.1 MB). Nothing else is changed; CSS crops display frames. Each record keeps its byte count and SHA-256 hash, and `npm run validate:photos` checks both. Exact source, image URL, check date, captions, alt, size and licence metadata are version controlled in src/campus-photos.mjs. Photographer names/licence identifiers stay canonical. These images illustrate campuses; they do not establish programme eligibility, facilities, current access or admission facts.
+Since 4 December 2026 the downloaded images are resized to at most 720 px wide and re-encoded as JPEG (quality 0.58) to keep the site light. CSS crops the display frames. Each record keeps its byte count and SHA-256 hash, and `npm run validate:photos` checks both. Exact source, image URL, check date, captions, alt, size and licence metadata are version controlled in src/campus-photos.mjs. Photographer names/licence identifiers stay canonical. These images illustrate campuses; they do not establish programme eligibility, facilities, current access or admission facts.
 
 | Institution | Photograph | Credit | Licence / status | Source |
 | --- | --- | --- | --- | --- |
@@ -35,10 +35,6 @@ Since 4 December 2026 the downloaded images are resized to at most 720 px wide a
 | KIMEP University | KIMEP academic building, Almaty | KIMEP | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Source](https://commons.wikimedia.org/wiki/File:KIMEP_New_Academic_Building.jpg) |
 | Al-Farabi Kazakh National University | Al-Farabi KazNU main building, Almaty | kaznu.kz | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Source](https://commons.wikimedia.org/wiki/File:Al-Farabi_KazNU_rektorat.jpg) |
 | SDU University | SDU campus at night, Kaskelen | Tunceribrahim | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [Source](https://commons.wikimedia.org/wiki/File:Sdu_night.jpg) |
-| Nazarbayev University | Nazarbayev University main entrance, Astana | Nazarbayev University | Reuse terms unspecified | [Source](https://nu.edu.kz/about/campus/) |
-| Astana IT College | Astana IT College: shared EXPO campus, Astana | Astana IT University | Reuse terms unspecified | [Source](https://astanait.edu.kz/en/college) |
-| Astana IT University | Astana IT University EXPO campus, Astana | Astana IT University | Reuse terms unspecified | [Source](https://astanait.edu.kz/en/college) |
-| Ust-Kamenogorsk Higher Polytechnic College | Ust-Kamenogorsk Higher Polytechnic College, Oskemen | Vipusknik.kz | Reuse terms unspecified | [Source](https://vipusknik.kz/ru/institutions/colleges/ust-kamenogorskiy-politekhnicheskiy-kolledzh) |
 
 ## Campus photographs for batch 3
 

@@ -77,7 +77,7 @@ Complete admissions, eligibility, curriculum, cost scope, awards and official ev
 
 ## Campus photographs — 16 November 2026
 
-All 33 institutions have a real, source-checked campus photograph in programme cards, shortlists, comparison and detail. Files are local JPEGs under `public/media/campuses`; the build copies `public/` into `dist/`. It does not hotlink image hosts or send student browsing activity to image providers. Images load lazily, reserve their dimensions and use a fixed crop; a failed image leaves the catalogue usable. Captions/alt follow English, Russian or Kazakh. Source/credit links are on each photo, with the complete list under About → Photo credits.
+Programme cards, shortlists, comparisons and detail pages show a photograph with credited provenance where available. Other institutions use a placeholder. Files are local JPEGs under `public/media/campuses`; the build copies `public/` into `dist/`. It does not hotlink image hosts or send student browsing activity to image providers. Images load lazily, reserve their dimensions and use a fixed crop; a failed image leaves the catalogue usable. Captions/alt follow English, Russian or Kazakh. Source/credit links are on each photo, with the complete list under About → Photo credits.
 
 `src/campus-photos.mjs` is the independent media manifest. Keep admissions sources in `data/`; photo provenance is not admissions evidence. See `docs/PHOTO-CREDITS.md` for sources, licences and campus-specific context. AITU/its college intentionally share their verified EXPO campus; Sheffield shows a labelled partner-campus context image.
 

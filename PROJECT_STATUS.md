@@ -11,7 +11,7 @@
 | Languages | English, Russian, Kazakh |
 | Subject navigation | 42 focused specialities in 12 broad groups |
 | Destination navigation | Country panel: main regions, then their countries; Kazakhstan shortcut |
-| Photographs | 73 of 79 institutions covered (3.80 MB total, resized for web); 6 Kazakhstan colleges added in Dec 2026 show a neutral placeholder until cleared photos are added |
+| Photographs | 69 of 79 institutions covered; 10 institutions show a neutral placeholder until photos with documented reuse terms are available |
 | Automated verification | 107 logic/DOM checks, catalogue/photo validation and static build |
 | Remote CI | Runs on pull requests and main; see the current Actions result |
 | Browser visual verification | Passed in headless Chromium across 390, 768 and 1440 px, light/dark themes and all three languages (Dec 2026); school-side device/keyboard review still needed before rollout |
@@ -22,7 +22,7 @@
 - Expand transport/logistics, teaching/languages and other underrepresented fields through official-source research.
 - Resolve applicant-specific diploma equivalence, unpublished fees/deadlines and recorded conflicting rules.
 - Complete desktop/phone, keyboard and authenticated-browser review before school rollout.
-- Confirm reuse terms or replace three source photographs covering four institution records before treating them as cleared for further distribution.
+- Find photographs with documented reuse terms for the institutions that show placeholders.
 - Approve the school audience, sign-in method, branding and any correction-submission destination separately.
 
 The source preview is a reproducible point in the development history. It does not confirm every applicant's eligibility, settle media rights or turn reference fees/deadlines into current promises.
